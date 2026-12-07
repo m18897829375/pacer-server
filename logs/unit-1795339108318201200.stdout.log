@@ -1,0 +1,15 @@
+{"ts": 1795339110.345, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 1, "pace_ms": 100, "aging_seconds": 0.5, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-18\\test_r3_aging_promotion_and_fi0\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0}
+{"ts": 1795339112.095, "event": "enqueue", "request_id": "blocker", "tier": 0, "est_tokens": 1, "stream": true}
+{"ts": 1795339112.095, "event": "release", "request_id": "blocker", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795339112.484, "event": "enqueue", "request_id": "low", "tier": 20, "est_tokens": 2, "stream": true}
+{"ts": 1795339113.117, "event": "first_byte", "request_id": "blocker", "ttft_ms": 1015.0}
+{"ts": 1795339113.271, "event": "enqueue", "request_id": "hi", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795339113.393, "event": "aging_promotion", "request_id": "low", "from_tier": 20, "to_tier": 10, "waited_s": 0.9}
+{"ts": 1795339114.407, "event": "aging_promotion", "request_id": "low", "from_tier": 10, "to_tier": 0, "waited_s": 1.9}
+{"ts": 1795339116.146, "event": "complete", "request_id": "blocker", "stream": true, "e2e_ms": 4047.0, "out_tokens": 4}
+{"ts": 1795339116.147, "event": "release", "request_id": "low", "tier": 0, "mode": "paced", "wait_ms": 3657.0, "in_flight": 1, "queue_depth": 1}
+{"ts": 1795339117.16, "event": "first_byte", "request_id": "low", "ttft_ms": 1015.0}
+{"ts": 1795339120.213, "event": "complete", "request_id": "low", "stream": true, "e2e_ms": 4062.0, "out_tokens": 4}
+{"ts": 1795339120.213, "event": "release", "request_id": "hi", "tier": 0, "mode": "paced", "wait_ms": 6937.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795339121.224, "event": "first_byte", "request_id": "hi", "ttft_ms": 1016.0}
+{"ts": 1795339124.254, "event": "complete", "request_id": "hi", "stream": true, "e2e_ms": 4047.0, "out_tokens": 4}

@@ -1,0 +1,158 @@
+# TYPE pacer_accounting_violations_total counter
+pacer_accounting_violations_total{reason="duplicate_complete"} 0.0
+pacer_accounting_violations_total{reason="finalizer_error"} 0.0
+pacer_accounting_violations_total{reason="in_flight_not_released"} 0.0
+pacer_accounting_violations_total{reason="negative_in_flight"} 0.0
+# TYPE pacer_aging_promotions_total counter
+pacer_aging_promotions_total{from="10",to="0"} 0.0
+pacer_aging_promotions_total{from="20",to="10"} 0.0
+# TYPE pacer_cancelled_total counter
+pacer_cancelled_total{reason="admin_delete"} 0.0
+pacer_cancelled_total{reason="client_closed"} 396.0
+pacer_cancelled_total{reason="client_disconnected"} 210.0
+pacer_cancelled_total{reason="queue_timeout"} 0.0
+# TYPE pacer_cold_mode gauge
+pacer_cold_mode 0.0
+# TYPE pacer_cold_mode_transitions_total counter
+pacer_cold_mode_transitions_total{to="off"} 1.0
+pacer_cold_mode_transitions_total{to="on"} 1.0
+# TYPE pacer_completed_total counter
+pacer_completed_total 5144.0
+# TYPE pacer_drain_hold gauge
+pacer_drain_hold 0.0
+# TYPE pacer_drain_hold_escapes_total counter
+pacer_drain_hold_escapes_total 0.0
+# TYPE pacer_drain_hold_seconds_total counter
+pacer_drain_hold_seconds_total 125.657
+# TYPE pacer_effective_max_in_flight gauge
+pacer_effective_max_in_flight 16.0
+# TYPE pacer_engine_running gauge
+pacer_engine_running 0.0
+# TYPE pacer_engine_waiting gauge
+pacer_engine_waiting 0.0
+# TYPE pacer_enqueued_total counter
+pacer_enqueued_total{tier="0"} 633.0
+pacer_enqueued_total{tier="10"} 1113.0
+pacer_enqueued_total{tier="20"} 0.0
+# TYPE pacer_failed_total counter
+pacer_failed_total 148.0
+# TYPE pacer_forward_stalls_total counter
+pacer_forward_stalls_total{stage="late_forward"} 0.0
+pacer_forward_stalls_total{stage="watchdog"} 0.0
+# TYPE pacer_forward_start_delay_ms histogram
+pacer_forward_start_delay_ms_bucket{le="1.0"} 5397
+pacer_forward_start_delay_ms_bucket{le="5.0"} 5397
+pacer_forward_start_delay_ms_bucket{le="10.0"} 5397
+pacer_forward_start_delay_ms_bucket{le="25.0"} 5660
+pacer_forward_start_delay_ms_bucket{le="50.0"} 5686
+pacer_forward_start_delay_ms_bucket{le="100.0"} 5686
+pacer_forward_start_delay_ms_bucket{le="250.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="500.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="1000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="2500.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="5000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="10000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="30000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="60000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="120000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="180000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="300000.0"} 5688
+pacer_forward_start_delay_ms_bucket{le="+Inf"} 5688
+pacer_forward_start_delay_ms_sum 5210.0
+pacer_forward_start_delay_ms_count 5688
+# TYPE pacer_gate_open gauge
+pacer_gate_open 1.0
+# TYPE pacer_gate_transitions_total counter
+pacer_gate_transitions_total{to="closed"} 0.0
+pacer_gate_transitions_total{to="open"} 0.0
+# TYPE pacer_heap_rebuilds_total counter
+pacer_heap_rebuilds_total 0.0
+# TYPE pacer_in_flight gauge
+pacer_in_flight 0.0
+# TYPE pacer_internal_errors_total counter
+pacer_internal_errors_total 0.0
+# TYPE pacer_kv_degraded gauge
+pacer_kv_degraded 0.0
+# TYPE pacer_kv_usage_perc gauge
+pacer_kv_usage_perc 0.0
+# TYPE pacer_loop_errors_total counter
+pacer_loop_errors_total{loop="aging"} 0.0
+pacer_loop_errors_total{loop="release"} 0.0
+pacer_loop_errors_total{loop="release_persist"} 0.0
+pacer_loop_errors_total{loop="retention"} 0.0
+pacer_loop_errors_total{loop="watchdog"} 0.0
+# TYPE pacer_oldest_queue_wait_seconds gauge
+pacer_oldest_queue_wait_seconds 0.0
+# TYPE pacer_prefill_tokens_per_sec gauge
+pacer_prefill_tokens_per_sec 1.8
+# TYPE pacer_prefix_hit_rate gauge
+pacer_prefix_hit_rate 0.6865
+# TYPE pacer_queue_depth gauge
+pacer_queue_depth{tier="0"} 0.0
+pacer_queue_depth{tier="10"} 0.0
+pacer_queue_depth{tier="20"} 0.0
+# TYPE pacer_queue_wait_seconds histogram
+pacer_queue_wait_seconds_bucket{le="0.05"} 0
+pacer_queue_wait_seconds_bucket{le="0.1"} 0
+pacer_queue_wait_seconds_bucket{le="0.25"} 0
+pacer_queue_wait_seconds_bucket{le="0.5"} 0
+pacer_queue_wait_seconds_bucket{le="1.0"} 0
+pacer_queue_wait_seconds_bucket{le="2.0"} 0
+pacer_queue_wait_seconds_bucket{le="5.0"} 0
+pacer_queue_wait_seconds_bucket{le="10.0"} 0
+pacer_queue_wait_seconds_bucket{le="30.0"} 0
+pacer_queue_wait_seconds_bucket{le="60.0"} 0
+pacer_queue_wait_seconds_bucket{le="120.0"} 0
+pacer_queue_wait_seconds_bucket{le="600.0"} 0
+pacer_queue_wait_seconds_bucket{le="+Inf"} 0
+pacer_queue_wait_seconds_sum 0.0
+pacer_queue_wait_seconds_count 0
+pacer_queue_wait_seconds_bucket{tier="0",le="0.05"} 2884
+pacer_queue_wait_seconds_bucket{tier="0",le="0.1"} 2885
+pacer_queue_wait_seconds_bucket{tier="0",le="0.25"} 2899
+pacer_queue_wait_seconds_bucket{tier="0",le="0.5"} 2928
+pacer_queue_wait_seconds_bucket{tier="0",le="1.0"} 2968
+pacer_queue_wait_seconds_bucket{tier="0",le="2.0"} 3045
+pacer_queue_wait_seconds_bucket{tier="0",le="5.0"} 3252
+pacer_queue_wait_seconds_bucket{tier="0",le="10.0"} 3306
+pacer_queue_wait_seconds_bucket{tier="0",le="30.0"} 3306
+pacer_queue_wait_seconds_bucket{tier="0",le="60.0"} 3306
+pacer_queue_wait_seconds_bucket{tier="0",le="120.0"} 3306
+pacer_queue_wait_seconds_bucket{tier="0",le="600.0"} 3306
+pacer_queue_wait_seconds_bucket{tier="0",le="+Inf"} 3306
+pacer_queue_wait_seconds_sum{tier="0"} 1187.248
+pacer_queue_wait_seconds_count{tier="0"} 3306
+pacer_queue_wait_seconds_bucket{tier="10",le="0.05"} 1269
+pacer_queue_wait_seconds_bucket{tier="10",le="0.1"} 1270
+pacer_queue_wait_seconds_bucket{tier="10",le="0.25"} 1273
+pacer_queue_wait_seconds_bucket{tier="10",le="0.5"} 1275
+pacer_queue_wait_seconds_bucket{tier="10",le="1.0"} 1285
+pacer_queue_wait_seconds_bucket{tier="10",le="2.0"} 1290
+pacer_queue_wait_seconds_bucket{tier="10",le="5.0"} 1307
+pacer_queue_wait_seconds_bucket{tier="10",le="10.0"} 1331
+pacer_queue_wait_seconds_bucket{tier="10",le="30.0"} 1408
+pacer_queue_wait_seconds_bucket{tier="10",le="60.0"} 2382
+pacer_queue_wait_seconds_bucket{tier="10",le="120.0"} 2382
+pacer_queue_wait_seconds_bucket{tier="10",le="600.0"} 2382
+pacer_queue_wait_seconds_bucket{tier="10",le="+Inf"} 2382
+pacer_queue_wait_seconds_sum{tier="10"} 47615.123
+pacer_queue_wait_seconds_count{tier="10"} 2382
+# TYPE pacer_released_total counter
+pacer_released_total{mode="immediate",tier="0"} 2883.0
+pacer_released_total{mode="immediate",tier="10"} 1269.0
+pacer_released_total{mode="immediate",tier="20"} 0.0
+pacer_released_total{mode="paced",tier="0"} 423.0
+pacer_released_total{mode="paced",tier="10"} 1113.0
+pacer_released_total{mode="paced",tier="20"} 0.0
+# TYPE pacer_retention_purged_total counter
+pacer_retention_purged_total 5813.0
+# TYPE pacer_scheduler_stall_total counter
+pacer_scheduler_stall_total 0.0
+# TYPE pacer_scheduler_stalled gauge
+pacer_scheduler_stalled 0.0
+# TYPE pacer_stream_errors_total counter
+pacer_stream_errors_total{stage="connect"} 0.0
+pacer_stream_errors_total{stage="finalize"} 0.0
+pacer_stream_errors_total{stage="stream"} 0.0
+# TYPE pacer_tasks_tracked gauge
+pacer_tasks_tracked 0.0

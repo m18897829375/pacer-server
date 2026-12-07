@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "gate_closed_on_load": true,
+    "queued_while_closed": true,
+    "no_release_while_closed": true,
+    "gate_reopened": true,
+    "all_11_completed": true
+  },
+  "gate_close": {
+    "ts": 1795339655.099,
+    "event": "gate_close",
+    "kv": 0.0877,
+    "kv_high": 0.05,
+    "kv_low": 0.03,
+    "reason": "kv 0.0877 > kv_high 0.05"
+  },
+  "gate_open": {
+    "ts": 1795339667.839,
+    "event": "gate_open",
+    "kv": 0.0,
+    "kv_high": 0.05,
+    "kv_low": 0.03,
+    "reason": "kv 0.0000 < kv_low 0.03"
+  },
+  "queued_depth_seen": true,
+  "verdict": "PASS"
+}

@@ -1,0 +1,5 @@
+{"ts": 1795335458.849, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 2, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-11\\test_stream_finalize_on_proact0\\pacer.db"}
+{"ts": 1795335459.178, "event": "enqueue", "request_id": "1bd27bf95b624b429e1193ed819d6278", "tier": 0, "est_tokens": 1, "stream": true}
+{"ts": 1795335459.178, "event": "release", "request_id": "1bd27bf95b624b429e1193ed819d6278", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795335459.375, "event": "first_byte", "request_id": "1bd27bf95b624b429e1193ed819d6278", "ttft_ms": 203.0}
+{"ts": 1795335459.993, "event": "complete", "request_id": "1bd27bf95b624b429e1193ed819d6278", "stream": true, "e2e_ms": 812.0, "out_tokens": 4}

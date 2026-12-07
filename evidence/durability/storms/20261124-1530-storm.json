@@ -1,0 +1,43 @@
+{
+    "ts":  1795476680.5947812,
+    "iso":  "2026-11-24T15:31:20.5947811+08:00",
+    "slot":  "20261124-1530",
+    "phases":  [
+                   {
+                       "mode":  "immediate",
+                       "connections":  50,
+                       "got_first_byte":  0,
+                       "timed_out":  0,
+                       "seconds":  0.17
+                   },
+                   {
+                       "mode":  "first_byte",
+                       "connections":  50,
+                       "got_first_byte":  50,
+                       "timed_out":  0,
+                       "seconds":  6.08
+                   }
+               ],
+    "connections":  100,
+    "got_first_byte":  50,
+    "timed_out":  0,
+    "storm_seconds":  6.25,
+    "check_after_seconds":  30,
+    "in_flight_before":  0,
+    "in_flight_after_storm":  0,
+    "in_flight_after_wait":  0,
+    "queue_depth_after_wait":  0,
+    "rss_mb_before":  101.23,
+    "rss_mb_after":  109.08,
+    "rss_delta_mb":  7.85,
+    "cancelled_total":  606,
+    "cancelled_delta":  79,
+    "failed_total":  148,
+    "failed_delta":  21,
+    "accounting_violations_total":  0,
+    "loop_errors_total":  0,
+    "stream_errors_total":  0,
+    "in_flight_zero_after_30s":  true,
+    "_tasks_exposed":  false,
+    "_tasks_note":  "Pacer 未暴露 _tasks 堆大小（复核报告 M4 未修），以 RSS 趋势 + cancelled 计数 + in_flight 归零代替"
+}

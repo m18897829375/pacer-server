@@ -1,0 +1,102 @@
+{
+  "rows": 377,
+  "status_counts": {
+    "failed": 10,
+    "completed": 367
+  },
+  "queue_wait_p50_s": 0.693,
+  "queue_wait_max_s": 48.525,
+  "queue_wait_sum_s": 453.04,
+  "failed": [
+    {
+      "request_id": "8b9e3e8c840049f797a01398c8f16eea",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.971,
+      "post_release_s": 179.243
+    },
+    {
+      "request_id": "addde69c08034d29a83f21cb9276cc13",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.989,
+      "post_release_s": 2.392
+    },
+    {
+      "request_id": "f3852eb6405b4ac59fce20a8310f5b47",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.58,
+      "post_release_s": 1.347
+    },
+    {
+      "request_id": "48c3940bc96042d7b0651fedc160893a",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.991,
+      "post_release_s": 179.431
+    },
+    {
+      "request_id": "ef0624ae04bb41878774b3bea935bc36",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.71,
+      "post_release_s": 2.245
+    },
+    {
+      "request_id": "6db70675cb7042c793ecba6c6b8f37a8",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 1.186,
+      "post_release_s": 2.384
+    },
+    {
+      "request_id": "58ec2fbbb8574c6b938d7f09b27b7936",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.766,
+      "post_release_s": 1.524
+    },
+    {
+      "request_id": "f06342323da54f56aea4555d84ad3835",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 1.557,
+      "post_release_s": 2.401
+    },
+    {
+      "request_id": "190cd73741824b928fde7e9ec99c949d",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.647,
+      "post_release_s": 2.744
+    },
+    {
+      "request_id": "0e83e1a59a9347fdb9e72c41c3fa1151",
+      "status": "failed",
+      "error": "stream_ended_early",
+      "queue_wait_s": 0.001,
+      "post_release_s": 0.588
+    }
+  ],
+  "hung": {
+    "8b9e3e8c840049f797a01398c8f16eea": {
+      "status": "failed",
+      "tier": 10,
+      "enqueue_ts": 1795340233.4658287,
+      "first_byte_ts": null,
+      "release_ts": 1795340234.4364867,
+      "done_ts": 1795340413.6799219,
+      "error": "stream_ended_early"
+    },
+    "48c3940bc96042d7b0651fedc160893a": {
+      "status": "failed",
+      "tier": 10,
+      "enqueue_ts": 1795340250.1326344,
+      "first_byte_ts": null,
+      "release_ts": 1795340251.1234515,
+      "done_ts": 1795340430.5546565,
+      "error": "stream_ended_early"
+    }
+  }
+}

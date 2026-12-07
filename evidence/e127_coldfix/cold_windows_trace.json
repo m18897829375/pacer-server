@@ -1,0 +1,87 @@
+{
+  "enter_and_recover": {
+    "schedule": [
+      "0.40 x 6 windows",
+      "0.85 x 8 windows"
+    ],
+    "transitions": [
+      {
+        "t_s": 22.0,
+        "cold": true,
+        "hit_rate": 0.4,
+        "effective_max_in_flight": 12
+      },
+      {
+        "t_s": 82.0,
+        "cold": false,
+        "hit_rate": 0.85,
+        "effective_max_in_flight": 16
+      }
+    ],
+    "events": [
+      {
+        "event": "cold_mode_on",
+        "prefix_hit_rate": 0.4,
+        "threshold": 0.6,
+        "windows": 2,
+        "window_seconds": 10.0,
+        "effective_max_in_flight": 12
+      },
+      {
+        "event": "cold_mode_off",
+        "prefix_hit_rate": 0.85,
+        "recover": 0.8,
+        "windows": 2,
+        "window_seconds": 10.0,
+        "effective_max_in_flight": 16
+      }
+    ]
+  },
+  "jitter_below_then_band": {
+    "schedule": [
+      "0.40 / 0.70 alternating, 16 windows"
+    ],
+    "transitions": [],
+    "events": [],
+    "final_state": {
+      "t_s": 160.0,
+      "window": 15,
+      "feed_hit_ratio": 0.7,
+      "window_hit_rate": 0.65,
+      "cold_mode": false,
+      "effective_max_in_flight": 16
+    }
+  },
+  "jitter_across_threshold": {
+    "schedule": [
+      "0.55 / 0.65 alternating, 16 windows"
+    ],
+    "transitions": [],
+    "events": [],
+    "final_state": {
+      "t_s": 160.0,
+      "window": 15,
+      "feed_hit_ratio": 0.65,
+      "window_hit_rate": 0.6333,
+      "cold_mode": false,
+      "effective_max_in_flight": 16
+    }
+  },
+  "exit_window_count": {
+    "note": "after the mode is on, the first 85% window is still mixed (the 10 s window straddles the boundary), so recovery takes 3 feed windows; the state machine itself needs 2 consecutive windows above PACER_COLD_HIT_RECOVER",
+    "transitions": [
+      {
+        "t_s": 22.0,
+        "cold": true,
+        "hit_rate": 0.4,
+        "effective_max_in_flight": 12
+      },
+      {
+        "t_s": 82.0,
+        "cold": false,
+        "hit_rate": 0.85,
+        "effective_max_in_flight": 16
+      }
+    ]
+  }
+}

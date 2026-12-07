@@ -1,0 +1,88 @@
+{
+  "checks": {
+    "status_fields": true,
+    "status_gate_fields": true,
+    "per_request_fields": true,
+    "position_and_eta_present": true,
+    "eta_samples_ge_10": true,
+    "eta_median_err_le_30pct": true
+  },
+  "eta_samples": 73,
+  "eta_median_rel_err": 0.021413199862805272,
+  "eta_p90_rel_err": 0.048353407252256356,
+  "eta_detail_head": [
+    {
+      "rid": "t8-q1",
+      "eta": 6.05,
+      "actual_remaining": 6.34,
+      "rel_err": 0.046
+    },
+    {
+      "rid": "t8-q2",
+      "eta": 4.55,
+      "actual_remaining": 4.83,
+      "rel_err": 0.058
+    },
+    {
+      "rid": "t8-q3",
+      "eta": 5.3,
+      "actual_remaining": 5.58,
+      "rel_err": 0.051
+    },
+    {
+      "rid": "t8-q1",
+      "eta": 5.88,
+      "actual_remaining": 6.13,
+      "rel_err": 0.04
+    },
+    {
+      "rid": "t8-q2",
+      "eta": 4.38,
+      "actual_remaining": 4.62,
+      "rel_err": 0.051
+    },
+    {
+      "rid": "t8-q3",
+      "eta": 5.13,
+      "actual_remaining": 5.37,
+      "rel_err": 0.044
+    },
+    {
+      "rid": "t8-q1",
+      "eta": 5.69,
+      "actual_remaining": 5.91,
+      "rel_err": 0.038
+    },
+    {
+      "rid": "t8-q2",
+      "eta": 4.19,
+      "actual_remaining": 4.4,
+      "rel_err": 0.048
+    },
+    {
+      "rid": "t8-q3",
+      "eta": 4.94,
+      "actual_remaining": 5.15,
+      "rel_err": 0.042
+    },
+    {
+      "rid": "t8-q1",
+      "eta": 5.5,
+      "actual_remaining": 5.7,
+      "rel_err": 0.035
+    },
+    {
+      "rid": "t8-q2",
+      "eta": 4.0,
+      "actual_remaining": 4.19,
+      "rel_err": 0.045
+    },
+    {
+      "rid": "t8-q3",
+      "eta": 4.75,
+      "actual_remaining": 4.94,
+      "rel_err": 0.038
+    }
+  ],
+  "verdict": "PASS"
+}

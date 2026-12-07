@@ -1,0 +1,111 @@
+{
+  "kind": "interactive_probe",
+  "base": "http://127.0.0.1:6020",
+  "script_launch_unix": 1795343453.0026,
+  "planned_start_unix": 1795343493.985,
+  "actual_start_unix": 1795343493.9985,
+  "start_delay_vs_planned_s": 0.013,
+  "n": 3,
+  "input_tokens_target": 250,
+  "max_tokens": 64,
+  "priority": "default (none sent)",
+  "engine_scheduling": "FCFS (no --scheduling-policy priority)",
+  "requests": [
+    {
+      "rid": "e122-probe-1",
+      "tier": "default(length-routing)",
+      "submitted_at_unix": 1795343494.9145,
+      "prompt_chars": 431,
+      "max_tokens": 64,
+      "status_code": 200,
+      "first_byte_at_unix": 1795343495.291,
+      "ttft_s": 0.3765,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 101,
+        "total_tokens": 103,
+        "completion_tokens": 2
+      },
+      "chunks": 1,
+      "content_chars": 2,
+      "done_at_unix": 1795343495.344,
+      "e2e_s": 0.43,
+      "submitted_offset_s": 0.916,
+      "offset_vs_planned_s": 0.93,
+      "pacer_status": {
+        "tier": 0,
+        "status": "completed",
+        "enqueue_ts": 1795343494.9285135,
+        "release_ts": 1795343495.0355077,
+        "done_ts": 1795343495.3439994,
+        "promotions": 0,
+        "error": null
+      },
+      "pacer_queue_wait_s": 0.107
+    },
+    {
+      "rid": "e122-probe-2",
+      "tier": "default(length-routing)",
+      "submitted_at_unix": 1795343494.9225,
+      "prompt_chars": 431,
+      "max_tokens": 64,
+      "status_code": 200,
+      "first_byte_at_unix": 1795343495.4012,
+      "ttft_s": 0.4787,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 99,
+        "total_tokens": 101,
+        "completion_tokens": 2
+      },
+      "chunks": 1,
+      "content_chars": 2,
+      "done_at_unix": 1795343495.4698,
+      "e2e_s": 0.547,
+      "submitted_offset_s": 0.924,
+      "offset_vs_planned_s": 0.938,
+      "pacer_status": {
+        "tier": 0,
+        "status": "completed",
+        "enqueue_ts": 1795343494.9285135,
+        "release_ts": 1795343495.1395073,
+        "done_ts": 1795343495.4688387,
+        "promotions": 0,
+        "error": null
+      },
+      "pacer_queue_wait_s": 0.211
+    },
+    {
+      "rid": "e122-probe-3",
+      "tier": "default(length-routing)",
+      "submitted_at_unix": 1795343494.9235,
+      "prompt_chars": 431,
+      "max_tokens": 64,
+      "status_code": 200,
+      "first_byte_at_unix": 1795343495.5168,
+      "ttft_s": 0.5933,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 98,
+        "total_tokens": 100,
+        "completion_tokens": 2
+      },
+      "chunks": 1,
+      "content_chars": 2,
+      "done_at_unix": 1795343495.5827,
+      "e2e_s": 0.659,
+      "submitted_offset_s": 0.925,
+      "offset_vs_planned_s": 0.939,
+      "pacer_status": {
+        "tier": 0,
+        "status": "completed",
+        "enqueue_ts": 1795343494.9285135,
+        "release_ts": 1795343495.2489998,
+        "done_ts": 1795343495.5827296,
+        "promotions": 0,
+        "error": null
+      },
+      "pacer_queue_wait_s": 0.3205
+    }
+  ]
+}

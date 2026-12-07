@@ -1,0 +1,149 @@
+{
+  "checks": {
+    "finish_ok_16_of_16": true,
+    "running_peak_le_12": true,
+    "waiting_peak_approx_0": true,
+    "wall_le_20pct_over_baseline": false,
+    "ttft_p99_le_3s": true
+  },
+  "finish_ok_count": 16,
+  "finish": {
+    "pacer-test-a": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-b": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-c": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-d": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-e": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-f": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-g": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-h": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-i": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-j": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-k": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-l": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-m": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-n": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-o": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    },
+    "pacer-test-p": {
+      "exit_code": 0,
+      "timed_out": false,
+      "after_finish": true,
+      "ok": true
+    }
+  },
+  "wall_s": 278.85,
+  "wall_baseline_s": 74.36,
+  "wall_limit_s": 89.23,
+  "launch_spread_s": 1.369,
+  "peaks": {
+    "samples": 326,
+    "lanes": 16,
+    "kv_pool_tokens": 277984,
+    "peak_running": 12,
+    "peak_waiting": 0,
+    "peak_kv_usage_perc": 0.2424,
+    "peak_kv_tokens": 67380,
+    "first_preemptions": 0,
+    "last_preemptions": 0,
+    "max_preemptions_seen": 0,
+    "samples_with_waiting_gt0": 0,
+    "waiting_sample_share": 0,
+    "running_histogram": {
+      "12": 2,
+      "3": 1,
+      "4": 1,
+      "1": 137,
+      "0": 182,
+      "5": 3
+    },
+    "waiting_histogram": {
+      "0": 326
+    }
+  },
+  "pacer_calls": 369,
+  "ttft_s": {
+    "p50": 0.156,
+    "p95": 0.188,
+    "p99": 0.921,
+    "baseline_p99": 8.5167
+  },
+  "release_modes": {
+    "immediate": 14,
+    "paced": 355
+  },
+  "verdict": "FAIL"
+}

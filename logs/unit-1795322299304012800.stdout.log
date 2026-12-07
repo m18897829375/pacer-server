@@ -1,0 +1,6 @@
+{"ts": 1795322300.73, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 2, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-7\\test_r4_degraded_when_metrics_0\\pacer.db"}
+{"ts": 1795322301.72, "event": "gate_degraded", "reason": "bad metrics response (status=500)", "detail": "engine /metrics unreachable; safety valve degraded to concurrency-cap only"}
+{"ts": 1795322302.536, "event": "enqueue", "request_id": "b3b812ae735842daa08017c276983f0a", "tier": 0, "est_tokens": 4, "stream": true}
+{"ts": 1795322302.536, "event": "release", "request_id": "b3b812ae735842daa08017c276983f0a", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795322302.739, "event": "first_byte", "request_id": "b3b812ae735842daa08017c276983f0a", "ttft_ms": 203.0}
+{"ts": 1795322303.339, "event": "complete", "request_id": "b3b812ae735842daa08017c276983f0a", "stream": true, "e2e_ms": 797.0, "out_tokens": 4}

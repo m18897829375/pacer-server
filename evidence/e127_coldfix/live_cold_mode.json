@@ -1,0 +1,184 @@
+{
+  "baseline": {
+    "queue_status": {
+      "cold_mode": false,
+      "effective_max_in_flight": 16,
+      "max_in_flight": 16,
+      "eta_model": "hot",
+      "prefix_hit_rate": 0.0,
+      "prefill_tokens_per_sec": 0.0,
+      "in_flight": 0,
+      "queue_depth": 0
+    },
+    "config_cold": {
+      "pace_ms": 100,
+      "aging_seconds": 60.0,
+      "max_wait_seconds": 600.0,
+      "max_queue_wait_seconds": 300.0,
+      "max_body_bytes": 8388608,
+      "length_routing": true,
+      "engine_base": "http://127.0.0.1:6299",
+      "cold_adapt_enabled": true,
+      "cold_hit_threshold": 0.6,
+      "cold_hit_recover": 0.8,
+      "cold_max_in_flight": 12,
+      "cold_window_seconds": 1.5,
+      "cold_windows": 2
+    },
+    "readyz": {
+      "ok": true,
+      "effective_max_in_flight": 16,
+      "cold_mode": false
+    },
+    "metrics": {
+      "pacer_cold_mode": 0.0,
+      "pacer_cold_mode_transitions_total{to=\"off\"}": 0.0,
+      "pacer_cold_mode_transitions_total{to=\"on\"}": 0.0,
+      "pacer_effective_max_in_flight": 16.0,
+      "pacer_prefill_tokens_per_sec": 0.0,
+      "pacer_prefix_hit_rate": 0.0
+    },
+    "cold_events": []
+  },
+  "cold_on": {
+    "queue_status": {
+      "cold_mode": true,
+      "effective_max_in_flight": 12,
+      "max_in_flight": 16,
+      "eta_model": "cold",
+      "prefix_hit_rate": 0.4,
+      "prefill_tokens_per_sec": 25549.4,
+      "in_flight": 0,
+      "queue_depth": 0
+    },
+    "config_cold": {
+      "pace_ms": 100,
+      "aging_seconds": 60.0,
+      "max_wait_seconds": 600.0,
+      "max_queue_wait_seconds": 300.0,
+      "max_body_bytes": 8388608,
+      "length_routing": true,
+      "engine_base": "http://127.0.0.1:6299",
+      "cold_adapt_enabled": true,
+      "cold_hit_threshold": 0.6,
+      "cold_hit_recover": 0.8,
+      "cold_max_in_flight": 12,
+      "cold_window_seconds": 1.5,
+      "cold_windows": 2
+    },
+    "readyz": {
+      "ok": true,
+      "effective_max_in_flight": 12,
+      "cold_mode": true
+    },
+    "metrics": {
+      "pacer_cold_mode": 1.0,
+      "pacer_cold_mode_transitions_total{to=\"off\"}": 0.0,
+      "pacer_cold_mode_transitions_total{to=\"on\"}": 1.0,
+      "pacer_effective_max_in_flight": 12.0,
+      "pacer_prefill_tokens_per_sec": 26247.2,
+      "pacer_prefix_hit_rate": 0.4
+    },
+    "cold_events": [
+      {
+        "ts": 1795400145.166,
+        "event": "cold_mode_on",
+        "prefix_hit_rate": 0.4,
+        "threshold": 0.6,
+        "windows": 2,
+        "window_seconds": 1.5,
+        "configured_max_in_flight": 16,
+        "effective_max_in_flight": 12,
+        "prefill_tokens_per_sec": 25549.4
+      },
+      {
+        "ts": 1795400145.166,
+        "event": "effective_max_in_flight",
+        "prefix_hit_rate": 0.4
+      }
+    ],
+    "request_ok": true
+  },
+  "cold_off": {
+    "queue_status": {
+      "cold_mode": false,
+      "effective_max_in_flight": 16,
+      "max_in_flight": 16,
+      "eta_model": "hot",
+      "prefix_hit_rate": 0.85,
+      "prefill_tokens_per_sec": 25613.8,
+      "in_flight": 0,
+      "queue_depth": 0
+    },
+    "config_cold": {
+      "pace_ms": 100,
+      "aging_seconds": 60.0,
+      "max_wait_seconds": 600.0,
+      "max_queue_wait_seconds": 300.0,
+      "max_body_bytes": 8388608,
+      "length_routing": true,
+      "engine_base": "http://127.0.0.1:6299",
+      "cold_adapt_enabled": true,
+      "cold_hit_threshold": 0.6,
+      "cold_hit_recover": 0.8,
+      "cold_max_in_flight": 12,
+      "cold_window_seconds": 1.5,
+      "cold_windows": 2
+    },
+    "readyz": {
+      "ok": true,
+      "effective_max_in_flight": 16,
+      "cold_mode": false
+    },
+    "metrics": {
+      "pacer_cold_mode": 0.0,
+      "pacer_cold_mode_transitions_total{to=\"off\"}": 1.0,
+      "pacer_cold_mode_transitions_total{to=\"on\"}": 1.0,
+      "pacer_effective_max_in_flight": 16.0,
+      "pacer_prefill_tokens_per_sec": 26067.6,
+      "pacer_prefix_hit_rate": 0.85
+    },
+    "cold_events": [
+      {
+        "ts": 1795400145.166,
+        "event": "cold_mode_on",
+        "prefix_hit_rate": 0.4,
+        "threshold": 0.6,
+        "windows": 2,
+        "window_seconds": 1.5,
+        "configured_max_in_flight": 16,
+        "effective_max_in_flight": 12,
+        "prefill_tokens_per_sec": 25549.4
+      },
+      {
+        "ts": 1795400145.166,
+        "event": "effective_max_in_flight",
+        "prefix_hit_rate": 0.4
+      },
+      {
+        "ts": 1795400152.909,
+        "event": "cold_mode_off",
+        "prefix_hit_rate": 0.85,
+        "recover": 0.8,
+        "windows": 2,
+        "window_seconds": 1.5,
+        "configured_max_in_flight": 16,
+        "effective_max_in_flight": 16,
+        "prefill_tokens_per_sec": 25613.8
+      },
+      {
+        "ts": 1795400152.909,
+        "event": "effective_max_in_flight",
+        "prefix_hit_rate": 0.85
+      }
+    ],
+    "request_ok": true
+  },
+  "pacer_log_cold_slice": [
+    "{\"ts\": 1795400140.455, \"event\": \"startup\", \"host\": \"127.0.0.1\", \"port\": 6297, \"engine\": \"http://127.0.0.1:6299\", \"max_in_flight\": 16, \"pace_ms\": 100, \"aging_seconds\": 60.0, \"kv_high\": 0.8, \"kv_low\": 0.7, \"length_routing\": true, \"db_path\": \"C:\\\\Users\\\\ASUS\\\\Desktop\\\\workspace\\\\pacer\\\\evidence\\\\e127_coldfix\\\\live_cold_mode.db\", \"max_body_bytes\": 8388608, \"max_queue_wait_seconds\": 300.0, \"stall_seconds\": 60.0, \"forward_stall_seconds\": 5.0, \"terminal_ttl_seconds\": 86400.0, \"cold_adapt_enabled\": true, \"cold_hit_threshold\": 0.6, \"cold_hit_recover\": 0.8, \"cold_max_in_flight\": 12, \"cold_window_seconds\": 1.5, \"cold_windows\": 2}",
+    "{\"ts\": 1795400145.166, \"event\": \"cold_mode_on\", \"prefix_hit_rate\": 0.4, \"threshold\": 0.6, \"windows\": 2, \"window_seconds\": 1.5, \"configured_max_in_flight\": 16, \"effective_max_in_flight\": 12, \"prefill_tokens_per_sec\": 25549.4}",
+    "{\"ts\": 1795400145.166, \"event\": \"effective_max_in_flight\", \"value\": 12, \"configured\": 16, \"cold_mode\": true, \"prefix_hit_rate\": 0.4, \"in_flight\": 0, \"queue_depth\": 0}",
+    "{\"ts\": 1795400152.909, \"event\": \"cold_mode_off\", \"prefix_hit_rate\": 0.85, \"recover\": 0.8, \"windows\": 2, \"window_seconds\": 1.5, \"configured_max_in_flight\": 16, \"effective_max_in_flight\": 16, \"prefill_tokens_per_sec\": 25613.8}",
+    "{\"ts\": 1795400152.909, \"event\": \"effective_max_in_flight\", \"value\": 16, \"configured\": 16, \"cold_mode\": false, \"prefix_hit_rate\": 0.85, \"in_flight\": 0, \"queue_depth\": 0}"
+  ]
+}

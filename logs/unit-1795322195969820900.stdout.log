@@ -1,0 +1,6 @@
+{"ts": 1795322197.361, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 1, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-5\\test_r3_starvation_warning0\\pacer.db"}
+{"ts": 1795322198.647, "event": "enqueue", "request_id": "0f037cc6e6164540a80ee59f5ff9c3a5", "tier": 0, "est_tokens": 1, "stream": true}
+{"ts": 1795322198.647, "event": "release", "request_id": "0f037cc6e6164540a80ee59f5ff9c3a5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795322199.074, "event": "enqueue", "request_id": "0df994a870554cab9bbbd91fcc471c73", "tier": 20, "est_tokens": 1, "stream": true}
+{"ts": 1795322199.162, "event": "first_byte", "request_id": "0f037cc6e6164540a80ee59f5ff9c3a5", "ttft_ms": 515.0}
+{"ts": 1795322200.38, "event": "starvation_warning", "request_id": "0df994a870554cab9bbbd91fcc471c73", "tier": 20, "waited_s": 1.3, "max_wait_seconds": 0.5}

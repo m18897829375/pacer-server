@@ -1,0 +1,29 @@
+# TYPE pacer_accounting_violations_total counter
+# TYPE pacer_aging_promotions_total counter
+# TYPE pacer_cancelled_total counter
+# TYPE pacer_completed_total counter
+# TYPE pacer_enqueued_total counter
+# TYPE pacer_failed_total counter
+# TYPE pacer_forward_stalls_total counter
+# TYPE pacer_forward_start_delay_ms histogram
+# TYPE pacer_gate_open gauge
+# TYPE pacer_gate_transitions_total counter
+# TYPE pacer_in_flight gauge
+pacer_in_flight 0.0
+# TYPE pacer_internal_errors_total counter
+# TYPE pacer_kv_degraded gauge
+pacer_kv_degraded 0.0
+# TYPE pacer_kv_usage_perc gauge
+pacer_kv_usage_perc 0.0
+# TYPE pacer_loop_errors_total counter
+# TYPE pacer_oldest_queue_wait_seconds gauge
+pacer_oldest_queue_wait_seconds 0.0
+# TYPE pacer_queue_depth gauge
+pacer_queue_depth{tier="0"} 0.0
+pacer_queue_depth{tier="10"} 0.0
+pacer_queue_depth{tier="20"} 0.0
+# TYPE pacer_queue_wait_seconds histogram
+# TYPE pacer_released_total counter
+# TYPE pacer_scheduler_stall_total counter
+# TYPE pacer_scheduler_stalled gauge
+# TYPE pacer_stream_errors_total counter

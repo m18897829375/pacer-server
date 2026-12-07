@@ -1,0 +1,239 @@
+{
+  "kind": "disconnect",
+  "base": "http://127.0.0.1:6020",
+  "n": 2,
+  "note": "client aborts right after the first content chunk; Pacer must keep the slot until the upstream finishes and then release it (B1/B3)",
+  "snapshots": [
+    {
+      "label": "before",
+      "t_unix": 1795340716.711,
+      "metrics": {
+        "pacer_completed_total": 367.0,
+        "pacer_enqueued_total": 332.0,
+        "pacer_failed_total": 10.0,
+        "pacer_in_flight": 0.0,
+        "pacer_oldest_queue_wait_seconds": 0.0,
+        "pacer_queue_depth": 0.0,
+        "pacer_released_total": 377.0
+      },
+      "queue_status": {
+        "in_flight": 0,
+        "queue_depth": 0,
+        "tiers": {
+          "0": 0,
+          "10": 0,
+          "20": 0
+        },
+        "oldest_wait_seconds": 0.0,
+        "stalled": false,
+        "gate": {
+          "open": true,
+          "kv_usage_perc": 0.0,
+          "kv_high": 0.8,
+          "kv_low": 0.7,
+          "degraded": false
+        },
+        "release_rate_per_min": 0
+      },
+      "healthz": {
+        "ok": true,
+        "uptime_s": 525.1,
+        "in_flight": 0,
+        "queue_depth": 0,
+        "loops": {
+          "release": 453.0,
+          "aging": 156.0
+        },
+        "stalled": false
+      }
+    },
+    {
+      "label": "t+5s",
+      "since_abort_s": 5.01,
+      "t_unix": 1795340722.012,
+      "metrics": {
+        "pacer_completed_total": 367.0,
+        "pacer_enqueued_total": 332.0,
+        "pacer_failed_total": 12.0,
+        "pacer_in_flight": 0.0,
+        "pacer_oldest_queue_wait_seconds": 0.0,
+        "pacer_queue_depth": 0.0,
+        "pacer_released_total": 379.0
+      },
+      "queue_status": {
+        "in_flight": 0,
+        "queue_depth": 0,
+        "tiers": {
+          "0": 0,
+          "10": 0,
+          "20": 0
+        },
+        "oldest_wait_seconds": 0.0,
+        "stalled": false,
+        "gate": {
+          "open": true,
+          "kv_usage_perc": 0.0,
+          "kv_high": 0.8,
+          "kv_low": 0.7,
+          "degraded": false
+        },
+        "release_rate_per_min": 2
+      },
+      "healthz": {
+        "ok": true,
+        "uptime_s": 530.4,
+        "in_flight": 0,
+        "queue_depth": 0,
+        "loops": {
+          "release": 984.0,
+          "aging": 422.0
+        },
+        "stalled": false
+      }
+    },
+    {
+      "label": "t+15s",
+      "since_abort_s": 15.02,
+      "t_unix": 1795340732.029,
+      "metrics": {
+        "pacer_completed_total": 367.0,
+        "pacer_enqueued_total": 332.0,
+        "pacer_failed_total": 12.0,
+        "pacer_in_flight": 0.0,
+        "pacer_oldest_queue_wait_seconds": 0.0,
+        "pacer_queue_depth": 0.0,
+        "pacer_released_total": 379.0
+      },
+      "queue_status": {
+        "in_flight": 0,
+        "queue_depth": 0,
+        "tiers": {
+          "0": 0,
+          "10": 0,
+          "20": 0
+        },
+        "oldest_wait_seconds": 0.0,
+        "stalled": false,
+        "gate": {
+          "open": true,
+          "kv_usage_perc": 0.0,
+          "kv_high": 0.8,
+          "kv_low": 0.7,
+          "degraded": false
+        },
+        "release_rate_per_min": 2
+      },
+      "healthz": {
+        "ok": true,
+        "uptime_s": 540.4,
+        "in_flight": 0,
+        "queue_depth": 0,
+        "loops": {
+          "release": 0.0,
+          "aging": 360.0
+        },
+        "stalled": false
+      }
+    },
+    {
+      "label": "t+30s",
+      "since_abort_s": 30.02,
+      "t_unix": 1795340747.029,
+      "metrics": {
+        "pacer_completed_total": 367.0,
+        "pacer_enqueued_total": 332.0,
+        "pacer_failed_total": 12.0,
+        "pacer_in_flight": 0.0,
+        "pacer_oldest_queue_wait_seconds": 0.0,
+        "pacer_queue_depth": 0.0,
+        "pacer_released_total": 379.0
+      },
+      "queue_status": {
+        "in_flight": 0,
+        "queue_depth": 0,
+        "tiers": {
+          "0": 0,
+          "10": 0,
+          "20": 0
+        },
+        "oldest_wait_seconds": 0.0,
+        "stalled": false,
+        "gate": {
+          "open": true,
+          "kv_usage_perc": 0.0,
+          "kv_high": 0.8,
+          "kv_low": 0.7,
+          "degraded": false
+        },
+        "release_rate_per_min": 2
+      },
+      "healthz": {
+        "ok": true,
+        "uptime_s": 555.4,
+        "in_flight": 0,
+        "queue_depth": 0,
+        "loops": {
+          "release": 860.0,
+          "aging": 188.0
+        },
+        "stalled": false
+      }
+    }
+  ],
+  "requests": [
+    {
+      "rid": "e122-disc-1",
+      "submitted_at_unix": 1795340716.7105,
+      "status_code": 200,
+      "first_chunk_at_unix": 1795340716.9125,
+      "ttft_s": 0.202,
+      "closed_at_unix": 1795340716.9135,
+      "aborted": true,
+      "submitted_offset_s": 0.0,
+      "final_status": {
+        "tier": 0,
+        "status": "failed",
+        "enqueue_ts": 1795340716.7125144,
+        "release_ts": 1795340716.7145176,
+        "done_ts": 1795340716.9135146,
+        "error": "stream_ended_early",
+        "promotions": 0
+      }
+    },
+    {
+      "rid": "e122-disc-2",
+      "submitted_at_unix": 1795340716.7115,
+      "status_code": 200,
+      "first_chunk_at_unix": 1795340716.9995,
+      "ttft_s": 0.288,
+      "closed_at_unix": 1795340716.9995,
+      "aborted": true,
+      "submitted_offset_s": 0.001,
+      "final_status": {
+        "tier": 0,
+        "status": "failed",
+        "enqueue_ts": 1795340716.7155173,
+        "release_ts": 1795340716.7175162,
+        "done_ts": 1795340717.000515,
+        "error": "stream_ended_early",
+        "promotions": 0
+      }
+    }
+  ],
+  "verdict": {
+    "in_flight_at_t30": 0.0,
+    "queue_depth_at_t30": 0.0,
+    "accounting_violations_total": 0.0,
+    "loop_errors_total": 0.0,
+    "scheduler_stall_total": 0.0,
+    "internal_errors_total": 0.0,
+    "stalled_flag": false,
+    "completed_total": 367.0,
+    "failed_total": 12.0,
+    "final_statuses": [
+      "failed",
+      "failed"
+    ],
+    "PASS": true
+  }
+}

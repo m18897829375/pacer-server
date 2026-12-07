@@ -1,0 +1,1154 @@
+{"ts": 1795340620.365, "event": "startup", "host": "127.0.0.1", "port": 6021, "engine": "http://127.0.0.1:6017", "max_in_flight": 12, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\e122\\repro\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0}
+{"ts": 1795340629.736, "event": "enqueue", "request_id": "repro-r1-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.737, "event": "release", "request_id": "repro-r1-0", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340629.738, "event": "enqueue", "request_id": "repro-r1-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.738, "event": "release", "request_id": "repro-r1-1", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340629.739, "event": "enqueue", "request_id": "repro-r1-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.739, "event": "release", "request_id": "repro-r1-2", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340629.739, "event": "enqueue", "request_id": "repro-r1-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.74, "event": "release", "request_id": "repro-r1-3", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340629.74, "event": "enqueue", "request_id": "repro-r1-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.74, "event": "release", "request_id": "repro-r1-4", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340629.741, "event": "enqueue", "request_id": "repro-r1-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.741, "event": "release", "request_id": "repro-r1-5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340629.741, "event": "enqueue", "request_id": "repro-r1-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.742, "event": "release", "request_id": "repro-r1-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340629.742, "event": "enqueue", "request_id": "repro-r1-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.742, "event": "release", "request_id": "repro-r1-7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340629.743, "event": "enqueue", "request_id": "repro-r1-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.743, "event": "release", "request_id": "repro-r1-8", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340629.743, "event": "enqueue", "request_id": "repro-r1-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.744, "event": "release", "request_id": "repro-r1-9", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340629.744, "event": "enqueue", "request_id": "repro-r1-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.744, "event": "release", "request_id": "repro-r1-10", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340629.745, "event": "enqueue", "request_id": "repro-r1-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.745, "event": "release", "request_id": "repro-r1-11", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340629.746, "event": "enqueue", "request_id": "repro-r1-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.746, "event": "enqueue", "request_id": "repro-r1-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.746, "event": "enqueue", "request_id": "repro-r1-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.747, "event": "enqueue", "request_id": "repro-r1-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.747, "event": "enqueue", "request_id": "repro-r1-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.748, "event": "enqueue", "request_id": "repro-r1-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.748, "event": "enqueue", "request_id": "repro-r1-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.749, "event": "enqueue", "request_id": "repro-r1-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.749, "event": "enqueue", "request_id": "repro-r1-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.749, "event": "enqueue", "request_id": "repro-r1-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.75, "event": "enqueue", "request_id": "repro-r1-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340629.75, "event": "enqueue", "request_id": "repro-r1-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340630.003, "event": "first_byte", "request_id": "repro-r1-0", "ttft_ms": 250.0}
+{"ts": 1795340630.005, "event": "fail", "request_id": "repro-r1-0", "stream": true, "e2e_ms": 250.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.006, "event": "release", "request_id": "repro-r1-12", "tier": 0, "mode": "paced", "wait_ms": 266.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340630.503, "event": "first_byte", "request_id": "repro-r1-5", "ttft_ms": 750.0}
+{"ts": 1795340630.504, "event": "first_byte", "request_id": "repro-r1-6", "ttft_ms": 750.0}
+{"ts": 1795340630.504, "event": "first_byte", "request_id": "repro-r1-7", "ttft_ms": 750.0}
+{"ts": 1795340630.505, "event": "first_byte", "request_id": "repro-r1-1", "ttft_ms": 750.0}
+{"ts": 1795340630.505, "event": "first_byte", "request_id": "repro-r1-8", "ttft_ms": 750.0}
+{"ts": 1795340630.506, "event": "first_byte", "request_id": "repro-r1-9", "ttft_ms": 750.0}
+{"ts": 1795340630.506, "event": "first_byte", "request_id": "repro-r1-2", "ttft_ms": 750.0}
+{"ts": 1795340630.506, "event": "first_byte", "request_id": "repro-r1-10", "ttft_ms": 750.0}
+{"ts": 1795340630.51, "event": "fail", "request_id": "repro-r1-5", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.512, "event": "fail", "request_id": "repro-r1-6", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.513, "event": "release", "request_id": "repro-r1-13", "tier": 0, "mode": "paced", "wait_ms": 766.0, "in_flight": 11, "queue_depth": 10}
+{"ts": 1795340630.513, "event": "fail", "request_id": "repro-r1-7", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.514, "event": "fail", "request_id": "repro-r1-1", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.514, "event": "fail", "request_id": "repro-r1-8", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.515, "event": "fail", "request_id": "repro-r1-9", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.515, "event": "fail", "request_id": "repro-r1-2", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.515, "event": "fail", "request_id": "repro-r1-10", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.541, "event": "first_byte", "request_id": "repro-r1-3", "ttft_ms": 781.0}
+{"ts": 1795340630.542, "event": "first_byte", "request_id": "repro-r1-11", "ttft_ms": 781.0}
+{"ts": 1795340630.542, "event": "first_byte", "request_id": "repro-r1-4", "ttft_ms": 781.0}
+{"ts": 1795340630.545, "event": "fail", "request_id": "repro-r1-3", "stream": true, "e2e_ms": 781.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.546, "event": "fail", "request_id": "repro-r1-11", "stream": true, "e2e_ms": 781.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.546, "event": "fail", "request_id": "repro-r1-4", "stream": true, "e2e_ms": 797.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.586, "event": "first_byte", "request_id": "repro-r1-12", "ttft_ms": 578.0}
+{"ts": 1795340630.588, "event": "fail", "request_id": "repro-r1-12", "stream": true, "e2e_ms": 578.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.615, "event": "release", "request_id": "repro-r1-14", "tier": 0, "mode": "paced", "wait_ms": 875.0, "in_flight": 2, "queue_depth": 9}
+{"ts": 1795340630.731, "event": "first_byte", "request_id": "repro-r1-13", "ttft_ms": 203.0}
+{"ts": 1795340630.732, "event": "release", "request_id": "repro-r1-15", "tier": 0, "mode": "paced", "wait_ms": 985.0, "in_flight": 3, "queue_depth": 8}
+{"ts": 1795340630.735, "event": "fail", "request_id": "repro-r1-13", "stream": true, "e2e_ms": 218.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340630.83, "event": "release", "request_id": "repro-r1-16", "tier": 0, "mode": "paced", "wait_ms": 1094.0, "in_flight": 3, "queue_depth": 7}
+{"ts": 1795340630.834, "event": "first_byte", "request_id": "repro-r1-14", "ttft_ms": 219.0}
+{"ts": 1795340630.836, "event": "complete", "request_id": "repro-r1-14", "stream": true, "e2e_ms": 219.0, "out_tokens": 0}
+{"ts": 1795340630.94, "event": "release", "request_id": "repro-r1-17", "tier": 0, "mode": "paced", "wait_ms": 1204.0, "in_flight": 3, "queue_depth": 6}
+{"ts": 1795340631.03, "event": "first_byte", "request_id": "repro-r1-15", "ttft_ms": 312.0}
+{"ts": 1795340631.034, "event": "fail", "request_id": "repro-r1-15", "stream": true, "e2e_ms": 312.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340631.046, "event": "release", "request_id": "repro-r1-18", "tier": 0, "mode": "paced", "wait_ms": 1313.0, "in_flight": 3, "queue_depth": 5}
+{"ts": 1795340631.08, "event": "first_byte", "request_id": "repro-r1-16", "ttft_ms": 250.0}
+{"ts": 1795340631.083, "event": "fail", "request_id": "repro-r1-16", "stream": true, "e2e_ms": 250.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340631.12, "event": "first_byte", "request_id": "repro-r1-17", "ttft_ms": 171.0}
+{"ts": 1795340631.122, "event": "complete", "request_id": "repro-r1-17", "stream": true, "e2e_ms": 171.0, "out_tokens": 0}
+{"ts": 1795340631.159, "event": "release", "request_id": "repro-r1-19", "tier": 0, "mode": "paced", "wait_ms": 1422.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340631.266, "event": "release", "request_id": "repro-r1-20", "tier": 0, "mode": "paced", "wait_ms": 1532.0, "in_flight": 3, "queue_depth": 3}
+{"ts": 1795340631.286, "event": "first_byte", "request_id": "repro-r1-18", "ttft_ms": 234.0}
+{"ts": 1795340631.288, "event": "fail", "request_id": "repro-r1-18", "stream": true, "e2e_ms": 234.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340631.292, "event": "first_byte", "request_id": "repro-r1-19", "ttft_ms": 125.0}
+{"ts": 1795340631.294, "event": "fail", "request_id": "repro-r1-19", "stream": true, "e2e_ms": 125.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340631.374, "event": "release", "request_id": "repro-r1-21", "tier": 0, "mode": "paced", "wait_ms": 1641.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340631.402, "event": "first_byte", "request_id": "repro-r1-20", "ttft_ms": 125.0}
+{"ts": 1795340631.404, "event": "fail", "request_id": "repro-r1-20", "stream": true, "e2e_ms": 125.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340631.499, "event": "release", "request_id": "repro-r1-22", "tier": 0, "mode": "paced", "wait_ms": 1766.0, "in_flight": 2, "queue_depth": 1}
+{"ts": 1795340631.577, "event": "first_byte", "request_id": "repro-r1-21", "ttft_ms": 203.0}
+{"ts": 1795340631.579, "event": "complete", "request_id": "repro-r1-21", "stream": true, "e2e_ms": 203.0, "out_tokens": 0}
+{"ts": 1795340631.608, "event": "release", "request_id": "repro-r1-23", "tier": 0, "mode": "paced", "wait_ms": 1875.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340631.694, "event": "first_byte", "request_id": "repro-r1-22", "ttft_ms": 188.0}
+{"ts": 1795340631.696, "event": "fail", "request_id": "repro-r1-22", "stream": true, "e2e_ms": 188.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340631.772, "event": "first_byte", "request_id": "repro-r1-23", "ttft_ms": 157.0}
+{"ts": 1795340631.774, "event": "complete", "request_id": "repro-r1-23", "stream": true, "e2e_ms": 157.0, "out_tokens": 0}
+{"ts": 1795340632.82, "event": "enqueue", "request_id": "repro-r2-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.82, "event": "release", "request_id": "repro-r2-0", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340632.821, "event": "enqueue", "request_id": "repro-r2-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.821, "event": "release", "request_id": "repro-r2-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340632.821, "event": "enqueue", "request_id": "repro-r2-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.822, "event": "release", "request_id": "repro-r2-2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340632.822, "event": "enqueue", "request_id": "repro-r2-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.822, "event": "release", "request_id": "repro-r2-3", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340632.823, "event": "enqueue", "request_id": "repro-r2-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.823, "event": "release", "request_id": "repro-r2-4", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340632.823, "event": "enqueue", "request_id": "repro-r2-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.824, "event": "release", "request_id": "repro-r2-5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340632.824, "event": "enqueue", "request_id": "repro-r2-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.825, "event": "release", "request_id": "repro-r2-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340632.825, "event": "enqueue", "request_id": "repro-r2-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.825, "event": "release", "request_id": "repro-r2-7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340632.826, "event": "enqueue", "request_id": "repro-r2-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.826, "event": "release", "request_id": "repro-r2-8", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340632.827, "event": "enqueue", "request_id": "repro-r2-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.827, "event": "release", "request_id": "repro-r2-9", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340632.827, "event": "enqueue", "request_id": "repro-r2-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.827, "event": "release", "request_id": "repro-r2-10", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340632.828, "event": "enqueue", "request_id": "repro-r2-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.828, "event": "release", "request_id": "repro-r2-11", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340632.828, "event": "enqueue", "request_id": "repro-r2-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.829, "event": "enqueue", "request_id": "repro-r2-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.829, "event": "enqueue", "request_id": "repro-r2-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.83, "event": "enqueue", "request_id": "repro-r2-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.83, "event": "enqueue", "request_id": "repro-r2-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.831, "event": "enqueue", "request_id": "repro-r2-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.831, "event": "enqueue", "request_id": "repro-r2-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.832, "event": "enqueue", "request_id": "repro-r2-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.832, "event": "enqueue", "request_id": "repro-r2-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.833, "event": "enqueue", "request_id": "repro-r2-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.833, "event": "enqueue", "request_id": "repro-r2-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340632.833, "event": "enqueue", "request_id": "repro-r2-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340633.038, "event": "first_byte", "request_id": "repro-r2-0", "ttft_ms": 203.0}
+{"ts": 1795340633.04, "event": "fail", "request_id": "repro-r2-0", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.041, "event": "release", "request_id": "repro-r2-12", "tier": 0, "mode": "paced", "wait_ms": 218.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340633.236, "event": "first_byte", "request_id": "repro-r2-3", "ttft_ms": 406.0}
+{"ts": 1795340633.237, "event": "first_byte", "request_id": "repro-r2-1", "ttft_ms": 406.0}
+{"ts": 1795340633.237, "event": "first_byte", "request_id": "repro-r2-4", "ttft_ms": 406.0}
+{"ts": 1795340633.238, "event": "first_byte", "request_id": "repro-r2-2", "ttft_ms": 406.0}
+{"ts": 1795340633.238, "event": "first_byte", "request_id": "repro-r2-5", "ttft_ms": 406.0}
+{"ts": 1795340633.241, "event": "fail", "request_id": "repro-r2-3", "stream": true, "e2e_ms": 406.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.242, "event": "fail", "request_id": "repro-r2-1", "stream": true, "e2e_ms": 406.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.243, "event": "release", "request_id": "repro-r2-13", "tier": 0, "mode": "paced", "wait_ms": 421.0, "in_flight": 11, "queue_depth": 10}
+{"ts": 1795340633.244, "event": "fail", "request_id": "repro-r2-4", "stream": true, "e2e_ms": 406.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.245, "event": "fail", "request_id": "repro-r2-2", "stream": true, "e2e_ms": 406.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.245, "event": "fail", "request_id": "repro-r2-5", "stream": true, "e2e_ms": 406.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.343, "event": "release", "request_id": "repro-r2-14", "tier": 0, "mode": "paced", "wait_ms": 531.0, "in_flight": 9, "queue_depth": 9}
+{"ts": 1795340633.47, "event": "release", "request_id": "repro-r2-15", "tier": 0, "mode": "paced", "wait_ms": 656.0, "in_flight": 10, "queue_depth": 8}
+{"ts": 1795340633.555, "event": "first_byte", "request_id": "repro-r2-6", "ttft_ms": 719.0}
+{"ts": 1795340633.556, "event": "first_byte", "request_id": "repro-r2-7", "ttft_ms": 719.0}
+{"ts": 1795340633.557, "event": "first_byte", "request_id": "repro-r2-8", "ttft_ms": 719.0}
+{"ts": 1795340633.557, "event": "first_byte", "request_id": "repro-r2-9", "ttft_ms": 719.0}
+{"ts": 1795340633.558, "event": "first_byte", "request_id": "repro-r2-10", "ttft_ms": 719.0}
+{"ts": 1795340633.558, "event": "first_byte", "request_id": "repro-r2-11", "ttft_ms": 719.0}
+{"ts": 1795340633.562, "event": "fail", "request_id": "repro-r2-6", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.563, "event": "fail", "request_id": "repro-r2-7", "stream": true, "e2e_ms": 735.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.564, "event": "fail", "request_id": "repro-r2-8", "stream": true, "e2e_ms": 735.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.564, "event": "fail", "request_id": "repro-r2-9", "stream": true, "e2e_ms": 735.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.565, "event": "fail", "request_id": "repro-r2-10", "stream": true, "e2e_ms": 735.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.565, "event": "fail", "request_id": "repro-r2-11", "stream": true, "e2e_ms": 735.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.577, "event": "release", "request_id": "repro-r2-16", "tier": 0, "mode": "paced", "wait_ms": 765.0, "in_flight": 5, "queue_depth": 7}
+{"ts": 1795340633.636, "event": "first_byte", "request_id": "repro-r2-12", "ttft_ms": 594.0}
+{"ts": 1795340633.638, "event": "fail", "request_id": "repro-r2-12", "stream": true, "e2e_ms": 594.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.701, "event": "release", "request_id": "repro-r2-17", "tier": 0, "mode": "paced", "wait_ms": 875.0, "in_flight": 5, "queue_depth": 6}
+{"ts": 1795340633.779, "event": "first_byte", "request_id": "repro-r2-14", "ttft_ms": 422.0}
+{"ts": 1795340633.779, "event": "first_byte", "request_id": "repro-r2-13", "ttft_ms": 532.0}
+{"ts": 1795340633.783, "event": "fail", "request_id": "repro-r2-14", "stream": true, "e2e_ms": 437.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.784, "event": "fail", "request_id": "repro-r2-13", "stream": true, "e2e_ms": 547.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.796, "event": "release", "request_id": "repro-r2-18", "tier": 0, "mode": "paced", "wait_ms": 984.0, "in_flight": 4, "queue_depth": 5}
+{"ts": 1795340633.873, "event": "first_byte", "request_id": "repro-r2-15", "ttft_ms": 390.0}
+{"ts": 1795340633.875, "event": "fail", "request_id": "repro-r2-15", "stream": true, "e2e_ms": 406.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.905, "event": "release", "request_id": "repro-r2-19", "tier": 0, "mode": "paced", "wait_ms": 1093.0, "in_flight": 4, "queue_depth": 4}
+{"ts": 1795340633.945, "event": "first_byte", "request_id": "repro-r2-16", "ttft_ms": 360.0}
+{"ts": 1795340633.948, "event": "fail", "request_id": "repro-r2-16", "stream": true, "e2e_ms": 360.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340633.99, "event": "first_byte", "request_id": "repro-r2-17", "ttft_ms": 296.0}
+{"ts": 1795340633.992, "event": "fail", "request_id": "repro-r2-17", "stream": true, "e2e_ms": 296.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340634.025, "event": "release", "request_id": "repro-r2-20", "tier": 0, "mode": "paced", "wait_ms": 1203.0, "in_flight": 3, "queue_depth": 3}
+{"ts": 1795340634.109, "event": "first_byte", "request_id": "repro-r2-18", "ttft_ms": 312.0}
+{"ts": 1795340634.113, "event": "fail", "request_id": "repro-r2-18", "stream": true, "e2e_ms": 312.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340634.123, "event": "release", "request_id": "repro-r2-21", "tier": 0, "mode": "paced", "wait_ms": 1312.0, "in_flight": 3, "queue_depth": 2}
+{"ts": 1795340634.15, "event": "first_byte", "request_id": "repro-r2-19", "ttft_ms": 235.0}
+{"ts": 1795340634.152, "event": "fail", "request_id": "repro-r2-19", "stream": true, "e2e_ms": 235.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340634.231, "event": "first_byte", "request_id": "repro-r2-20", "ttft_ms": 203.0}
+{"ts": 1795340634.233, "event": "release", "request_id": "repro-r2-22", "tier": 0, "mode": "paced", "wait_ms": 1421.0, "in_flight": 3, "queue_depth": 1}
+{"ts": 1795340634.235, "event": "fail", "request_id": "repro-r2-20", "stream": true, "e2e_ms": 218.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340634.319, "event": "first_byte", "request_id": "repro-r2-21", "ttft_ms": 188.0}
+{"ts": 1795340634.321, "event": "fail", "request_id": "repro-r2-21", "stream": true, "e2e_ms": 188.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340634.35, "event": "release", "request_id": "repro-r2-23", "tier": 0, "mode": "paced", "wait_ms": 1531.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340634.428, "event": "first_byte", "request_id": "repro-r2-22", "ttft_ms": 188.0}
+{"ts": 1795340634.43, "event": "complete", "request_id": "repro-r2-22", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340634.561, "event": "first_byte", "request_id": "repro-r2-23", "ttft_ms": 219.0}
+{"ts": 1795340634.564, "event": "fail", "request_id": "repro-r2-23", "stream": true, "e2e_ms": 219.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340635.606, "event": "enqueue", "request_id": "repro-r3-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.607, "event": "release", "request_id": "repro-r3-18", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340635.608, "event": "enqueue", "request_id": "repro-r3-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.608, "event": "release", "request_id": "repro-r3-19", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340635.608, "event": "enqueue", "request_id": "repro-r3-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.609, "event": "release", "request_id": "repro-r3-20", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340635.609, "event": "enqueue", "request_id": "repro-r3-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.61, "event": "release", "request_id": "repro-r3-21", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340635.61, "event": "enqueue", "request_id": "repro-r3-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.61, "event": "release", "request_id": "repro-r3-22", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340635.611, "event": "enqueue", "request_id": "repro-r3-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.611, "event": "release", "request_id": "repro-r3-23", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340635.612, "event": "enqueue", "request_id": "repro-r3-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.612, "event": "release", "request_id": "repro-r3-0", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340635.612, "event": "enqueue", "request_id": "repro-r3-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.612, "event": "release", "request_id": "repro-r3-1", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340635.613, "event": "enqueue", "request_id": "repro-r3-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.613, "event": "release", "request_id": "repro-r3-2", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340635.614, "event": "enqueue", "request_id": "repro-r3-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.614, "event": "release", "request_id": "repro-r3-3", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340635.614, "event": "enqueue", "request_id": "repro-r3-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.615, "event": "release", "request_id": "repro-r3-4", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340635.615, "event": "enqueue", "request_id": "repro-r3-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.615, "event": "release", "request_id": "repro-r3-5", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340635.615, "event": "enqueue", "request_id": "repro-r3-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.616, "event": "enqueue", "request_id": "repro-r3-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.616, "event": "enqueue", "request_id": "repro-r3-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.617, "event": "enqueue", "request_id": "repro-r3-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.617, "event": "enqueue", "request_id": "repro-r3-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.617, "event": "enqueue", "request_id": "repro-r3-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.618, "event": "enqueue", "request_id": "repro-r3-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.618, "event": "enqueue", "request_id": "repro-r3-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.618, "event": "enqueue", "request_id": "repro-r3-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.618, "event": "enqueue", "request_id": "repro-r3-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.619, "event": "enqueue", "request_id": "repro-r3-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.619, "event": "enqueue", "request_id": "repro-r3-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340635.802, "event": "first_byte", "request_id": "repro-r3-18", "ttft_ms": 188.0}
+{"ts": 1795340635.804, "event": "fail", "request_id": "repro-r3-18", "stream": true, "e2e_ms": 188.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340635.805, "event": "release", "request_id": "repro-r3-6", "tier": 0, "mode": "paced", "wait_ms": 203.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340636.213, "event": "first_byte", "request_id": "repro-r3-22", "ttft_ms": 594.0}
+{"ts": 1795340636.214, "event": "first_byte", "request_id": "repro-r3-19", "ttft_ms": 594.0}
+{"ts": 1795340636.214, "event": "first_byte", "request_id": "repro-r3-23", "ttft_ms": 594.0}
+{"ts": 1795340636.215, "event": "first_byte", "request_id": "repro-r3-20", "ttft_ms": 594.0}
+{"ts": 1795340636.218, "event": "fail", "request_id": "repro-r3-22", "stream": true, "e2e_ms": 594.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.218, "event": "first_byte", "request_id": "repro-r3-0", "ttft_ms": 610.0}
+{"ts": 1795340636.219, "event": "first_byte", "request_id": "repro-r3-1", "ttft_ms": 610.0}
+{"ts": 1795340636.219, "event": "first_byte", "request_id": "repro-r3-2", "ttft_ms": 610.0}
+{"ts": 1795340636.22, "event": "first_byte", "request_id": "repro-r3-21", "ttft_ms": 610.0}
+{"ts": 1795340636.22, "event": "first_byte", "request_id": "repro-r3-3", "ttft_ms": 594.0}
+{"ts": 1795340636.221, "event": "release", "request_id": "repro-r3-7", "tier": 0, "mode": "paced", "wait_ms": 625.0, "in_flight": 12, "queue_depth": 10}
+{"ts": 1795340636.221, "event": "fail", "request_id": "repro-r3-19", "stream": true, "e2e_ms": 594.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.222, "event": "fail", "request_id": "repro-r3-23", "stream": true, "e2e_ms": 610.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.223, "event": "fail", "request_id": "repro-r3-20", "stream": true, "e2e_ms": 610.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.226, "event": "fail", "request_id": "repro-r3-0", "stream": true, "e2e_ms": 610.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.227, "event": "fail", "request_id": "repro-r3-1", "stream": true, "e2e_ms": 610.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.227, "event": "fail", "request_id": "repro-r3-2", "stream": true, "e2e_ms": 610.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.228, "event": "fail", "request_id": "repro-r3-21", "stream": true, "e2e_ms": 610.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.228, "event": "fail", "request_id": "repro-r3-3", "stream": true, "e2e_ms": 594.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.338, "event": "first_byte", "request_id": "repro-r3-4", "ttft_ms": 703.0}
+{"ts": 1795340636.338, "event": "release", "request_id": "repro-r3-8", "tier": 0, "mode": "paced", "wait_ms": 734.0, "in_flight": 5, "queue_depth": 9}
+{"ts": 1795340636.341, "event": "fail", "request_id": "repro-r3-4", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.378, "event": "first_byte", "request_id": "repro-r3-5", "ttft_ms": 750.0}
+{"ts": 1795340636.38, "event": "fail", "request_id": "repro-r3-5", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.419, "event": "first_byte", "request_id": "repro-r3-6", "ttft_ms": 609.0}
+{"ts": 1795340636.422, "event": "fail", "request_id": "repro-r3-6", "stream": true, "e2e_ms": 625.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.436, "event": "release", "request_id": "repro-r3-9", "tier": 0, "mode": "paced", "wait_ms": 844.0, "in_flight": 3, "queue_depth": 8}
+{"ts": 1795340636.494, "event": "first_byte", "request_id": "repro-r3-7", "ttft_ms": 265.0}
+{"ts": 1795340636.496, "event": "fail", "request_id": "repro-r3-7", "stream": true, "e2e_ms": 265.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.555, "event": "release", "request_id": "repro-r3-10", "tier": 0, "mode": "paced", "wait_ms": 953.0, "in_flight": 3, "queue_depth": 7}
+{"ts": 1795340636.636, "event": "first_byte", "request_id": "repro-r3-8", "ttft_ms": 297.0}
+{"ts": 1795340636.639, "event": "fail", "request_id": "repro-r3-8", "stream": true, "e2e_ms": 297.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.655, "event": "release", "request_id": "repro-r3-11", "tier": 0, "mode": "paced", "wait_ms": 1062.0, "in_flight": 3, "queue_depth": 6}
+{"ts": 1795340636.677, "event": "first_byte", "request_id": "repro-r3-9", "ttft_ms": 234.0}
+{"ts": 1795340636.68, "event": "fail", "request_id": "repro-r3-9", "stream": true, "e2e_ms": 234.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.733, "event": "first_byte", "request_id": "repro-r3-10", "ttft_ms": 172.0}
+{"ts": 1795340636.735, "event": "fail", "request_id": "repro-r3-10", "stream": true, "e2e_ms": 187.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.769, "event": "release", "request_id": "repro-r3-12", "tier": 0, "mode": "paced", "wait_ms": 1172.0, "in_flight": 2, "queue_depth": 5}
+{"ts": 1795340636.844, "event": "first_byte", "request_id": "repro-r3-11", "ttft_ms": 188.0}
+{"ts": 1795340636.847, "event": "fail", "request_id": "repro-r3-11", "stream": true, "e2e_ms": 188.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340636.877, "event": "release", "request_id": "repro-r3-13", "tier": 0, "mode": "paced", "wait_ms": 1281.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340636.961, "event": "first_byte", "request_id": "repro-r3-12", "ttft_ms": 187.0}
+{"ts": 1795340636.963, "event": "complete", "request_id": "repro-r3-12", "stream": true, "e2e_ms": 187.0, "out_tokens": 0}
+{"ts": 1795340637.001, "event": "release", "request_id": "repro-r3-14", "tier": 0, "mode": "paced", "wait_ms": 1406.0, "in_flight": 2, "queue_depth": 3}
+{"ts": 1795340637.086, "event": "first_byte", "request_id": "repro-r3-13", "ttft_ms": 203.0}
+{"ts": 1795340637.089, "event": "fail", "request_id": "repro-r3-13", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340637.125, "event": "release", "request_id": "repro-r3-15", "tier": 0, "mode": "paced", "wait_ms": 1531.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340637.187, "event": "first_byte", "request_id": "repro-r3-14", "ttft_ms": 188.0}
+{"ts": 1795340637.188, "event": "complete", "request_id": "repro-r3-14", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340637.234, "event": "release", "request_id": "repro-r3-16", "tier": 0, "mode": "paced", "wait_ms": 1640.0, "in_flight": 2, "queue_depth": 1}
+{"ts": 1795340637.356, "event": "release", "request_id": "repro-r3-17", "tier": 0, "mode": "paced", "wait_ms": 1750.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340637.377, "event": "first_byte", "request_id": "repro-r3-15", "ttft_ms": 250.0}
+{"ts": 1795340637.379, "event": "fail", "request_id": "repro-r3-15", "stream": true, "e2e_ms": 250.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340637.416, "event": "first_byte", "request_id": "repro-r3-16", "ttft_ms": 172.0}
+{"ts": 1795340637.418, "event": "fail", "request_id": "repro-r3-16", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340637.523, "event": "first_byte", "request_id": "repro-r3-17", "ttft_ms": 172.0}
+{"ts": 1795340637.526, "event": "fail", "request_id": "repro-r3-17", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340638.563, "event": "enqueue", "request_id": "repro-r4-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.563, "event": "release", "request_id": "repro-r4-0", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340638.564, "event": "enqueue", "request_id": "repro-r4-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.564, "event": "release", "request_id": "repro-r4-1", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340638.564, "event": "enqueue", "request_id": "repro-r4-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.565, "event": "release", "request_id": "repro-r4-2", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340638.565, "event": "enqueue", "request_id": "repro-r4-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.565, "event": "release", "request_id": "repro-r4-3", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340638.566, "event": "enqueue", "request_id": "repro-r4-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.566, "event": "release", "request_id": "repro-r4-4", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340638.567, "event": "enqueue", "request_id": "repro-r4-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.567, "event": "release", "request_id": "repro-r4-5", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340638.567, "event": "enqueue", "request_id": "repro-r4-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.568, "event": "release", "request_id": "repro-r4-6", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340638.568, "event": "enqueue", "request_id": "repro-r4-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.568, "event": "release", "request_id": "repro-r4-7", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340638.569, "event": "enqueue", "request_id": "repro-r4-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.569, "event": "release", "request_id": "repro-r4-8", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340638.569, "event": "enqueue", "request_id": "repro-r4-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.57, "event": "release", "request_id": "repro-r4-9", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340638.57, "event": "enqueue", "request_id": "repro-r4-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.57, "event": "release", "request_id": "repro-r4-10", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340638.571, "event": "enqueue", "request_id": "repro-r4-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.571, "event": "release", "request_id": "repro-r4-11", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340638.571, "event": "enqueue", "request_id": "repro-r4-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.572, "event": "enqueue", "request_id": "repro-r4-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.572, "event": "enqueue", "request_id": "repro-r4-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.573, "event": "enqueue", "request_id": "repro-r4-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.573, "event": "enqueue", "request_id": "repro-r4-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.573, "event": "enqueue", "request_id": "repro-r4-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.574, "event": "enqueue", "request_id": "repro-r4-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.574, "event": "enqueue", "request_id": "repro-r4-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.575, "event": "enqueue", "request_id": "repro-r4-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.575, "event": "enqueue", "request_id": "repro-r4-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.575, "event": "enqueue", "request_id": "repro-r4-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.576, "event": "enqueue", "request_id": "repro-r4-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340638.748, "event": "first_byte", "request_id": "repro-r4-0", "ttft_ms": 156.0}
+{"ts": 1795340638.75, "event": "fail", "request_id": "repro-r4-0", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340638.75, "event": "release", "request_id": "repro-r4-12", "tier": 0, "mode": "paced", "wait_ms": 203.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340638.933, "event": "first_byte", "request_id": "repro-r4-5", "ttft_ms": 344.0}
+{"ts": 1795340638.934, "event": "first_byte", "request_id": "repro-r4-6", "ttft_ms": 344.0}
+{"ts": 1795340638.934, "event": "first_byte", "request_id": "repro-r4-7", "ttft_ms": 344.0}
+{"ts": 1795340638.935, "event": "first_byte", "request_id": "repro-r4-1", "ttft_ms": 344.0}
+{"ts": 1795340638.938, "event": "fail", "request_id": "repro-r4-5", "stream": true, "e2e_ms": 360.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340638.939, "event": "fail", "request_id": "repro-r4-6", "stream": true, "e2e_ms": 360.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340638.939, "event": "release", "request_id": "repro-r4-13", "tier": 0, "mode": "paced", "wait_ms": 391.0, "in_flight": 11, "queue_depth": 10}
+{"ts": 1795340638.941, "event": "fail", "request_id": "repro-r4-7", "stream": true, "e2e_ms": 360.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340638.941, "event": "fail", "request_id": "repro-r4-1", "stream": true, "e2e_ms": 360.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.06, "event": "release", "request_id": "repro-r4-14", "tier": 0, "mode": "paced", "wait_ms": 500.0, "in_flight": 10, "queue_depth": 9}
+{"ts": 1795340639.155, "event": "release", "request_id": "repro-r4-15", "tier": 0, "mode": "paced", "wait_ms": 609.0, "in_flight": 11, "queue_depth": 8}
+{"ts": 1795340639.265, "event": "release", "request_id": "repro-r4-16", "tier": 0, "mode": "paced", "wait_ms": 719.0, "in_flight": 12, "queue_depth": 7}
+{"ts": 1795340639.348, "event": "first_byte", "request_id": "repro-r4-2", "ttft_ms": 766.0}
+{"ts": 1795340639.349, "event": "first_byte", "request_id": "repro-r4-8", "ttft_ms": 766.0}
+{"ts": 1795340639.349, "event": "first_byte", "request_id": "repro-r4-3", "ttft_ms": 766.0}
+{"ts": 1795340639.35, "event": "first_byte", "request_id": "repro-r4-9", "ttft_ms": 766.0}
+{"ts": 1795340639.35, "event": "first_byte", "request_id": "repro-r4-10", "ttft_ms": 766.0}
+{"ts": 1795340639.35, "event": "first_byte", "request_id": "repro-r4-11", "ttft_ms": 766.0}
+{"ts": 1795340639.351, "event": "first_byte", "request_id": "repro-r4-4", "ttft_ms": 766.0}
+{"ts": 1795340639.358, "event": "fail", "request_id": "repro-r4-2", "stream": true, "e2e_ms": 766.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.358, "event": "fail", "request_id": "repro-r4-8", "stream": true, "e2e_ms": 766.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.358, "event": "fail", "request_id": "repro-r4-3", "stream": true, "e2e_ms": 766.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.359, "event": "fail", "request_id": "repro-r4-9", "stream": true, "e2e_ms": 766.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.359, "event": "fail", "request_id": "repro-r4-10", "stream": true, "e2e_ms": 766.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.36, "event": "fail", "request_id": "repro-r4-11", "stream": true, "e2e_ms": 766.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.36, "event": "fail", "request_id": "repro-r4-4", "stream": true, "e2e_ms": 766.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.374, "event": "release", "request_id": "repro-r4-17", "tier": 0, "mode": "paced", "wait_ms": 828.0, "in_flight": 6, "queue_depth": 6}
+{"ts": 1795340639.386, "event": "first_byte", "request_id": "repro-r4-12", "ttft_ms": 625.0}
+{"ts": 1795340639.388, "event": "fail", "request_id": "repro-r4-12", "stream": true, "e2e_ms": 625.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.483, "event": "release", "request_id": "repro-r4-18", "tier": 0, "mode": "paced", "wait_ms": 921.0, "in_flight": 6, "queue_depth": 5}
+{"ts": 1795340639.558, "event": "first_byte", "request_id": "repro-r4-13", "ttft_ms": 609.0}
+{"ts": 1795340639.56, "event": "first_byte", "request_id": "repro-r4-14", "ttft_ms": 500.0}
+{"ts": 1795340639.56, "event": "first_byte", "request_id": "repro-r4-15", "ttft_ms": 391.0}
+{"ts": 1795340639.562, "event": "fail", "request_id": "repro-r4-13", "stream": true, "e2e_ms": 609.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.565, "event": "fail", "request_id": "repro-r4-14", "stream": true, "e2e_ms": 516.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.565, "event": "fail", "request_id": "repro-r4-15", "stream": true, "e2e_ms": 407.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.593, "event": "release", "request_id": "repro-r4-19", "tier": 0, "mode": "paced", "wait_ms": 1031.0, "in_flight": 4, "queue_depth": 4}
+{"ts": 1795340639.686, "event": "first_byte", "request_id": "repro-r4-16", "ttft_ms": 406.0}
+{"ts": 1795340639.69, "event": "fail", "request_id": "repro-r4-16", "stream": true, "e2e_ms": 422.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.702, "event": "release", "request_id": "repro-r4-20", "tier": 0, "mode": "paced", "wait_ms": 1140.0, "in_flight": 4, "queue_depth": 3}
+{"ts": 1795340639.727, "event": "first_byte", "request_id": "repro-r4-17", "ttft_ms": 344.0}
+{"ts": 1795340639.729, "event": "fail", "request_id": "repro-r4-17", "stream": true, "e2e_ms": 344.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.767, "event": "first_byte", "request_id": "repro-r4-18", "ttft_ms": 282.0}
+{"ts": 1795340639.769, "event": "fail", "request_id": "repro-r4-18", "stream": true, "e2e_ms": 282.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.818, "event": "release", "request_id": "repro-r4-21", "tier": 0, "mode": "paced", "wait_ms": 1250.0, "in_flight": 3, "queue_depth": 2}
+{"ts": 1795340639.845, "event": "first_byte", "request_id": "repro-r4-19", "ttft_ms": 250.0}
+{"ts": 1795340639.847, "event": "fail", "request_id": "repro-r4-19", "stream": true, "e2e_ms": 250.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340639.923, "event": "first_byte", "request_id": "repro-r4-20", "ttft_ms": 219.0}
+{"ts": 1795340639.923, "event": "release", "request_id": "repro-r4-22", "tier": 0, "mode": "paced", "wait_ms": 1359.0, "in_flight": 3, "queue_depth": 1}
+{"ts": 1795340639.926, "event": "fail", "request_id": "repro-r4-20", "stream": true, "e2e_ms": 219.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340640.006, "event": "first_byte", "request_id": "repro-r4-21", "ttft_ms": 187.0}
+{"ts": 1795340640.009, "event": "fail", "request_id": "repro-r4-21", "stream": true, "e2e_ms": 187.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340640.039, "event": "release", "request_id": "repro-r4-23", "tier": 0, "mode": "paced", "wait_ms": 1468.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340640.097, "event": "first_byte", "request_id": "repro-r4-22", "ttft_ms": 172.0}
+{"ts": 1795340640.099, "event": "fail", "request_id": "repro-r4-22", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340640.209, "event": "first_byte", "request_id": "repro-r4-23", "ttft_ms": 172.0}
+{"ts": 1795340640.21, "event": "fail", "request_id": "repro-r4-23", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340641.241, "event": "enqueue", "request_id": "repro-r5-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.242, "event": "release", "request_id": "repro-r5-0", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340641.243, "event": "enqueue", "request_id": "repro-r5-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.243, "event": "release", "request_id": "repro-r5-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340641.243, "event": "enqueue", "request_id": "repro-r5-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.244, "event": "release", "request_id": "repro-r5-2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340641.244, "event": "enqueue", "request_id": "repro-r5-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.245, "event": "release", "request_id": "repro-r5-3", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340641.245, "event": "enqueue", "request_id": "repro-r5-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.245, "event": "release", "request_id": "repro-r5-4", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340641.246, "event": "enqueue", "request_id": "repro-r5-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.246, "event": "release", "request_id": "repro-r5-5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340641.246, "event": "enqueue", "request_id": "repro-r5-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.247, "event": "release", "request_id": "repro-r5-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340641.247, "event": "enqueue", "request_id": "repro-r5-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.247, "event": "release", "request_id": "repro-r5-7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340641.248, "event": "enqueue", "request_id": "repro-r5-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.248, "event": "release", "request_id": "repro-r5-8", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340641.248, "event": "enqueue", "request_id": "repro-r5-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.249, "event": "release", "request_id": "repro-r5-9", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340641.249, "event": "enqueue", "request_id": "repro-r5-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.249, "event": "release", "request_id": "repro-r5-10", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340641.25, "event": "enqueue", "request_id": "repro-r5-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.25, "event": "release", "request_id": "repro-r5-11", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340641.25, "event": "enqueue", "request_id": "repro-r5-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.251, "event": "enqueue", "request_id": "repro-r5-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.251, "event": "enqueue", "request_id": "repro-r5-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.251, "event": "enqueue", "request_id": "repro-r5-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.252, "event": "enqueue", "request_id": "repro-r5-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.252, "event": "enqueue", "request_id": "repro-r5-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.253, "event": "enqueue", "request_id": "repro-r5-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.253, "event": "enqueue", "request_id": "repro-r5-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.253, "event": "enqueue", "request_id": "repro-r5-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.254, "event": "enqueue", "request_id": "repro-r5-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.254, "event": "enqueue", "request_id": "repro-r5-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.255, "event": "enqueue", "request_id": "repro-r5-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340641.493, "event": "first_byte", "request_id": "repro-r5-0", "ttft_ms": 234.0}
+{"ts": 1795340641.495, "event": "fail", "request_id": "repro-r5-0", "stream": true, "e2e_ms": 234.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340641.496, "event": "release", "request_id": "repro-r5-12", "tier": 0, "mode": "paced", "wait_ms": 250.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340641.98, "event": "first_byte", "request_id": "repro-r5-1", "ttft_ms": 719.0}
+{"ts": 1795340641.981, "event": "first_byte", "request_id": "repro-r5-2", "ttft_ms": 719.0}
+{"ts": 1795340641.981, "event": "first_byte", "request_id": "repro-r5-3", "ttft_ms": 719.0}
+{"ts": 1795340641.982, "event": "first_byte", "request_id": "repro-r5-4", "ttft_ms": 719.0}
+{"ts": 1795340641.983, "event": "first_byte", "request_id": "repro-r5-5", "ttft_ms": 719.0}
+{"ts": 1795340641.983, "event": "first_byte", "request_id": "repro-r5-6", "ttft_ms": 719.0}
+{"ts": 1795340641.984, "event": "first_byte", "request_id": "repro-r5-7", "ttft_ms": 734.0}
+{"ts": 1795340641.984, "event": "first_byte", "request_id": "repro-r5-8", "ttft_ms": 734.0}
+{"ts": 1795340641.985, "event": "first_byte", "request_id": "repro-r5-9", "ttft_ms": 734.0}
+{"ts": 1795340641.985, "event": "first_byte", "request_id": "repro-r5-10", "ttft_ms": 734.0}
+{"ts": 1795340641.986, "event": "first_byte", "request_id": "repro-r5-11", "ttft_ms": 734.0}
+{"ts": 1795340641.999, "event": "fail", "request_id": "repro-r5-1", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340641.999, "event": "fail", "request_id": "repro-r5-2", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.0, "event": "release", "request_id": "repro-r5-13", "tier": 0, "mode": "paced", "wait_ms": 766.0, "in_flight": 11, "queue_depth": 10}
+{"ts": 1795340642.0, "event": "fail", "request_id": "repro-r5-3", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.001, "event": "fail", "request_id": "repro-r5-4", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.001, "event": "fail", "request_id": "repro-r5-5", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.002, "event": "fail", "request_id": "repro-r5-6", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.003, "event": "fail", "request_id": "repro-r5-7", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.003, "event": "fail", "request_id": "repro-r5-8", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.003, "event": "fail", "request_id": "repro-r5-9", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.004, "event": "fail", "request_id": "repro-r5-10", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.004, "event": "fail", "request_id": "repro-r5-11", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.079, "event": "first_byte", "request_id": "repro-r5-12", "ttft_ms": 594.0}
+{"ts": 1795340642.082, "event": "fail", "request_id": "repro-r5-12", "stream": true, "e2e_ms": 594.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.109, "event": "release", "request_id": "repro-r5-14", "tier": 0, "mode": "paced", "wait_ms": 875.0, "in_flight": 2, "queue_depth": 9}
+{"ts": 1795340642.15, "event": "first_byte", "request_id": "repro-r5-13", "ttft_ms": 141.0}
+{"ts": 1795340642.153, "event": "complete", "request_id": "repro-r5-13", "stream": true, "e2e_ms": 141.0, "out_tokens": 0}
+{"ts": 1795340642.218, "event": "release", "request_id": "repro-r5-15", "tier": 0, "mode": "paced", "wait_ms": 985.0, "in_flight": 2, "queue_depth": 8}
+{"ts": 1795340642.328, "event": "release", "request_id": "repro-r5-16", "tier": 0, "mode": "paced", "wait_ms": 1094.0, "in_flight": 3, "queue_depth": 7}
+{"ts": 1795340642.331, "event": "first_byte", "request_id": "repro-r5-14", "ttft_ms": 219.0}
+{"ts": 1795340642.333, "event": "fail", "request_id": "repro-r5-14", "stream": true, "e2e_ms": 219.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.406, "event": "first_byte", "request_id": "repro-r5-15", "ttft_ms": 187.0}
+{"ts": 1795340642.408, "event": "complete", "request_id": "repro-r5-15", "stream": true, "e2e_ms": 187.0, "out_tokens": 0}
+{"ts": 1795340642.437, "event": "release", "request_id": "repro-r5-17", "tier": 0, "mode": "paced", "wait_ms": 1204.0, "in_flight": 2, "queue_depth": 6}
+{"ts": 1795340642.53, "event": "first_byte", "request_id": "repro-r5-16", "ttft_ms": 203.0}
+{"ts": 1795340642.535, "event": "fail", "request_id": "repro-r5-16", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.546, "event": "release", "request_id": "repro-r5-18", "tier": 0, "mode": "paced", "wait_ms": 1313.0, "in_flight": 2, "queue_depth": 5}
+{"ts": 1795340642.585, "event": "first_byte", "request_id": "repro-r5-17", "ttft_ms": 140.0}
+{"ts": 1795340642.587, "event": "fail", "request_id": "repro-r5-17", "stream": true, "e2e_ms": 140.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.67, "event": "release", "request_id": "repro-r5-19", "tier": 0, "mode": "paced", "wait_ms": 1422.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340642.748, "event": "first_byte", "request_id": "repro-r5-18", "ttft_ms": 187.0}
+{"ts": 1795340642.75, "event": "complete", "request_id": "repro-r5-18", "stream": true, "e2e_ms": 203.0, "out_tokens": 0}
+{"ts": 1795340642.764, "event": "release", "request_id": "repro-r5-20", "tier": 0, "mode": "paced", "wait_ms": 1532.0, "in_flight": 2, "queue_depth": 3}
+{"ts": 1795340642.854, "event": "first_byte", "request_id": "repro-r5-19", "ttft_ms": 172.0}
+{"ts": 1795340642.856, "event": "fail", "request_id": "repro-r5-19", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340642.886, "event": "release", "request_id": "repro-r5-21", "tier": 0, "mode": "paced", "wait_ms": 1641.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340642.925, "event": "first_byte", "request_id": "repro-r5-20", "ttft_ms": 156.0}
+{"ts": 1795340642.927, "event": "complete", "request_id": "repro-r5-20", "stream": true, "e2e_ms": 156.0, "out_tokens": 0}
+{"ts": 1795340642.984, "event": "release", "request_id": "repro-r5-22", "tier": 0, "mode": "paced", "wait_ms": 1750.0, "in_flight": 2, "queue_depth": 1}
+{"ts": 1795340643.093, "event": "release", "request_id": "repro-r5-23", "tier": 0, "mode": "paced", "wait_ms": 1860.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340643.098, "event": "first_byte", "request_id": "repro-r5-21", "ttft_ms": 219.0}
+{"ts": 1795340643.1, "event": "fail", "request_id": "repro-r5-21", "stream": true, "e2e_ms": 219.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340643.138, "event": "first_byte", "request_id": "repro-r5-22", "ttft_ms": 141.0}
+{"ts": 1795340643.14, "event": "fail", "request_id": "repro-r5-22", "stream": true, "e2e_ms": 141.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340643.257, "event": "first_byte", "request_id": "repro-r5-23", "ttft_ms": 156.0}
+{"ts": 1795340643.259, "event": "fail", "request_id": "repro-r5-23", "stream": true, "e2e_ms": 156.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340644.294, "event": "enqueue", "request_id": "repro-r6-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.294, "event": "release", "request_id": "repro-r6-5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340644.295, "event": "enqueue", "request_id": "repro-r6-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.295, "event": "release", "request_id": "repro-r6-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340644.296, "event": "enqueue", "request_id": "repro-r6-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.296, "event": "release", "request_id": "repro-r6-7", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340644.296, "event": "enqueue", "request_id": "repro-r6-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.296, "event": "release", "request_id": "repro-r6-8", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340644.297, "event": "enqueue", "request_id": "repro-r6-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.297, "event": "release", "request_id": "repro-r6-9", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340644.298, "event": "enqueue", "request_id": "repro-r6-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.298, "event": "release", "request_id": "repro-r6-13", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340644.299, "event": "enqueue", "request_id": "repro-r6-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.299, "event": "release", "request_id": "repro-r6-14", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340644.299, "event": "enqueue", "request_id": "repro-r6-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.3, "event": "release", "request_id": "repro-r6-15", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340644.3, "event": "enqueue", "request_id": "repro-r6-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.301, "event": "release", "request_id": "repro-r6-16", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340644.301, "event": "enqueue", "request_id": "repro-r6-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.301, "event": "release", "request_id": "repro-r6-17", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340644.302, "event": "enqueue", "request_id": "repro-r6-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.302, "event": "release", "request_id": "repro-r6-18", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340644.302, "event": "enqueue", "request_id": "repro-r6-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.303, "event": "release", "request_id": "repro-r6-19", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340644.303, "event": "enqueue", "request_id": "repro-r6-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.303, "event": "enqueue", "request_id": "repro-r6-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.304, "event": "enqueue", "request_id": "repro-r6-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.304, "event": "enqueue", "request_id": "repro-r6-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.305, "event": "enqueue", "request_id": "repro-r6-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.305, "event": "enqueue", "request_id": "repro-r6-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.306, "event": "enqueue", "request_id": "repro-r6-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.306, "event": "enqueue", "request_id": "repro-r6-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.306, "event": "enqueue", "request_id": "repro-r6-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.307, "event": "enqueue", "request_id": "repro-r6-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.307, "event": "enqueue", "request_id": "repro-r6-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.308, "event": "enqueue", "request_id": "repro-r6-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340644.458, "event": "first_byte", "request_id": "repro-r6-5", "ttft_ms": 156.0}
+{"ts": 1795340644.465, "event": "fail", "request_id": "repro-r6-5", "stream": true, "e2e_ms": 156.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340644.465, "event": "release", "request_id": "repro-r6-20", "tier": 0, "mode": "paced", "wait_ms": 172.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340645.001, "event": "first_byte", "request_id": "repro-r6-16", "ttft_ms": 703.0}
+{"ts": 1795340645.002, "event": "first_byte", "request_id": "repro-r6-17", "ttft_ms": 703.0}
+{"ts": 1795340645.002, "event": "first_byte", "request_id": "repro-r6-18", "ttft_ms": 703.0}
+{"ts": 1795340645.003, "event": "first_byte", "request_id": "repro-r6-19", "ttft_ms": 703.0}
+{"ts": 1795340645.003, "event": "first_byte", "request_id": "repro-r6-6", "ttft_ms": 703.0}
+{"ts": 1795340645.004, "event": "first_byte", "request_id": "repro-r6-7", "ttft_ms": 703.0}
+{"ts": 1795340645.004, "event": "first_byte", "request_id": "repro-r6-8", "ttft_ms": 703.0}
+{"ts": 1795340645.005, "event": "first_byte", "request_id": "repro-r6-9", "ttft_ms": 703.0}
+{"ts": 1795340645.005, "event": "first_byte", "request_id": "repro-r6-13", "ttft_ms": 703.0}
+{"ts": 1795340645.006, "event": "first_byte", "request_id": "repro-r6-14", "ttft_ms": 703.0}
+{"ts": 1795340645.006, "event": "first_byte", "request_id": "repro-r6-15", "ttft_ms": 703.0}
+{"ts": 1795340645.013, "event": "fail", "request_id": "repro-r6-16", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.013, "event": "fail", "request_id": "repro-r6-17", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.014, "event": "fail", "request_id": "repro-r6-18", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.014, "event": "release", "request_id": "repro-r6-21", "tier": 0, "mode": "paced", "wait_ms": 735.0, "in_flight": 10, "queue_depth": 10}
+{"ts": 1795340645.015, "event": "fail", "request_id": "repro-r6-19", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.015, "event": "fail", "request_id": "repro-r6-6", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.015, "event": "fail", "request_id": "repro-r6-7", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.016, "event": "fail", "request_id": "repro-r6-8", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.016, "event": "fail", "request_id": "repro-r6-9", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.016, "event": "fail", "request_id": "repro-r6-13", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.017, "event": "fail", "request_id": "repro-r6-14", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.017, "event": "fail", "request_id": "repro-r6-15", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.087, "event": "first_byte", "request_id": "repro-r6-20", "ttft_ms": 625.0}
+{"ts": 1795340645.089, "event": "complete", "request_id": "repro-r6-20", "stream": true, "e2e_ms": 625.0, "out_tokens": 0}
+{"ts": 1795340645.123, "event": "release", "request_id": "repro-r6-22", "tier": 0, "mode": "paced", "wait_ms": 844.0, "in_flight": 2, "queue_depth": 9}
+{"ts": 1795340645.235, "event": "release", "request_id": "repro-r6-23", "tier": 0, "mode": "paced", "wait_ms": 953.0, "in_flight": 3, "queue_depth": 8}
+{"ts": 1795340645.242, "event": "first_byte", "request_id": "repro-r6-21", "ttft_ms": 218.0}
+{"ts": 1795340645.244, "event": "fail", "request_id": "repro-r6-21", "stream": true, "e2e_ms": 218.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.314, "event": "first_byte", "request_id": "repro-r6-22", "ttft_ms": 188.0}
+{"ts": 1795340645.316, "event": "complete", "request_id": "repro-r6-22", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340645.359, "event": "release", "request_id": "repro-r6-0", "tier": 0, "mode": "paced", "wait_ms": 1078.0, "in_flight": 2, "queue_depth": 7}
+{"ts": 1795340645.405, "event": "first_byte", "request_id": "repro-r6-23", "ttft_ms": 172.0}
+{"ts": 1795340645.408, "event": "fail", "request_id": "repro-r6-23", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.468, "event": "release", "request_id": "repro-r6-1", "tier": 0, "mode": "paced", "wait_ms": 1188.0, "in_flight": 2, "queue_depth": 6}
+{"ts": 1795340645.497, "event": "first_byte", "request_id": "repro-r6-0", "ttft_ms": 125.0}
+{"ts": 1795340645.499, "event": "fail", "request_id": "repro-r6-0", "stream": true, "e2e_ms": 141.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.578, "event": "release", "request_id": "repro-r6-2", "tier": 0, "mode": "paced", "wait_ms": 1297.0, "in_flight": 2, "queue_depth": 5}
+{"ts": 1795340645.686, "event": "release", "request_id": "repro-r6-3", "tier": 0, "mode": "paced", "wait_ms": 1407.0, "in_flight": 3, "queue_depth": 4}
+{"ts": 1795340645.686, "event": "first_byte", "request_id": "repro-r6-1", "ttft_ms": 219.0}
+{"ts": 1795340645.689, "event": "complete", "request_id": "repro-r6-1", "stream": true, "e2e_ms": 219.0, "out_tokens": 0}
+{"ts": 1795340645.795, "event": "release", "request_id": "repro-r6-4", "tier": 0, "mode": "paced", "wait_ms": 1516.0, "in_flight": 3, "queue_depth": 3}
+{"ts": 1795340645.885, "event": "first_byte", "request_id": "repro-r6-2", "ttft_ms": 297.0}
+{"ts": 1795340645.887, "event": "fail", "request_id": "repro-r6-2", "stream": true, "e2e_ms": 297.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.889, "event": "first_byte", "request_id": "repro-r6-3", "ttft_ms": 187.0}
+{"ts": 1795340645.893, "event": "fail", "request_id": "repro-r6-3", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340645.905, "event": "release", "request_id": "repro-r6-10", "tier": 0, "mode": "paced", "wait_ms": 1625.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340645.969, "event": "first_byte", "request_id": "repro-r6-4", "ttft_ms": 172.0}
+{"ts": 1795340645.971, "event": "fail", "request_id": "repro-r6-4", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340646.014, "event": "release", "request_id": "repro-r6-11", "tier": 0, "mode": "paced", "wait_ms": 1735.0, "in_flight": 2, "queue_depth": 1}
+{"ts": 1795340646.087, "event": "first_byte", "request_id": "repro-r6-10", "ttft_ms": 172.0}
+{"ts": 1795340646.089, "event": "fail", "request_id": "repro-r6-10", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340646.13, "event": "release", "request_id": "repro-r6-12", "tier": 0, "mode": "paced", "wait_ms": 1844.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340646.166, "event": "first_byte", "request_id": "repro-r6-11", "ttft_ms": 140.0}
+{"ts": 1795340646.168, "event": "complete", "request_id": "repro-r6-11", "stream": true, "e2e_ms": 140.0, "out_tokens": 0}
+{"ts": 1795340646.304, "event": "first_byte", "request_id": "repro-r6-12", "ttft_ms": 172.0}
+{"ts": 1795340646.306, "event": "fail", "request_id": "repro-r6-12", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340647.334, "event": "enqueue", "request_id": "repro-r7-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.335, "event": "release", "request_id": "repro-r7-5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340647.335, "event": "enqueue", "request_id": "repro-r7-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.336, "event": "release", "request_id": "repro-r7-0", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340647.336, "event": "enqueue", "request_id": "repro-r7-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.336, "event": "release", "request_id": "repro-r7-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340647.337, "event": "enqueue", "request_id": "repro-r7-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.337, "event": "release", "request_id": "repro-r7-2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340647.338, "event": "enqueue", "request_id": "repro-r7-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.338, "event": "release", "request_id": "repro-r7-3", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340647.338, "event": "enqueue", "request_id": "repro-r7-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.339, "event": "release", "request_id": "repro-r7-4", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340647.339, "event": "enqueue", "request_id": "repro-r7-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.339, "event": "release", "request_id": "repro-r7-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340647.34, "event": "enqueue", "request_id": "repro-r7-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.34, "event": "release", "request_id": "repro-r7-7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340647.341, "event": "enqueue", "request_id": "repro-r7-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.341, "event": "release", "request_id": "repro-r7-8", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340647.341, "event": "enqueue", "request_id": "repro-r7-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.342, "event": "release", "request_id": "repro-r7-9", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340647.342, "event": "enqueue", "request_id": "repro-r7-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.342, "event": "release", "request_id": "repro-r7-10", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340647.343, "event": "enqueue", "request_id": "repro-r7-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.343, "event": "release", "request_id": "repro-r7-11", "tier": 0, "mode": "immediate", "wait_ms": 16.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340647.344, "event": "enqueue", "request_id": "repro-r7-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.344, "event": "enqueue", "request_id": "repro-r7-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.345, "event": "enqueue", "request_id": "repro-r7-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.345, "event": "enqueue", "request_id": "repro-r7-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.346, "event": "enqueue", "request_id": "repro-r7-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.346, "event": "enqueue", "request_id": "repro-r7-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.346, "event": "enqueue", "request_id": "repro-r7-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.347, "event": "enqueue", "request_id": "repro-r7-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.347, "event": "enqueue", "request_id": "repro-r7-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.347, "event": "enqueue", "request_id": "repro-r7-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.348, "event": "enqueue", "request_id": "repro-r7-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.348, "event": "enqueue", "request_id": "repro-r7-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340647.539, "event": "first_byte", "request_id": "repro-r7-5", "ttft_ms": 187.0}
+{"ts": 1795340647.541, "event": "fail", "request_id": "repro-r7-5", "stream": true, "e2e_ms": 187.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340647.542, "event": "release", "request_id": "repro-r7-12", "tier": 0, "mode": "paced", "wait_ms": 203.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340648.04, "event": "first_byte", "request_id": "repro-r7-7", "ttft_ms": 687.0}
+{"ts": 1795340648.042, "event": "fail", "request_id": "repro-r7-7", "stream": true, "e2e_ms": 687.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.042, "event": "release", "request_id": "repro-r7-13", "tier": 0, "mode": "paced", "wait_ms": 703.0, "in_flight": 12, "queue_depth": 10}
+{"ts": 1795340648.078, "event": "first_byte", "request_id": "repro-r7-8", "ttft_ms": 734.0}
+{"ts": 1795340648.079, "event": "first_byte", "request_id": "repro-r7-9", "ttft_ms": 734.0}
+{"ts": 1795340648.079, "event": "first_byte", "request_id": "repro-r7-10", "ttft_ms": 734.0}
+{"ts": 1795340648.079, "event": "first_byte", "request_id": "repro-r7-11", "ttft_ms": 734.0}
+{"ts": 1795340648.08, "event": "first_byte", "request_id": "repro-r7-0", "ttft_ms": 734.0}
+{"ts": 1795340648.08, "event": "first_byte", "request_id": "repro-r7-1", "ttft_ms": 734.0}
+{"ts": 1795340648.081, "event": "first_byte", "request_id": "repro-r7-2", "ttft_ms": 734.0}
+{"ts": 1795340648.081, "event": "first_byte", "request_id": "repro-r7-3", "ttft_ms": 734.0}
+{"ts": 1795340648.082, "event": "first_byte", "request_id": "repro-r7-4", "ttft_ms": 734.0}
+{"ts": 1795340648.082, "event": "first_byte", "request_id": "repro-r7-6", "ttft_ms": 734.0}
+{"ts": 1795340648.087, "event": "fail", "request_id": "repro-r7-8", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.088, "event": "fail", "request_id": "repro-r7-9", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.088, "event": "fail", "request_id": "repro-r7-10", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.089, "event": "fail", "request_id": "repro-r7-11", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.09, "event": "fail", "request_id": "repro-r7-0", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.09, "event": "fail", "request_id": "repro-r7-1", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.091, "event": "fail", "request_id": "repro-r7-2", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.091, "event": "fail", "request_id": "repro-r7-3", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.092, "event": "fail", "request_id": "repro-r7-4", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.092, "event": "fail", "request_id": "repro-r7-6", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.143, "event": "first_byte", "request_id": "repro-r7-12", "ttft_ms": 610.0}
+{"ts": 1795340648.143, "event": "release", "request_id": "repro-r7-14", "tier": 0, "mode": "paced", "wait_ms": 813.0, "in_flight": 3, "queue_depth": 9}
+{"ts": 1795340648.146, "event": "complete", "request_id": "repro-r7-12", "stream": true, "e2e_ms": 610.0, "out_tokens": 0}
+{"ts": 1795340648.249, "event": "release", "request_id": "repro-r7-15", "tier": 0, "mode": "paced", "wait_ms": 922.0, "in_flight": 3, "queue_depth": 8}
+{"ts": 1795340648.286, "event": "first_byte", "request_id": "repro-r7-13", "ttft_ms": 250.0}
+{"ts": 1795340648.288, "event": "fail", "request_id": "repro-r7-13", "stream": true, "e2e_ms": 250.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.358, "event": "release", "request_id": "repro-r7-16", "tier": 0, "mode": "paced", "wait_ms": 1031.0, "in_flight": 3, "queue_depth": 7}
+{"ts": 1795340648.365, "event": "first_byte", "request_id": "repro-r7-14", "ttft_ms": 218.0}
+{"ts": 1795340648.368, "event": "fail", "request_id": "repro-r7-14", "stream": true, "e2e_ms": 218.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.454, "event": "first_byte", "request_id": "repro-r7-15", "ttft_ms": 203.0}
+{"ts": 1795340648.458, "event": "complete", "request_id": "repro-r7-15", "stream": true, "e2e_ms": 203.0, "out_tokens": 0}
+{"ts": 1795340648.468, "event": "release", "request_id": "repro-r7-17", "tier": 0, "mode": "paced", "wait_ms": 1141.0, "in_flight": 2, "queue_depth": 6}
+{"ts": 1795340648.494, "event": "first_byte", "request_id": "repro-r7-16", "ttft_ms": 125.0}
+{"ts": 1795340648.496, "event": "fail", "request_id": "repro-r7-16", "stream": true, "e2e_ms": 125.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.577, "event": "release", "request_id": "repro-r7-18", "tier": 0, "mode": "paced", "wait_ms": 1250.0, "in_flight": 2, "queue_depth": 5}
+{"ts": 1795340648.604, "event": "first_byte", "request_id": "repro-r7-17", "ttft_ms": 125.0}
+{"ts": 1795340648.606, "event": "fail", "request_id": "repro-r7-17", "stream": true, "e2e_ms": 125.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.687, "event": "release", "request_id": "repro-r7-19", "tier": 0, "mode": "paced", "wait_ms": 1360.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340648.809, "event": "release", "request_id": "repro-r7-20", "tier": 0, "mode": "paced", "wait_ms": 1469.0, "in_flight": 3, "queue_depth": 3}
+{"ts": 1795340648.814, "event": "first_byte", "request_id": "repro-r7-18", "ttft_ms": 235.0}
+{"ts": 1795340648.816, "event": "fail", "request_id": "repro-r7-18", "stream": true, "e2e_ms": 235.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340648.889, "event": "first_byte", "request_id": "repro-r7-19", "ttft_ms": 187.0}
+{"ts": 1795340648.892, "event": "complete", "request_id": "repro-r7-19", "stream": true, "e2e_ms": 203.0, "out_tokens": 0}
+{"ts": 1795340648.906, "event": "release", "request_id": "repro-r7-21", "tier": 0, "mode": "paced", "wait_ms": 1578.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340649.025, "event": "release", "request_id": "repro-r7-22", "tier": 0, "mode": "paced", "wait_ms": 1688.0, "in_flight": 3, "queue_depth": 1}
+{"ts": 1795340649.027, "event": "first_byte", "request_id": "repro-r7-20", "ttft_ms": 219.0}
+{"ts": 1795340649.029, "event": "fail", "request_id": "repro-r7-20", "stream": true, "e2e_ms": 219.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340649.057, "event": "first_byte", "request_id": "repro-r7-21", "ttft_ms": 141.0}
+{"ts": 1795340649.06, "event": "fail", "request_id": "repro-r7-21", "stream": true, "e2e_ms": 141.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340649.124, "event": "release", "request_id": "repro-r7-23", "tier": 0, "mode": "paced", "wait_ms": 1797.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340649.2, "event": "first_byte", "request_id": "repro-r7-22", "ttft_ms": 172.0}
+{"ts": 1795340649.203, "event": "fail", "request_id": "repro-r7-22", "stream": true, "e2e_ms": 187.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340649.322, "event": "first_byte", "request_id": "repro-r7-23", "ttft_ms": 188.0}
+{"ts": 1795340649.324, "event": "complete", "request_id": "repro-r7-23", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340650.362, "event": "enqueue", "request_id": "repro-r8-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.363, "event": "release", "request_id": "repro-r8-6", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340650.363, "event": "enqueue", "request_id": "repro-r8-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.364, "event": "release", "request_id": "repro-r8-7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340650.364, "event": "enqueue", "request_id": "repro-r8-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.364, "event": "release", "request_id": "repro-r8-8", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340650.365, "event": "enqueue", "request_id": "repro-r8-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.365, "event": "release", "request_id": "repro-r8-9", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340650.365, "event": "enqueue", "request_id": "repro-r8-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.366, "event": "release", "request_id": "repro-r8-10", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340650.366, "event": "enqueue", "request_id": "repro-r8-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.366, "event": "release", "request_id": "repro-r8-11", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340650.367, "event": "enqueue", "request_id": "repro-r8-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.367, "event": "release", "request_id": "repro-r8-12", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340650.367, "event": "enqueue", "request_id": "repro-r8-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.368, "event": "release", "request_id": "repro-r8-0", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340650.368, "event": "enqueue", "request_id": "repro-r8-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.369, "event": "release", "request_id": "repro-r8-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340650.369, "event": "enqueue", "request_id": "repro-r8-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.37, "event": "release", "request_id": "repro-r8-2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340650.37, "event": "enqueue", "request_id": "repro-r8-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.37, "event": "release", "request_id": "repro-r8-3", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340650.371, "event": "enqueue", "request_id": "repro-r8-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.371, "event": "release", "request_id": "repro-r8-4", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340650.372, "event": "enqueue", "request_id": "repro-r8-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.372, "event": "enqueue", "request_id": "repro-r8-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.373, "event": "enqueue", "request_id": "repro-r8-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.373, "event": "enqueue", "request_id": "repro-r8-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.374, "event": "enqueue", "request_id": "repro-r8-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.374, "event": "enqueue", "request_id": "repro-r8-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.375, "event": "enqueue", "request_id": "repro-r8-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.376, "event": "enqueue", "request_id": "repro-r8-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.376, "event": "enqueue", "request_id": "repro-r8-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.377, "event": "enqueue", "request_id": "repro-r8-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.377, "event": "enqueue", "request_id": "repro-r8-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.377, "event": "enqueue", "request_id": "repro-r8-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340650.565, "event": "first_byte", "request_id": "repro-r8-6", "ttft_ms": 188.0}
+{"ts": 1795340650.567, "event": "fail", "request_id": "repro-r8-6", "stream": true, "e2e_ms": 188.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340650.568, "event": "release", "request_id": "repro-r8-5", "tier": 0, "mode": "paced", "wait_ms": 204.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340650.737, "event": "first_byte", "request_id": "repro-r8-2", "ttft_ms": 359.0}
+{"ts": 1795340650.738, "event": "first_byte", "request_id": "repro-r8-3", "ttft_ms": 359.0}
+{"ts": 1795340650.738, "event": "first_byte", "request_id": "repro-r8-4", "ttft_ms": 359.0}
+{"ts": 1795340650.739, "event": "first_byte", "request_id": "repro-r8-7", "ttft_ms": 359.0}
+{"ts": 1795340650.741, "event": "fail", "request_id": "repro-r8-2", "stream": true, "e2e_ms": 359.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340650.742, "event": "fail", "request_id": "repro-r8-3", "stream": true, "e2e_ms": 359.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340650.743, "event": "release", "request_id": "repro-r8-13", "tier": 0, "mode": "paced", "wait_ms": 375.0, "in_flight": 11, "queue_depth": 10}
+{"ts": 1795340650.743, "event": "fail", "request_id": "repro-r8-4", "stream": true, "e2e_ms": 359.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340650.744, "event": "fail", "request_id": "repro-r8-7", "stream": true, "e2e_ms": 359.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340650.844, "event": "release", "request_id": "repro-r8-14", "tier": 0, "mode": "paced", "wait_ms": 485.0, "in_flight": 10, "queue_depth": 9}
+{"ts": 1795340650.967, "event": "release", "request_id": "repro-r8-15", "tier": 0, "mode": "paced", "wait_ms": 594.0, "in_flight": 11, "queue_depth": 8}
+{"ts": 1795340651.062, "event": "release", "request_id": "repro-r8-16", "tier": 0, "mode": "paced", "wait_ms": 704.0, "in_flight": 12, "queue_depth": 7}
+{"ts": 1795340651.105, "event": "first_byte", "request_id": "repro-r8-8", "ttft_ms": 719.0}
+{"ts": 1795340651.106, "event": "first_byte", "request_id": "repro-r8-9", "ttft_ms": 719.0}
+{"ts": 1795340651.107, "event": "first_byte", "request_id": "repro-r8-10", "ttft_ms": 719.0}
+{"ts": 1795340651.107, "event": "first_byte", "request_id": "repro-r8-11", "ttft_ms": 719.0}
+{"ts": 1795340651.107, "event": "first_byte", "request_id": "repro-r8-12", "ttft_ms": 719.0}
+{"ts": 1795340651.108, "event": "first_byte", "request_id": "repro-r8-0", "ttft_ms": 734.0}
+{"ts": 1795340651.108, "event": "first_byte", "request_id": "repro-r8-1", "ttft_ms": 734.0}
+{"ts": 1795340651.114, "event": "fail", "request_id": "repro-r8-8", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.115, "event": "fail", "request_id": "repro-r8-9", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.115, "event": "fail", "request_id": "repro-r8-10", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.116, "event": "fail", "request_id": "repro-r8-11", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.116, "event": "fail", "request_id": "repro-r8-12", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.116, "event": "fail", "request_id": "repro-r8-0", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.117, "event": "fail", "request_id": "repro-r8-1", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.171, "event": "release", "request_id": "repro-r8-17", "tier": 0, "mode": "paced", "wait_ms": 813.0, "in_flight": 6, "queue_depth": 6}
+{"ts": 1795340651.188, "event": "first_byte", "request_id": "repro-r8-5", "ttft_ms": 625.0}
+{"ts": 1795340651.19, "event": "fail", "request_id": "repro-r8-5", "stream": true, "e2e_ms": 625.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.293, "event": "release", "request_id": "repro-r8-18", "tier": 0, "mode": "paced", "wait_ms": 922.0, "in_flight": 6, "queue_depth": 5}
+{"ts": 1795340651.371, "event": "first_byte", "request_id": "repro-r8-14", "ttft_ms": 515.0}
+{"ts": 1795340651.372, "event": "first_byte", "request_id": "repro-r8-13", "ttft_ms": 625.0}
+{"ts": 1795340651.372, "event": "first_byte", "request_id": "repro-r8-15", "ttft_ms": 390.0}
+{"ts": 1795340651.374, "event": "fail", "request_id": "repro-r8-14", "stream": true, "e2e_ms": 531.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.376, "event": "fail", "request_id": "repro-r8-13", "stream": true, "e2e_ms": 641.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.377, "event": "fail", "request_id": "repro-r8-15", "stream": true, "e2e_ms": 406.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.39, "event": "release", "request_id": "repro-r8-19", "tier": 0, "mode": "paced", "wait_ms": 1032.0, "in_flight": 4, "queue_depth": 4}
+{"ts": 1795340651.45, "event": "first_byte", "request_id": "repro-r8-16", "ttft_ms": 375.0}
+{"ts": 1795340651.452, "event": "fail", "request_id": "repro-r8-16", "stream": true, "e2e_ms": 390.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.507, "event": "release", "request_id": "repro-r8-20", "tier": 0, "mode": "paced", "wait_ms": 1141.0, "in_flight": 4, "queue_depth": 3}
+{"ts": 1795340651.528, "event": "first_byte", "request_id": "repro-r8-17", "ttft_ms": 344.0}
+{"ts": 1795340651.531, "event": "fail", "request_id": "repro-r8-17", "stream": true, "e2e_ms": 359.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.59, "event": "first_byte", "request_id": "repro-r8-18", "ttft_ms": 297.0}
+{"ts": 1795340651.592, "event": "fail", "request_id": "repro-r8-18", "stream": true, "e2e_ms": 297.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.609, "event": "release", "request_id": "repro-r8-21", "tier": 0, "mode": "paced", "wait_ms": 1250.0, "in_flight": 3, "queue_depth": 2}
+{"ts": 1795340651.667, "event": "first_byte", "request_id": "repro-r8-19", "ttft_ms": 265.0}
+{"ts": 1795340651.669, "event": "fail", "request_id": "repro-r8-19", "stream": true, "e2e_ms": 265.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.723, "event": "release", "request_id": "repro-r8-22", "tier": 0, "mode": "paced", "wait_ms": 1360.0, "in_flight": 3, "queue_depth": 1}
+{"ts": 1795340651.801, "event": "first_byte", "request_id": "repro-r8-20", "ttft_ms": 297.0}
+{"ts": 1795340651.803, "event": "fail", "request_id": "repro-r8-20", "stream": true, "e2e_ms": 297.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.832, "event": "release", "request_id": "repro-r8-23", "tier": 0, "mode": "paced", "wait_ms": 1469.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340651.841, "event": "first_byte", "request_id": "repro-r8-21", "ttft_ms": 219.0}
+{"ts": 1795340651.844, "event": "fail", "request_id": "repro-r8-21", "stream": true, "e2e_ms": 235.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340651.911, "event": "first_byte", "request_id": "repro-r8-22", "ttft_ms": 187.0}
+{"ts": 1795340651.913, "event": "complete", "request_id": "repro-r8-22", "stream": true, "e2e_ms": 187.0, "out_tokens": 0}
+{"ts": 1795340652.018, "event": "first_byte", "request_id": "repro-r8-23", "ttft_ms": 188.0}
+{"ts": 1795340652.021, "event": "fail", "request_id": "repro-r8-23", "stream": true, "e2e_ms": 188.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.05, "event": "enqueue", "request_id": "repro-r9-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.051, "event": "release", "request_id": "repro-r9-23", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340653.051, "event": "enqueue", "request_id": "repro-r9-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.052, "event": "release", "request_id": "repro-r9-0", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340653.052, "event": "enqueue", "request_id": "repro-r9-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.052, "event": "release", "request_id": "repro-r9-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340653.053, "event": "enqueue", "request_id": "repro-r9-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.053, "event": "release", "request_id": "repro-r9-2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340653.054, "event": "enqueue", "request_id": "repro-r9-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.054, "event": "release", "request_id": "repro-r9-3", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340653.054, "event": "enqueue", "request_id": "repro-r9-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.055, "event": "release", "request_id": "repro-r9-4", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340653.055, "event": "enqueue", "request_id": "repro-r9-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.055, "event": "release", "request_id": "repro-r9-5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340653.056, "event": "enqueue", "request_id": "repro-r9-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.056, "event": "release", "request_id": "repro-r9-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340653.056, "event": "enqueue", "request_id": "repro-r9-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.057, "event": "release", "request_id": "repro-r9-7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340653.057, "event": "enqueue", "request_id": "repro-r9-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.057, "event": "release", "request_id": "repro-r9-8", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340653.058, "event": "enqueue", "request_id": "repro-r9-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.058, "event": "release", "request_id": "repro-r9-9", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340653.059, "event": "enqueue", "request_id": "repro-r9-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.059, "event": "release", "request_id": "repro-r9-10", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340653.059, "event": "enqueue", "request_id": "repro-r9-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.06, "event": "enqueue", "request_id": "repro-r9-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.06, "event": "enqueue", "request_id": "repro-r9-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.06, "event": "enqueue", "request_id": "repro-r9-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.061, "event": "enqueue", "request_id": "repro-r9-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.061, "event": "enqueue", "request_id": "repro-r9-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.061, "event": "enqueue", "request_id": "repro-r9-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.062, "event": "enqueue", "request_id": "repro-r9-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.062, "event": "enqueue", "request_id": "repro-r9-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.062, "event": "enqueue", "request_id": "repro-r9-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.063, "event": "enqueue", "request_id": "repro-r9-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.063, "event": "enqueue", "request_id": "repro-r9-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340653.273, "event": "first_byte", "request_id": "repro-r9-23", "ttft_ms": 203.0}
+{"ts": 1795340653.275, "event": "fail", "request_id": "repro-r9-23", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.275, "event": "release", "request_id": "repro-r9-11", "tier": 0, "mode": "paced", "wait_ms": 219.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340653.755, "event": "first_byte", "request_id": "repro-r9-3", "ttft_ms": 687.0}
+{"ts": 1795340653.756, "event": "first_byte", "request_id": "repro-r9-4", "ttft_ms": 687.0}
+{"ts": 1795340653.757, "event": "first_byte", "request_id": "repro-r9-0", "ttft_ms": 687.0}
+{"ts": 1795340653.757, "event": "first_byte", "request_id": "repro-r9-5", "ttft_ms": 687.0}
+{"ts": 1795340653.758, "event": "first_byte", "request_id": "repro-r9-6", "ttft_ms": 687.0}
+{"ts": 1795340653.758, "event": "first_byte", "request_id": "repro-r9-1", "ttft_ms": 687.0}
+{"ts": 1795340653.759, "event": "first_byte", "request_id": "repro-r9-7", "ttft_ms": 687.0}
+{"ts": 1795340653.759, "event": "first_byte", "request_id": "repro-r9-8", "ttft_ms": 687.0}
+{"ts": 1795340653.759, "event": "first_byte", "request_id": "repro-r9-9", "ttft_ms": 687.0}
+{"ts": 1795340653.76, "event": "first_byte", "request_id": "repro-r9-10", "ttft_ms": 687.0}
+{"ts": 1795340653.76, "event": "first_byte", "request_id": "repro-r9-2", "ttft_ms": 687.0}
+{"ts": 1795340653.768, "event": "fail", "request_id": "repro-r9-3", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.769, "event": "fail", "request_id": "repro-r9-4", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.769, "event": "release", "request_id": "repro-r9-12", "tier": 0, "mode": "paced", "wait_ms": 719.0, "in_flight": 11, "queue_depth": 10}
+{"ts": 1795340653.77, "event": "fail", "request_id": "repro-r9-0", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.77, "event": "fail", "request_id": "repro-r9-5", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.771, "event": "fail", "request_id": "repro-r9-6", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.771, "event": "fail", "request_id": "repro-r9-1", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.772, "event": "fail", "request_id": "repro-r9-7", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.772, "event": "fail", "request_id": "repro-r9-8", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.773, "event": "fail", "request_id": "repro-r9-9", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.773, "event": "fail", "request_id": "repro-r9-10", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.773, "event": "fail", "request_id": "repro-r9-2", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340653.843, "event": "first_byte", "request_id": "repro-r9-11", "ttft_ms": 578.0}
+{"ts": 1795340653.845, "event": "complete", "request_id": "repro-r9-11", "stream": true, "e2e_ms": 578.0, "out_tokens": 0}
+{"ts": 1795340653.879, "event": "release", "request_id": "repro-r9-13", "tier": 0, "mode": "paced", "wait_ms": 828.0, "in_flight": 2, "queue_depth": 9}
+{"ts": 1795340653.989, "event": "release", "request_id": "repro-r9-14", "tier": 0, "mode": "paced", "wait_ms": 937.0, "in_flight": 3, "queue_depth": 8}
+{"ts": 1795340654.054, "event": "first_byte", "request_id": "repro-r9-12", "ttft_ms": 281.0}
+{"ts": 1795340654.056, "event": "fail", "request_id": "repro-r9-12", "stream": true, "e2e_ms": 281.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340654.093, "event": "first_byte", "request_id": "repro-r9-13", "ttft_ms": 219.0}
+{"ts": 1795340654.094, "event": "release", "request_id": "repro-r9-15", "tier": 0, "mode": "paced", "wait_ms": 1047.0, "in_flight": 3, "queue_depth": 7}
+{"ts": 1795340654.098, "event": "complete", "request_id": "repro-r9-13", "stream": true, "e2e_ms": 219.0, "out_tokens": 0}
+{"ts": 1795340654.206, "event": "release", "request_id": "repro-r9-16", "tier": 0, "mode": "paced", "wait_ms": 1156.0, "in_flight": 3, "queue_depth": 6}
+{"ts": 1795340654.253, "event": "first_byte", "request_id": "repro-r9-14", "ttft_ms": 266.0}
+{"ts": 1795340654.255, "event": "fail", "request_id": "repro-r9-14", "stream": true, "e2e_ms": 266.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340654.313, "event": "release", "request_id": "repro-r9-17", "tier": 0, "mode": "paced", "wait_ms": 1266.0, "in_flight": 3, "queue_depth": 5}
+{"ts": 1795340654.331, "event": "first_byte", "request_id": "repro-r9-15", "ttft_ms": 234.0}
+{"ts": 1795340654.333, "event": "fail", "request_id": "repro-r9-15", "stream": true, "e2e_ms": 234.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340654.393, "event": "first_byte", "request_id": "repro-r9-16", "ttft_ms": 188.0}
+{"ts": 1795340654.395, "event": "complete", "request_id": "repro-r9-16", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340654.42, "event": "release", "request_id": "repro-r9-18", "tier": 0, "mode": "paced", "wait_ms": 1375.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340654.491, "event": "first_byte", "request_id": "repro-r9-17", "ttft_ms": 171.0}
+{"ts": 1795340654.493, "event": "fail", "request_id": "repro-r9-17", "stream": true, "e2e_ms": 171.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340654.544, "event": "release", "request_id": "repro-r9-19", "tier": 0, "mode": "paced", "wait_ms": 1484.0, "in_flight": 2, "queue_depth": 3}
+{"ts": 1795340654.568, "event": "first_byte", "request_id": "repro-r9-18", "ttft_ms": 141.0}
+{"ts": 1795340654.57, "event": "fail", "request_id": "repro-r9-18", "stream": true, "e2e_ms": 141.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340654.639, "event": "release", "request_id": "repro-r9-20", "tier": 0, "mode": "paced", "wait_ms": 1594.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340654.748, "event": "release", "request_id": "repro-r9-21", "tier": 0, "mode": "paced", "wait_ms": 1703.0, "in_flight": 3, "queue_depth": 1}
+{"ts": 1795340654.826, "event": "first_byte", "request_id": "repro-r9-19", "ttft_ms": 266.0}
+{"ts": 1795340654.829, "event": "fail", "request_id": "repro-r9-19", "stream": true, "e2e_ms": 281.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340654.858, "event": "release", "request_id": "repro-r9-22", "tier": 0, "mode": "paced", "wait_ms": 1812.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340654.867, "event": "first_byte", "request_id": "repro-r9-20", "ttft_ms": 218.0}
+{"ts": 1795340654.869, "event": "fail", "request_id": "repro-r9-20", "stream": true, "e2e_ms": 218.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340654.936, "event": "first_byte", "request_id": "repro-r9-21", "ttft_ms": 188.0}
+{"ts": 1795340654.938, "event": "complete", "request_id": "repro-r9-21", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340655.033, "event": "first_byte", "request_id": "repro-r9-22", "ttft_ms": 172.0}
+{"ts": 1795340655.036, "event": "fail", "request_id": "repro-r9-22", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.075, "event": "enqueue", "request_id": "repro-r10-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.076, "event": "release", "request_id": "repro-r10-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340656.076, "event": "enqueue", "request_id": "repro-r10-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.077, "event": "release", "request_id": "repro-r10-10", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340656.077, "event": "enqueue", "request_id": "repro-r10-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.078, "event": "release", "request_id": "repro-r10-11", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340656.078, "event": "enqueue", "request_id": "repro-r10-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.078, "event": "release", "request_id": "repro-r10-12", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340656.079, "event": "enqueue", "request_id": "repro-r10-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.079, "event": "release", "request_id": "repro-r10-13", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340656.079, "event": "enqueue", "request_id": "repro-r10-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.08, "event": "release", "request_id": "repro-r10-14", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340656.08, "event": "enqueue", "request_id": "repro-r10-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.08, "event": "release", "request_id": "repro-r10-0", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340656.081, "event": "enqueue", "request_id": "repro-r10-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.081, "event": "release", "request_id": "repro-r10-1", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340656.081, "event": "enqueue", "request_id": "repro-r10-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.082, "event": "release", "request_id": "repro-r10-2", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340656.082, "event": "enqueue", "request_id": "repro-r10-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.082, "event": "release", "request_id": "repro-r10-3", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340656.083, "event": "enqueue", "request_id": "repro-r10-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.083, "event": "release", "request_id": "repro-r10-4", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340656.084, "event": "enqueue", "request_id": "repro-r10-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.084, "event": "release", "request_id": "repro-r10-5", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340656.084, "event": "enqueue", "request_id": "repro-r10-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.085, "event": "enqueue", "request_id": "repro-r10-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.085, "event": "enqueue", "request_id": "repro-r10-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.086, "event": "enqueue", "request_id": "repro-r10-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.086, "event": "enqueue", "request_id": "repro-r10-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.087, "event": "enqueue", "request_id": "repro-r10-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.087, "event": "enqueue", "request_id": "repro-r10-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.088, "event": "enqueue", "request_id": "repro-r10-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.088, "event": "enqueue", "request_id": "repro-r10-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.088, "event": "enqueue", "request_id": "repro-r10-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.089, "event": "enqueue", "request_id": "repro-r10-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.089, "event": "enqueue", "request_id": "repro-r10-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340656.223, "event": "first_byte", "request_id": "repro-r10-6", "ttft_ms": 141.0}
+{"ts": 1795340656.226, "event": "fail", "request_id": "repro-r10-6", "stream": true, "e2e_ms": 141.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.227, "event": "release", "request_id": "repro-r10-7", "tier": 0, "mode": "paced", "wait_ms": 156.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340656.389, "event": "first_byte", "request_id": "repro-r10-2", "ttft_ms": 297.0}
+{"ts": 1795340656.392, "event": "fail", "request_id": "repro-r10-2", "stream": true, "e2e_ms": 297.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.392, "event": "release", "request_id": "repro-r10-8", "tier": 0, "mode": "paced", "wait_ms": 328.0, "in_flight": 12, "queue_depth": 10}
+{"ts": 1795340656.826, "event": "first_byte", "request_id": "repro-r10-3", "ttft_ms": 719.0}
+{"ts": 1795340656.827, "event": "first_byte", "request_id": "repro-r10-4", "ttft_ms": 734.0}
+{"ts": 1795340656.827, "event": "first_byte", "request_id": "repro-r10-5", "ttft_ms": 734.0}
+{"ts": 1795340656.828, "event": "first_byte", "request_id": "repro-r10-10", "ttft_ms": 750.0}
+{"ts": 1795340656.828, "event": "first_byte", "request_id": "repro-r10-11", "ttft_ms": 750.0}
+{"ts": 1795340656.829, "event": "first_byte", "request_id": "repro-r10-12", "ttft_ms": 750.0}
+{"ts": 1795340656.829, "event": "first_byte", "request_id": "repro-r10-13", "ttft_ms": 750.0}
+{"ts": 1795340656.83, "event": "first_byte", "request_id": "repro-r10-14", "ttft_ms": 734.0}
+{"ts": 1795340656.83, "event": "first_byte", "request_id": "repro-r10-0", "ttft_ms": 734.0}
+{"ts": 1795340656.83, "event": "first_byte", "request_id": "repro-r10-1", "ttft_ms": 734.0}
+{"ts": 1795340656.837, "event": "fail", "request_id": "repro-r10-3", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.838, "event": "fail", "request_id": "repro-r10-4", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.839, "event": "fail", "request_id": "repro-r10-5", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.839, "event": "fail", "request_id": "repro-r10-10", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.84, "event": "release", "request_id": "repro-r10-9", "tier": 0, "mode": "paced", "wait_ms": 765.0, "in_flight": 9, "queue_depth": 9}
+{"ts": 1795340656.84, "event": "fail", "request_id": "repro-r10-11", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.84, "event": "fail", "request_id": "repro-r10-12", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.841, "event": "fail", "request_id": "repro-r10-13", "stream": true, "e2e_ms": 750.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.841, "event": "fail", "request_id": "repro-r10-14", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.842, "event": "fail", "request_id": "repro-r10-0", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.842, "event": "fail", "request_id": "repro-r10-1", "stream": true, "e2e_ms": 734.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.911, "event": "first_byte", "request_id": "repro-r10-7", "ttft_ms": 687.0}
+{"ts": 1795340656.914, "event": "fail", "request_id": "repro-r10-7", "stream": true, "e2e_ms": 687.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340656.948, "event": "release", "request_id": "repro-r10-15", "tier": 0, "mode": "paced", "wait_ms": 875.0, "in_flight": 3, "queue_depth": 8}
+{"ts": 1795340656.988, "event": "first_byte", "request_id": "repro-r10-8", "ttft_ms": 593.0}
+{"ts": 1795340656.991, "event": "fail", "request_id": "repro-r10-8", "stream": true, "e2e_ms": 593.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.059, "event": "release", "request_id": "repro-r10-16", "tier": 0, "mode": "paced", "wait_ms": 984.0, "in_flight": 3, "queue_depth": 7}
+{"ts": 1795340657.067, "event": "first_byte", "request_id": "repro-r10-9", "ttft_ms": 219.0}
+{"ts": 1795340657.07, "event": "fail", "request_id": "repro-r10-9", "stream": true, "e2e_ms": 219.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.139, "event": "first_byte", "request_id": "repro-r10-15", "ttft_ms": 187.0}
+{"ts": 1795340657.141, "event": "fail", "request_id": "repro-r10-15", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.156, "event": "release", "request_id": "repro-r10-17", "tier": 0, "mode": "paced", "wait_ms": 1093.0, "in_flight": 2, "queue_depth": 6}
+{"ts": 1795340657.227, "event": "first_byte", "request_id": "repro-r10-16", "ttft_ms": 172.0}
+{"ts": 1795340657.229, "event": "fail", "request_id": "repro-r10-16", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.265, "event": "release", "request_id": "repro-r10-18", "tier": 0, "mode": "paced", "wait_ms": 1203.0, "in_flight": 2, "queue_depth": 5}
+{"ts": 1795340657.343, "event": "first_byte", "request_id": "repro-r10-17", "ttft_ms": 188.0}
+{"ts": 1795340657.345, "event": "complete", "request_id": "repro-r10-17", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340657.381, "event": "release", "request_id": "repro-r10-19", "tier": 0, "mode": "paced", "wait_ms": 1312.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340657.49, "event": "release", "request_id": "repro-r10-20", "tier": 0, "mode": "paced", "wait_ms": 1421.0, "in_flight": 3, "queue_depth": 3}
+{"ts": 1795340657.517, "event": "first_byte", "request_id": "repro-r10-18", "ttft_ms": 250.0}
+{"ts": 1795340657.519, "event": "fail", "request_id": "repro-r10-18", "stream": true, "e2e_ms": 250.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.557, "event": "first_byte", "request_id": "repro-r10-19", "ttft_ms": 172.0}
+{"ts": 1795340657.559, "event": "fail", "request_id": "repro-r10-19", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.598, "event": "release", "request_id": "repro-r10-21", "tier": 0, "mode": "paced", "wait_ms": 1531.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340657.66, "event": "first_byte", "request_id": "repro-r10-20", "ttft_ms": 172.0}
+{"ts": 1795340657.663, "event": "fail", "request_id": "repro-r10-20", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.702, "event": "release", "request_id": "repro-r10-22", "tier": 0, "mode": "paced", "wait_ms": 1640.0, "in_flight": 2, "queue_depth": 1}
+{"ts": 1795340657.78, "event": "first_byte", "request_id": "repro-r10-21", "ttft_ms": 187.0}
+{"ts": 1795340657.783, "event": "complete", "request_id": "repro-r10-21", "stream": true, "e2e_ms": 187.0, "out_tokens": 0}
+{"ts": 1795340657.815, "event": "release", "request_id": "repro-r10-23", "tier": 0, "mode": "paced", "wait_ms": 1750.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340657.937, "event": "first_byte", "request_id": "repro-r10-22", "ttft_ms": 235.0}
+{"ts": 1795340657.939, "event": "fail", "request_id": "repro-r10-22", "stream": true, "e2e_ms": 235.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340657.985, "event": "first_byte", "request_id": "repro-r10-23", "ttft_ms": 171.0}
+{"ts": 1795340657.987, "event": "fail", "request_id": "repro-r10-23", "stream": true, "e2e_ms": 171.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.022, "event": "enqueue", "request_id": "repro-r11-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.022, "event": "release", "request_id": "repro-r11-22", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340659.023, "event": "enqueue", "request_id": "repro-r11-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.023, "event": "release", "request_id": "repro-r11-23", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340659.024, "event": "enqueue", "request_id": "repro-r11-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.024, "event": "release", "request_id": "repro-r11-0", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340659.024, "event": "enqueue", "request_id": "repro-r11-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.025, "event": "release", "request_id": "repro-r11-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340659.025, "event": "enqueue", "request_id": "repro-r11-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.025, "event": "release", "request_id": "repro-r11-2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340659.026, "event": "enqueue", "request_id": "repro-r11-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.026, "event": "release", "request_id": "repro-r11-3", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340659.026, "event": "enqueue", "request_id": "repro-r11-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.027, "event": "release", "request_id": "repro-r11-4", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340659.027, "event": "enqueue", "request_id": "repro-r11-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.028, "event": "release", "request_id": "repro-r11-5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340659.028, "event": "enqueue", "request_id": "repro-r11-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.029, "event": "release", "request_id": "repro-r11-6", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340659.029, "event": "enqueue", "request_id": "repro-r11-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.029, "event": "release", "request_id": "repro-r11-7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340659.03, "event": "enqueue", "request_id": "repro-r11-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.03, "event": "release", "request_id": "repro-r11-8", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340659.03, "event": "enqueue", "request_id": "repro-r11-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.031, "event": "release", "request_id": "repro-r11-9", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340659.031, "event": "enqueue", "request_id": "repro-r11-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.031, "event": "enqueue", "request_id": "repro-r11-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.032, "event": "enqueue", "request_id": "repro-r11-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.033, "event": "enqueue", "request_id": "repro-r11-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.033, "event": "enqueue", "request_id": "repro-r11-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.033, "event": "enqueue", "request_id": "repro-r11-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.034, "event": "enqueue", "request_id": "repro-r11-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.034, "event": "enqueue", "request_id": "repro-r11-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.035, "event": "enqueue", "request_id": "repro-r11-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.035, "event": "enqueue", "request_id": "repro-r11-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.036, "event": "enqueue", "request_id": "repro-r11-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.036, "event": "enqueue", "request_id": "repro-r11-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340659.227, "event": "first_byte", "request_id": "repro-r11-22", "ttft_ms": 188.0}
+{"ts": 1795340659.23, "event": "fail", "request_id": "repro-r11-22", "stream": true, "e2e_ms": 188.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.23, "event": "release", "request_id": "repro-r11-10", "tier": 0, "mode": "paced", "wait_ms": 203.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340659.731, "event": "first_byte", "request_id": "repro-r11-1", "ttft_ms": 688.0}
+{"ts": 1795340659.732, "event": "first_byte", "request_id": "repro-r11-2", "ttft_ms": 688.0}
+{"ts": 1795340659.733, "event": "first_byte", "request_id": "repro-r11-23", "ttft_ms": 703.0}
+{"ts": 1795340659.733, "event": "first_byte", "request_id": "repro-r11-3", "ttft_ms": 703.0}
+{"ts": 1795340659.734, "event": "first_byte", "request_id": "repro-r11-0", "ttft_ms": 703.0}
+{"ts": 1795340659.734, "event": "first_byte", "request_id": "repro-r11-4", "ttft_ms": 703.0}
+{"ts": 1795340659.735, "event": "first_byte", "request_id": "repro-r11-5", "ttft_ms": 703.0}
+{"ts": 1795340659.735, "event": "first_byte", "request_id": "repro-r11-6", "ttft_ms": 703.0}
+{"ts": 1795340659.736, "event": "first_byte", "request_id": "repro-r11-7", "ttft_ms": 703.0}
+{"ts": 1795340659.736, "event": "first_byte", "request_id": "repro-r11-8", "ttft_ms": 703.0}
+{"ts": 1795340659.737, "event": "first_byte", "request_id": "repro-r11-9", "ttft_ms": 703.0}
+{"ts": 1795340659.743, "event": "fail", "request_id": "repro-r11-1", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.744, "event": "fail", "request_id": "repro-r11-2", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.744, "event": "fail", "request_id": "repro-r11-23", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.744, "event": "fail", "request_id": "repro-r11-3", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.745, "event": "release", "request_id": "repro-r11-11", "tier": 0, "mode": "paced", "wait_ms": 718.0, "in_flight": 9, "queue_depth": 10}
+{"ts": 1795340659.746, "event": "fail", "request_id": "repro-r11-0", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.746, "event": "fail", "request_id": "repro-r11-4", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.747, "event": "fail", "request_id": "repro-r11-5", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.747, "event": "fail", "request_id": "repro-r11-6", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.749, "event": "fail", "request_id": "repro-r11-7", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.749, "event": "fail", "request_id": "repro-r11-8", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.75, "event": "fail", "request_id": "repro-r11-9", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340659.817, "event": "first_byte", "request_id": "repro-r11-10", "ttft_ms": 594.0}
+{"ts": 1795340659.819, "event": "complete", "request_id": "repro-r11-10", "stream": true, "e2e_ms": 594.0, "out_tokens": 0}
+{"ts": 1795340659.856, "event": "release", "request_id": "repro-r11-12", "tier": 0, "mode": "paced", "wait_ms": 828.0, "in_flight": 2, "queue_depth": 9}
+{"ts": 1795340659.952, "event": "release", "request_id": "repro-r11-13", "tier": 0, "mode": "paced", "wait_ms": 937.0, "in_flight": 3, "queue_depth": 8}
+{"ts": 1795340659.984, "event": "first_byte", "request_id": "repro-r11-11", "ttft_ms": 234.0}
+{"ts": 1795340659.986, "event": "fail", "request_id": "repro-r11-11", "stream": true, "e2e_ms": 234.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340660.03, "event": "first_byte", "request_id": "repro-r11-12", "ttft_ms": 187.0}
+{"ts": 1795340660.032, "event": "complete", "request_id": "repro-r11-12", "stream": true, "e2e_ms": 187.0, "out_tokens": 0}
+{"ts": 1795340660.07, "event": "release", "request_id": "repro-r11-14", "tier": 0, "mode": "paced", "wait_ms": 1047.0, "in_flight": 2, "queue_depth": 7}
+{"ts": 1795340660.115, "event": "first_byte", "request_id": "repro-r11-13", "ttft_ms": 156.0}
+{"ts": 1795340660.117, "event": "fail", "request_id": "repro-r11-13", "stream": true, "e2e_ms": 156.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340660.174, "event": "release", "request_id": "repro-r11-15", "tier": 0, "mode": "paced", "wait_ms": 1156.0, "in_flight": 2, "queue_depth": 6}
+{"ts": 1795340660.205, "event": "first_byte", "request_id": "repro-r11-14", "ttft_ms": 140.0}
+{"ts": 1795340660.208, "event": "fail", "request_id": "repro-r11-14", "stream": true, "e2e_ms": 140.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340660.283, "event": "release", "request_id": "repro-r11-16", "tier": 0, "mode": "paced", "wait_ms": 1265.0, "in_flight": 2, "queue_depth": 5}
+{"ts": 1795340660.383, "event": "first_byte", "request_id": "repro-r11-15", "ttft_ms": 203.0}
+{"ts": 1795340660.386, "event": "fail", "request_id": "repro-r11-15", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340660.389, "event": "release", "request_id": "repro-r11-17", "tier": 0, "mode": "paced", "wait_ms": 1375.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340660.462, "event": "first_byte", "request_id": "repro-r11-16", "ttft_ms": 172.0}
+{"ts": 1795340660.464, "event": "fail", "request_id": "repro-r11-16", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340660.499, "event": "release", "request_id": "repro-r11-18", "tier": 0, "mode": "paced", "wait_ms": 1484.0, "in_flight": 2, "queue_depth": 3}
+{"ts": 1795340660.584, "event": "first_byte", "request_id": "repro-r11-17", "ttft_ms": 187.0}
+{"ts": 1795340660.586, "event": "complete", "request_id": "repro-r11-17", "stream": true, "e2e_ms": 187.0, "out_tokens": 0}
+{"ts": 1795340660.62, "event": "release", "request_id": "repro-r11-19", "tier": 0, "mode": "paced", "wait_ms": 1593.0, "in_flight": 2, "queue_depth": 2}
+{"ts": 1795340660.705, "event": "first_byte", "request_id": "repro-r11-18", "ttft_ms": 203.0}
+{"ts": 1795340660.709, "event": "fail", "request_id": "repro-r11-18", "stream": true, "e2e_ms": 203.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340660.718, "event": "release", "request_id": "repro-r11-20", "tier": 0, "mode": "paced", "wait_ms": 1703.0, "in_flight": 2, "queue_depth": 1}
+{"ts": 1795340660.757, "event": "first_byte", "request_id": "repro-r11-19", "ttft_ms": 141.0}
+{"ts": 1795340660.759, "event": "complete", "request_id": "repro-r11-19", "stream": true, "e2e_ms": 141.0, "out_tokens": 0}
+{"ts": 1795340660.83, "event": "release", "request_id": "repro-r11-21", "tier": 0, "mode": "paced", "wait_ms": 1812.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340660.983, "event": "first_byte", "request_id": "repro-r11-20", "ttft_ms": 250.0}
+{"ts": 1795340660.985, "event": "fail", "request_id": "repro-r11-20", "stream": true, "e2e_ms": 265.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340661.026, "event": "first_byte", "request_id": "repro-r11-21", "ttft_ms": 188.0}
+{"ts": 1795340661.028, "event": "complete", "request_id": "repro-r11-21", "stream": true, "e2e_ms": 188.0, "out_tokens": 0}
+{"ts": 1795340662.076, "event": "enqueue", "request_id": "repro-r12-0", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.076, "event": "release", "request_id": "repro-r12-0", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795340662.077, "event": "enqueue", "request_id": "repro-r12-1", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.077, "event": "release", "request_id": "repro-r12-1", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340662.078, "event": "enqueue", "request_id": "repro-r12-2", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.078, "event": "release", "request_id": "repro-r12-2", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795340662.079, "event": "enqueue", "request_id": "repro-r12-3", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.079, "event": "release", "request_id": "repro-r12-3", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 4, "queue_depth": 0}
+{"ts": 1795340662.08, "event": "enqueue", "request_id": "repro-r12-4", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.08, "event": "release", "request_id": "repro-r12-4", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 5, "queue_depth": 0}
+{"ts": 1795340662.081, "event": "enqueue", "request_id": "repro-r12-5", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.081, "event": "release", "request_id": "repro-r12-5", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 6, "queue_depth": 0}
+{"ts": 1795340662.081, "event": "enqueue", "request_id": "repro-r12-6", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.082, "event": "release", "request_id": "repro-r12-6", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 7, "queue_depth": 0}
+{"ts": 1795340662.082, "event": "enqueue", "request_id": "repro-r12-7", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.083, "event": "release", "request_id": "repro-r12-7", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 8, "queue_depth": 0}
+{"ts": 1795340662.083, "event": "enqueue", "request_id": "repro-r12-8", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.083, "event": "release", "request_id": "repro-r12-8", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 9, "queue_depth": 0}
+{"ts": 1795340662.084, "event": "enqueue", "request_id": "repro-r12-9", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.084, "event": "release", "request_id": "repro-r12-9", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 10, "queue_depth": 0}
+{"ts": 1795340662.085, "event": "enqueue", "request_id": "repro-r12-10", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.085, "event": "release", "request_id": "repro-r12-10", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 11, "queue_depth": 0}
+{"ts": 1795340662.086, "event": "enqueue", "request_id": "repro-r12-11", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.086, "event": "release", "request_id": "repro-r12-11", "tier": 0, "mode": "immediate", "wait_ms": 15.0, "in_flight": 12, "queue_depth": 0}
+{"ts": 1795340662.087, "event": "enqueue", "request_id": "repro-r12-12", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.087, "event": "enqueue", "request_id": "repro-r12-13", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.088, "event": "enqueue", "request_id": "repro-r12-14", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.088, "event": "enqueue", "request_id": "repro-r12-15", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.088, "event": "enqueue", "request_id": "repro-r12-16", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.089, "event": "enqueue", "request_id": "repro-r12-17", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.089, "event": "enqueue", "request_id": "repro-r12-18", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.09, "event": "enqueue", "request_id": "repro-r12-19", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.09, "event": "enqueue", "request_id": "repro-r12-20", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.09, "event": "enqueue", "request_id": "repro-r12-21", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.091, "event": "enqueue", "request_id": "repro-r12-22", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.092, "event": "enqueue", "request_id": "repro-r12-23", "tier": 0, "est_tokens": 1509, "stream": true}
+{"ts": 1795340662.263, "event": "first_byte", "request_id": "repro-r12-0", "ttft_ms": 156.0}
+{"ts": 1795340662.265, "event": "fail", "request_id": "repro-r12-0", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.266, "event": "release", "request_id": "repro-r12-12", "tier": 0, "mode": "paced", "wait_ms": 203.0, "in_flight": 12, "queue_depth": 11}
+{"ts": 1795340662.342, "event": "first_byte", "request_id": "repro-r12-5", "ttft_ms": 234.0}
+{"ts": 1795340662.344, "event": "fail", "request_id": "repro-r12-5", "stream": true, "e2e_ms": 250.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.382, "event": "release", "request_id": "repro-r12-13", "tier": 0, "mode": "paced", "wait_ms": 312.0, "in_flight": 12, "queue_depth": 10}
+{"ts": 1795340662.807, "event": "first_byte", "request_id": "repro-r12-3", "ttft_ms": 703.0}
+{"ts": 1795340662.807, "event": "first_byte", "request_id": "repro-r12-6", "ttft_ms": 703.0}
+{"ts": 1795340662.808, "event": "first_byte", "request_id": "repro-r12-4", "ttft_ms": 703.0}
+{"ts": 1795340662.809, "event": "first_byte", "request_id": "repro-r12-7", "ttft_ms": 703.0}
+{"ts": 1795340662.809, "event": "first_byte", "request_id": "repro-r12-8", "ttft_ms": 703.0}
+{"ts": 1795340662.81, "event": "first_byte", "request_id": "repro-r12-1", "ttft_ms": 703.0}
+{"ts": 1795340662.811, "event": "first_byte", "request_id": "repro-r12-9", "ttft_ms": 703.0}
+{"ts": 1795340662.811, "event": "first_byte", "request_id": "repro-r12-10", "ttft_ms": 703.0}
+{"ts": 1795340662.812, "event": "first_byte", "request_id": "repro-r12-11", "ttft_ms": 719.0}
+{"ts": 1795340662.813, "event": "first_byte", "request_id": "repro-r12-2", "ttft_ms": 719.0}
+{"ts": 1795340662.819, "event": "fail", "request_id": "repro-r12-3", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.82, "event": "fail", "request_id": "repro-r12-6", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.821, "event": "release", "request_id": "repro-r12-14", "tier": 0, "mode": "paced", "wait_ms": 750.0, "in_flight": 11, "queue_depth": 9}
+{"ts": 1795340662.822, "event": "fail", "request_id": "repro-r12-4", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.822, "event": "fail", "request_id": "repro-r12-7", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.823, "event": "fail", "request_id": "repro-r12-8", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.824, "event": "fail", "request_id": "repro-r12-1", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.824, "event": "fail", "request_id": "repro-r12-9", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.824, "event": "fail", "request_id": "repro-r12-10", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.825, "event": "fail", "request_id": "repro-r12-11", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.826, "event": "fail", "request_id": "repro-r12-2", "stream": true, "e2e_ms": 719.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.934, "event": "release", "request_id": "repro-r12-15", "tier": 0, "mode": "paced", "wait_ms": 859.0, "in_flight": 4, "queue_depth": 8}
+{"ts": 1795340662.974, "event": "first_byte", "request_id": "repro-r12-13", "ttft_ms": 594.0}
+{"ts": 1795340662.975, "event": "first_byte", "request_id": "repro-r12-12", "ttft_ms": 703.0}
+{"ts": 1795340662.978, "event": "fail", "request_id": "repro-r12-13", "stream": true, "e2e_ms": 594.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340662.979, "event": "fail", "request_id": "repro-r12-12", "stream": true, "e2e_ms": 703.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340663.041, "event": "release", "request_id": "repro-r12-16", "tier": 0, "mode": "paced", "wait_ms": 968.0, "in_flight": 3, "queue_depth": 7}
+{"ts": 1795340663.053, "event": "first_byte", "request_id": "repro-r12-14", "ttft_ms": 234.0}
+{"ts": 1795340663.055, "event": "complete", "request_id": "repro-r12-14", "stream": true, "e2e_ms": 234.0, "out_tokens": 0}
+{"ts": 1795340663.149, "event": "first_byte", "request_id": "repro-r12-15", "ttft_ms": 219.0}
+{"ts": 1795340663.15, "event": "release", "request_id": "repro-r12-17", "tier": 0, "mode": "paced", "wait_ms": 1078.0, "in_flight": 3, "queue_depth": 6}
+{"ts": 1795340663.153, "event": "fail", "request_id": "repro-r12-15", "stream": true, "e2e_ms": 219.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340663.258, "event": "release", "request_id": "repro-r12-18", "tier": 0, "mode": "paced", "wait_ms": 1187.0, "in_flight": 3, "queue_depth": 5}
+{"ts": 1795340663.273, "event": "first_byte", "request_id": "repro-r12-16", "ttft_ms": 235.0}
+{"ts": 1795340663.275, "event": "fail", "request_id": "repro-r12-16", "stream": true, "e2e_ms": 235.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340663.314, "event": "first_byte", "request_id": "repro-r12-17", "ttft_ms": 172.0}
+{"ts": 1795340663.316, "event": "fail", "request_id": "repro-r12-17", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340663.358, "event": "release", "request_id": "repro-r12-19", "tier": 0, "mode": "paced", "wait_ms": 1296.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795340663.398, "event": "first_byte", "request_id": "repro-r12-18", "ttft_ms": 141.0}
+{"ts": 1795340663.4, "event": "complete", "request_id": "repro-r12-18", "stream": true, "e2e_ms": 141.0, "out_tokens": 0}
+{"ts": 1795340663.467, "event": "release", "request_id": "repro-r12-20", "tier": 0, "mode": "paced", "wait_ms": 1406.0, "in_flight": 2, "queue_depth": 3}
+{"ts": 1795340663.577, "event": "release", "request_id": "repro-r12-21", "tier": 0, "mode": "paced", "wait_ms": 1515.0, "in_flight": 3, "queue_depth": 2}
+{"ts": 1795340663.599, "event": "first_byte", "request_id": "repro-r12-19", "ttft_ms": 235.0}
+{"ts": 1795340663.602, "event": "fail", "request_id": "repro-r12-19", "stream": true, "e2e_ms": 235.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340663.64, "event": "first_byte", "request_id": "repro-r12-20", "ttft_ms": 172.0}
+{"ts": 1795340663.643, "event": "fail", "request_id": "repro-r12-20", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340663.687, "event": "release", "request_id": "repro-r12-22", "tier": 0, "mode": "paced", "wait_ms": 1625.0, "in_flight": 2, "queue_depth": 1}
+{"ts": 1795340663.743, "event": "first_byte", "request_id": "repro-r12-21", "ttft_ms": 156.0}
+{"ts": 1795340663.746, "event": "fail", "request_id": "repro-r12-21", "stream": true, "e2e_ms": 156.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340663.799, "event": "release", "request_id": "repro-r12-23", "tier": 0, "mode": "paced", "wait_ms": 1734.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795340663.877, "event": "first_byte", "request_id": "repro-r12-22", "ttft_ms": 187.0}
+{"ts": 1795340663.88, "event": "complete", "request_id": "repro-r12-22", "stream": true, "e2e_ms": 187.0, "out_tokens": 0}
+{"ts": 1795340663.969, "event": "first_byte", "request_id": "repro-r12-23", "ttft_ms": 172.0}
+{"ts": 1795340663.972, "event": "fail", "request_id": "repro-r12-23", "stream": true, "e2e_ms": 172.0, "out_tokens": 0, "stage": "stream", "error": "stream_ended_early"}
+{"ts": 1795340714.534, "event": "shutdown"}

@@ -1,0 +1,295 @@
+{
+    "slot":  "20261124-23",
+    "reason":  "hour_slot",
+    "started_iso":  "2026-11-24T23:00:03.5750837+08:00",
+    "wall_s":  25.4,
+    "samples":  24,
+    "killed":  false,
+    "bench_row":  {
+                      "model":  "moe-a3b",
+                      "concurrency":  16,
+                      "requests":  48,
+                      "elapsed_s":  23.417,
+                      "success":  48,
+                      "errors":  0,
+                      "rps":  2.05,
+                      "ttft_avg_s":  0.3849,
+                      "ttft_p50_s":  0.3635,
+                      "ttft_p95_s":  0.6072,
+                      "ttft_p99_s":  0.6275,
+                      "tpot_avg_s":  0.02331,
+                      "tpot_p95_s":  0.0256,
+                      "per_seq_tps_avg":  43.23,
+                      "agg_tps":  524.74,
+                      "input_tokens":  383040,
+                      "output_tokens":  12288,
+                      "avg_input_tokens":  7980,
+                      "avg_output_tokens":  256,
+                      "min_output_tokens":  256,
+                      "max_output_tokens":  256,
+                      "finish_reasons":  {
+                                             "length":  48
+                                         },
+                      "pct_truncated":  100.0,
+                      "metrics_delta":  {
+
+                                        },
+                      "kv_cache_usage_after":  null,
+                      "errors_detail":  [
+
+                                        ],
+                      "tag":  "durability-20261124-23",
+                      "input_tokens_target":  8000,
+                      "max_tokens":  256,
+                      "started_at":  "23:00:03"
+                  },
+    "peaks":  {
+                  "engine_running":  16,
+                  "engine_waiting":  0,
+                  "engine_kv":  0.041,
+                  "in_flight":  16,
+                  "queue_depth":  0
+              },
+    "sampling":  [
+                     {
+                         "t":  0.52,
+                         "engine_running":  0,
+                         "engine_waiting":  0,
+                         "engine_kv":  0,
+                         "in_flight":  0,
+                         "queue_depth":  0,
+                         "release_rate":  1,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  1.7,
+                         "engine_running":  1,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0288,
+                         "in_flight":  11,
+                         "queue_depth":  0,
+                         "release_rate":  12,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  2.76,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.031,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  17,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  3.84,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0338,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  17,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  4.88,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0364,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  17,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  5.89,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0388,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  17,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  6.91,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0412,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  17,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  7.92,
+                         "engine_running":  12,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0397,
+                         "in_flight":  12,
+                         "queue_depth":  0,
+                         "release_rate":  17,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  8.95,
+                         "engine_running":  3,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0291,
+                         "in_flight":  4,
+                         "queue_depth":  0,
+                         "release_rate":  21,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  9.91,
+                         "engine_running":  12,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0307,
+                         "in_flight":  15,
+                         "queue_depth":  0,
+                         "release_rate":  32,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  10.94,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0325,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  33,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  12.02,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0352,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  33,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  13.1,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0377,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  33,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  14.19,
+                         "engine_running":  15,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0393,
+                         "in_flight":  15,
+                         "queue_depth":  0,
+                         "release_rate":  33,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  15.25,
+                         "engine_running":  12,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0386,
+                         "in_flight":  13,
+                         "queue_depth":  0,
+                         "release_rate":  34,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  16.28,
+                         "engine_running":  11,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0386,
+                         "in_flight":  8,
+                         "queue_depth":  0,
+                         "release_rate":  34,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  17.31,
+                         "engine_running":  4,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0298,
+                         "in_flight":  4,
+                         "queue_depth":  0,
+                         "release_rate":  37,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  18.36,
+                         "engine_running":  6,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0312,
+                         "in_flight":  10,
+                         "queue_depth":  0,
+                         "release_rate":  43,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  19.36,
+                         "engine_running":  16,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.033,
+                         "in_flight":  16,
+                         "queue_depth":  0,
+                         "release_rate":  49,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  20.46,
+                         "engine_running":  15,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0345,
+                         "in_flight":  15,
+                         "queue_depth":  0,
+                         "release_rate":  49,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  21.52,
+                         "engine_running":  15,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0371,
+                         "in_flight":  14,
+                         "queue_depth":  0,
+                         "release_rate":  49,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  22.57,
+                         "engine_running":  12,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0364,
+                         "in_flight":  12,
+                         "queue_depth":  0,
+                         "release_rate":  49,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  23.59,
+                         "engine_running":  12,
+                         "engine_waiting":  0,
+                         "engine_kv":  0.0385,
+                         "in_flight":  12,
+                         "queue_depth":  0,
+                         "release_rate":  49,
+                         "stalled":  false
+                     },
+                     {
+                         "t":  24.68,
+                         "engine_running":  0,
+                         "engine_waiting":  0,
+                         "engine_kv":  0,
+                         "in_flight":  0,
+                         "queue_depth":  0,
+                         "release_rate":  49,
+                         "stalled":  false
+                     }
+                 ]
+}

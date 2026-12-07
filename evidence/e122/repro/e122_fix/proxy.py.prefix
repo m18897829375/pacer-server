@@ -1,0 +1,684 @@
+"""FastAPI surface: queued OpenAI-compatible proxy + observability endpoints."""
+from __future__ import annotations
+
+import asyncio
+import json
+import os
+import re
+import time
+import uuid
+from contextlib import asynccontextmanager
+
+import aiosqlite
+import httpx
+from fastapi import FastAPI, Request
+from fastapi.responses import JSONResponse, PlainTextResponse, Response, StreamingResponse
+
+from .gate import KvGate
+from .logging_util import JsonLogger
+from .metrics import Metrics
+from .queueing import TIERS, Scheduler, Task
+from .store import Store
+
+HOP_BY_HOP = frozenset({
+    "connection", "keep-alive", "proxy-authenticate", "proxy-authorization",
+    "te", "trailers", "transfer-encoding", "upgrade", "host", "content-length",
+})
+# M1: x-vllm-priority is stripped from client requests and re-injected with a
+# case-insensitive overwrite, otherwise a client can send the header twice and
+# the engine (Starlette .get -> first value) honours the client's value.
+STRIP_REQUEST = HOP_BY_HOP | {"x-pacer-priority", "x-request-id", "x-vllm-priority"}
+# M3: credentials must never be persisted (the in-memory headers still forward
+# them to the engine; a recovery reattach cannot reuse an expired token anyway).
+PERSIST_STRIP = frozenset({
+    "authorization", "x-api-key", "cookie", "proxy-authorization",
+})
+SYNC_DIR_MARKERS = ("onedrive", "dropbox", "google drive", "googledrive",
+                    "icloud", "nutstore", "baidunetdisk", "坚果云")
+USAGE_RE = re.compile(rb'"completion_tokens"\s*:\s*(\d+)')
+CONTENT_RE = re.compile(rb'"content"\s*:\s*"[^"]')
+TOKEN_PER_CHAR = 1.6          # Qwen3 Chinese fill: ~1.6 chars per token
+ROUTE_LOW = 2000              # < 2K tokens   -> tier 0  (interactive)
+ROUTE_HIGH = 16000            # 2K-16K        -> tier 10 (doc); >16K -> tier 20
+LOOP_READY_MAX_AGE_MS = 5000  # B2/M9: release/aging heartbeat must be this fresh
+
+
+def estimate_tokens(body_json: dict) -> int:
+    total = 0
+    for m in body_json.get("messages") or []:
+        c = m.get("content")
+        if isinstance(c, str):
+            total += len(c)
+        elif isinstance(c, list):
+            total += sum(len(p.get("text") or "") for p in c if isinstance(p, dict))
+    if not total and isinstance(body_json.get("prompt"), str):
+        total = len(body_json["prompt"])
+    return int(total / TOKEN_PER_CHAR)
+
+
+def determine_tier(cfg, headers, body_json: dict) -> int:
+    hp = headers.get("x-pacer-priority")
+    if hp is not None:
+        try:
+            t = int(hp)
+        except (TypeError, ValueError):
+            raise ValueError("X-Pacer-Priority must be an integer in {0, 10, 20}")
+        if t not in TIERS:
+            raise ValueError("X-Pacer-Priority must be one of {0, 10, 20}")
+        return t
+    if cfg.length_routing:
+        est = estimate_tokens(body_json)
+        if est < ROUTE_LOW:
+            return 0
+        if est <= ROUTE_HIGH:
+            return 10
+        return 20
+    return 0
+
+
+def _err(status: int, type_: str, msg: str, headers: dict | None = None,
+         **extra) -> JSONResponse:
+    return JSONResponse(
+        {"error": {"type": type_, "message": msg[:500], **extra}},
+        status_code=status,
+        headers=headers,
+    )
+
+
+def _sync_dir_marker(path: str) -> str | None:
+    low = os.path.abspath(path).lower()
+    for marker in SYNC_DIR_MARKERS:
+        if marker in low:
+            return marker
+    return None
+
+
+def create_app(cfg):
+    log = JsonLogger(cfg.log_file)
+    metrics = Metrics()
+    store = Store(cfg.db_path)
+    started = time.time()
+    state: dict = {}
+    finalizers: set = set()          # keep detached finalize tasks alive
+
+    async def on_release(task: Task, mode: str) -> None:
+        # B1: Scheduler._do_release already set task.released synchronously
+        # before awaiting us, so nothing here can gate the release signal.
+        await store.mark_released(task.request_id, time.time())
+
+    sched = Scheduler(cfg, log, metrics, on_release)
+
+    @asynccontextmanager
+    async def lifespan(app):
+        client = httpx.AsyncClient(
+            timeout=httpx.Timeout(cfg.upstream_timeout, connect=10.0),
+            trust_env=False,
+            limits=httpx.Limits(max_connections=256, max_keepalive_connections=64),
+        )
+        await store.open()
+        gate = KvGate(cfg, client, sched, metrics, log)
+        state.update(client=client, gate=gate)
+        n_orphan = await store.orphan_released()
+        rows = await store.load_queued()
+        for row in rows:
+            sched.requeue_recovered(Task(
+                request_id=row["request_id"], tier=row["tier"], path=row["path"],
+                body=row["body_json"].encode(), headers=json.loads(row["headers_json"]),
+                max_tokens=row["max_tokens"], promotions=row["promotions"],
+                recovered=True,
+            ))
+        if rows or n_orphan:
+            log.log("recover", requeued=len(rows), orphaned=n_orphan)
+        loops = [asyncio.create_task(sched.run()),
+                 asyncio.create_task(sched.aging_loop()),
+                 asyncio.create_task(gate.run())]
+        db_abs = os.path.abspath(cfg.db_path)
+        log.log("startup", host=cfg.host, port=cfg.port, engine=cfg.engine_base,
+                max_in_flight=cfg.max_in_flight, pace_ms=cfg.pace_ms,
+                aging_seconds=cfg.aging_seconds, kv_high=cfg.kv_high,
+                kv_low=cfg.kv_low, length_routing=cfg.length_routing,
+                db_path=db_abs,
+                max_body_bytes=cfg.max_body_bytes,
+                max_queue_wait_seconds=cfg.max_queue_wait_seconds,
+                stall_seconds=cfg.stall_seconds)
+        marker = _sync_dir_marker(db_abs)
+        if marker:
+            log.log("warn", code="db_path_on_sync_dir", db_path=db_abs,
+                    marker=marker,
+                    hint="put PACER_DB_PATH on a local, non-synced disk; "
+                         "SQLite on OneDrive/Dropbox is a known lock/corruption risk")
+        try:
+            yield
+        finally:
+            for t in loops:
+                t.cancel()
+            await asyncio.gather(*loops, return_exceptions=True)
+            # B3: drain detached finalizers before the store is closed.
+            pending = list(finalizers)
+            if pending:
+                _, still = await asyncio.wait(pending, timeout=5.0)
+                for f in still:
+                    f.cancel()
+                if still:
+                    await asyncio.gather(*still, return_exceptions=True)
+            await client.aclose()
+            await store.close()
+            log.log("shutdown")
+            log.close()
+
+    app = FastAPI(title="pacer", version="0.1.0", lifespan=lifespan)
+
+    # ---------------- observability ----------------
+    @app.get("/healthz")
+    async def healthz():
+        """Liveness only (M9): stay 200 while the process can serve requests.
+        Functional health is /readyz."""
+        return {"ok": True, "uptime_s": round(time.time() - started, 1),
+                "in_flight": sched.in_flight,
+                "queue_depth": sched.queue_depth(),
+                "loops": sched.loop_beats(), "stalled": sched.stalled}
+
+    @app.get("/readyz")
+    async def readyz():
+        """Readiness (M9): loop heartbeats, gate poll age, DB read, queue depth
+        and the scheduler stall detector.  503 when any check fails."""
+        checks: dict = {}
+        for name in ("release", "aging"):
+            age = sched.loop_age_ms(name)
+            checks[f"{name}_loop"] = {
+                "ok": age is not None and age < LOOP_READY_MAX_AGE_MS,
+                "age_ms": age,
+            }
+        gate = state.get("gate")
+        if gate is None:
+            checks["gate_poll"] = {"ok": False, "age_ms": None,
+                                   "detail": "not started"}
+        else:
+            age = gate.poll_age_ms()
+            limit = max(LOOP_READY_MAX_AGE_MS,
+                        int(cfg.kv_poll_seconds * 3000))
+            checks["gate_poll"] = {
+                "ok": age is not None and age < limit,
+                "age_ms": age, "limit_ms": limit, "degraded": gate.degraded,
+            }
+        try:
+            await store.ping()
+            checks["store"] = {"ok": True}
+        except Exception as e:  # noqa: BLE001 - readiness must report, not raise
+            checks["store"] = {"ok": False, "error": str(e)[:200]}
+        depth = sched.queue_depth()
+        checks["queue_depth"] = {
+            "ok": depth <= cfg.ready_max_queue_depth,
+            "value": depth, "limit": cfg.ready_max_queue_depth,
+        }
+        checks["scheduler_stall"] = {
+            "ok": not sched.stalled, "stalled": sched.stalled,
+            "in_flight": sched.in_flight, "max_in_flight": cfg.max_in_flight,
+        }
+        ok = all(c["ok"] for c in checks.values())
+        body = {
+            "ok": ok, "uptime_s": round(time.time() - started, 1),
+            "in_flight": sched.in_flight, "queue_depth": depth,
+            "oldest_wait_seconds": sched.oldest_wait_seconds(),
+            "release_rate_per_min": sched.release_rate_per_min(),
+            "checks": checks,
+        }
+        return JSONResponse(body, status_code=200 if ok else 503)
+
+    @app.get("/metrics")
+    async def prom():
+        return PlainTextResponse(metrics.render())
+
+    @app.get("/queue/status")
+    async def queue_status():
+        gate = state["gate"]
+        depths = sched.depth_by_tier()
+        return {
+            "uptime_s": round(time.time() - started, 1),
+            "in_flight": sched.in_flight,
+            "max_in_flight": cfg.max_in_flight,
+            "queue_depth": sched.queue_depth(),
+            "recovered": sched.recovered_count(),
+            "tiers": {str(t): depths.get(t, 0) for t in TIERS},
+            "release_rate_per_min": sched.release_rate_per_min(),
+            "oldest_wait_seconds": sched.oldest_wait_seconds(),
+            "loops": sched.loop_beats(),
+            "stalled": sched.stalled,
+            "gate": {
+                "open": gate.open, "kv_usage_perc": round(gate.kv, 4),
+                "kv_high": cfg.kv_high, "kv_low": cfg.kv_low,
+                "degraded": gate.degraded,
+            },
+            "config": {
+                "pace_ms": cfg.pace_ms, "aging_seconds": cfg.aging_seconds,
+                "max_wait_seconds": cfg.max_wait_seconds,
+                "max_queue_wait_seconds": cfg.max_queue_wait_seconds,
+                "max_body_bytes": cfg.max_body_bytes,
+                "length_routing": cfg.length_routing,
+                "engine_base": cfg.engine_base,
+            },
+        }
+
+    @app.get("/queue/status/{request_id}")
+    async def queue_status_one(request_id: str):
+        rec = await store.get(request_id)
+        if rec is None:
+            return _err(404, "not_found", f"unknown request_id {request_id}")
+        out = {
+            "request_id": request_id,
+            "tier": rec["tier"], "status": rec["status"],
+            "promotions": rec["promotions"],
+            "enqueue_ts": rec["enqueue_ts"], "release_ts": rec["release_ts"],
+            "done_ts": rec["done_ts"], "error": rec["error"],
+        }
+        t = sched.get_task(request_id)
+        if t is not None and t.state == "queued" and not t.recovered:
+            out["position"] = sched.position(request_id)
+            out["waited_seconds"] = round(time.monotonic() - t.enqueue_ts, 2)
+            out["eta_seconds"] = sched.eta_seconds(t)
+            out["max_queue_wait_seconds"] = cfg.max_queue_wait_seconds
+        return out
+
+    @app.delete("/queue/{request_id}")
+    async def queue_delete(request_id: str):
+        t = sched.get_task(request_id)
+        rec = await store.get(request_id)
+        if rec is None:
+            return _err(404, "not_found", f"unknown request_id {request_id}")
+        if t is None or t.state != "queued":
+            return _err(409, "not_queued",
+                        f"request {request_id} is not queued (status={rec['status']})")
+        if not await sched.cancel(t):
+            return _err(409, "not_queued",
+                        f"request {request_id} was released before cancel")
+        await store.mark_failed(request_id, "cancelled_by_admin")
+        metrics.inc("pacer_cancelled_total", {"reason": "admin_delete"})
+        log.log("cancel", request_id=request_id, reason="admin_delete", tier=t.tier)
+        return {"ok": True, "request_id": request_id}
+
+    # ---------------- engine passthrough (unqueued) ----------------
+    @app.get("/v1/models")
+    async def models():
+        try:
+            r = await state["client"].get(cfg.engine_base + "/v1/models", timeout=10.0)
+        except Exception as e:  # noqa: BLE001 - always a JSON error
+            return _err(502, "engine_unreachable", str(e))
+        return Response(r.content, r.status_code,
+                        media_type=r.headers.get("content-type", "application/json"))
+
+    # ---------------- queued forwarding ----------------
+    async def watch_disconnect(request: Request) -> None:
+        while not await request.is_disconnected():
+            await asyncio.sleep(0.5)
+
+    async def _persist_failed(task: Task, error: str) -> None:
+        """Persistence is best-effort; complete() runs in `finally` (B3)."""
+        try:
+            await store.mark_failed(task.request_id, error)
+        except Exception as e:  # noqa: BLE001
+            log.log("fail", request_id=task.request_id, stage="persist",
+                    error=f"{type(e).__name__}: {e}"[:200])
+        finally:
+            await sched.complete(task, ok=False, stats=None)
+
+    async def _persist_completed(task: Task, stats: dict | None = None) -> None:
+        try:
+            await store.mark_completed(task.request_id, time.time())
+        except Exception as e:  # noqa: BLE001
+            metrics.inc("pacer_stream_errors_total", {"stage": "finalize"})
+            log.log("fail", request_id=task.request_id, stage="finalize",
+                    error=f"{type(e).__name__}: {e}"[:200])
+        finally:
+            await sched.complete(task, ok=True, stats=stats)
+
+    async def _fail(task: Task, stage: str, error: str, *, status: int = 502,
+                    type_: str = "engine_unreachable",
+                    metrics_stage: str | None = None) -> Response:
+        """Log + persist + release the slot exactly once, then JSON error."""
+        if metrics_stage:
+            metrics.inc("pacer_stream_errors_total", {"stage": metrics_stage})
+        await _persist_failed(task, error)
+        log.log("fail", request_id=task.request_id, stage=stage,
+                error=error[:200])
+        return _err(status, type_, error)
+
+    async def forward(task: Task, body_json: dict) -> Response:
+        client: httpx.AsyncClient = state["client"]
+        # M1: httpx.Headers is case-insensitive; assigning deletes any
+        # same-name variant, so the engine sees exactly ONE priority header.
+        headers = httpx.Headers(task.headers)
+        headers["x-vllm-priority"] = str(task.tier)   # R5: engine priority hint
+        stream = bool(body_json.get("stream"))
+        release_mono = time.monotonic()
+        try:
+            req = client.build_request("POST", cfg.engine_base + task.path,
+                                       content=task.body, headers=headers)
+            resp = await client.send(req, stream=True)
+        except httpx.HTTPError as e:
+            return await _fail(task, "connect", f"upstream_connect: {e}",
+                               status=502, type_="engine_unreachable")
+        except Exception as e:  # noqa: BLE001 - M12: never leak the slot
+            return await _fail(task, "connect",
+                               f"internal_connect: {type(e).__name__}: {e}",
+                               status=500, type_="internal_error")
+        resp_ct = resp.headers.get("content-type", "application/json")
+        try:
+            if resp.status_code >= 400:
+                try:
+                    content = await resp.aread()
+                except Exception:  # noqa: BLE001 - still return an error body
+                    content = json.dumps({"error": {
+                        "type": "upstream_error",
+                        "message": f"engine returned {resp.status_code}"}}).encode()
+                try:
+                    await resp.aclose()
+                except Exception:  # noqa: BLE001
+                    pass
+                await _persist_failed(task, f"engine_{resp.status_code}")
+                log.log("fail", request_id=task.request_id, stage="engine_status",
+                        status=resp.status_code)
+                return Response(content, resp.status_code, media_type=resp_ct)
+            if not stream:
+                try:
+                    content = await resp.aread()
+                except Exception as e:  # noqa: BLE001 - M6: explicit 502
+                    try:
+                        await resp.aclose()
+                    except Exception:  # noqa: BLE001
+                        pass
+                    return await _fail(
+                        task, "stream",
+                        f"upstream_read: {type(e).__name__}: {e}",
+                        status=502, type_="upstream_stream_error",
+                        metrics_stage="stream")
+                try:
+                    await resp.aclose()
+                except Exception:  # noqa: BLE001
+                    pass
+                await _persist_completed(task, stats=None)
+                log.log("complete", request_id=task.request_id, stream=False)
+                return Response(content, resp.status_code, media_type=resp_ct)
+        except Exception as e:  # noqa: BLE001 - M12: JSON 500 + slot released
+            try:
+                await resp.aclose()
+            except Exception:  # noqa: BLE001
+                pass
+            return await _fail(task, "stream",
+                               f"internal: {type(e).__name__}: {e}",
+                               status=500, type_="internal_error",
+                               metrics_stage="stream")
+
+        async def finalize(ok: bool, first, out_tokens: int,
+                           error: str | None = None) -> None:
+            """Accounting after a stream ends. MUST run detached: Starlette
+            cancels the response task group when the client closes the
+            connection right after [DONE] (Node/undici does), and a finally
+            block inside the generator would then be cancelled mid-flight,
+            leaking the in-flight slot (found via T9)."""
+            try:
+                await resp.aclose()
+            except Exception:  # noqa: BLE001
+                pass
+            e2e = time.monotonic() - release_mono
+            stats = None
+            if first is not None:
+                stats = {"ttft": first - release_mono, "e2e": e2e,
+                         "out_tokens": out_tokens}
+                if out_tokens > 1:
+                    stats["tpot"] = (e2e - (first - release_mono)) / (out_tokens - 1)
+            # B3: persistence failures must never skip complete().
+            try:
+                if ok:
+                    await store.mark_completed(task.request_id, time.time())
+                else:
+                    await store.mark_failed(
+                        task.request_id, (error or "stream_ended_early")[:300])
+            except Exception as e:  # noqa: BLE001
+                metrics.inc("pacer_stream_errors_total", {"stage": "finalize"})
+                log.log("fail", request_id=task.request_id, stage="finalize",
+                        error=f"{type(e).__name__}: {e}"[:200])
+            finally:
+                await sched.complete(task, ok=ok, stats=stats)
+            fields = {"request_id": task.request_id, "stream": True,
+                      "e2e_ms": round(e2e * 1000, 1), "out_tokens": out_tokens}
+            if not ok:
+                fields["stage"] = "stream"
+                fields["error"] = (error or "stream_ended_early")[:200]
+            log.log("complete" if ok else "fail", **fields)
+
+        async def gen():
+            first = None
+            out_tokens = 0
+            ok = False
+            err: str | None = None
+            try:
+                async for chunk in resp.aiter_raw():
+                    now = time.monotonic()
+                    if first is None:
+                        first = now
+                        task.first_byte_mono = now
+                        ttft = first - release_mono
+                        log.log("first_byte", request_id=task.request_id,
+                                ttft_ms=round(ttft * 1000, 1))
+                        try:
+                            await store.mark_first_byte(task.request_id, time.time())
+                        except Exception as e:  # noqa: BLE001 - never delay data
+                            log.log("warn", code="mark_first_byte_failed",
+                                    request_id=task.request_id,
+                                    error=f"{type(e).__name__}: {e}"[:200])
+                    m = USAGE_RE.search(chunk)
+                    if m:
+                        out_tokens = int(m.group(1))
+                    elif CONTENT_RE.search(chunk):
+                        task.served_tokens += 1    # feeds the ETA estimator
+                    yield chunk
+                ok = True
+            except Exception as e:  # noqa: BLE001 - never hang the client
+                # M6: a truncated upstream stream must not look like success.
+                err = f"{type(e).__name__}: {e}"
+                metrics.inc("pacer_stream_errors_total", {"stage": "stream"})
+                log.log("stream_error", request_id=task.request_id,
+                        stage="stream", error=err[:200])
+                frame = ("data: " + json.dumps({"error": {
+                    "type": "upstream_stream_error",
+                    "message": err[:200]}}, ensure_ascii=False) + "\n\n").encode()
+                try:
+                    yield frame
+                    yield b"data: [DONE]\n\n"
+                except Exception:  # noqa: BLE001 - client is gone
+                    pass
+            finally:
+                f = asyncio.ensure_future(finalize(ok, first, out_tokens, err))
+                finalizers.add(f)
+                f.add_done_callback(_finalizer_done)
+
+        hdrs = {k: v for k, v in resp.headers.items()
+                if k.lower() not in HOP_BY_HOP and k.lower() != "content-length"}
+        hdrs["Cache-Control"] = "no-cache"
+        hdrs["X-Pacer-Request-Id"] = task.request_id
+        return StreamingResponse(gen(), status_code=resp.status_code,
+                                 headers=hdrs, media_type=resp_ct)
+
+    def _finalizer_done(fut) -> None:
+        finalizers.discard(fut)
+        if fut.cancelled():
+            return
+        exc = fut.exception()          # B3: never leave a silent orphan task
+        if exc is not None:
+            metrics.inc("pacer_accounting_violations_total",
+                        {"reason": "finalizer_error"})
+            log.log("finalizer_error", error=f"{type(exc).__name__}: {exc}"[:200])
+
+    async def queue_timeout(task: Task, body_json: dict) -> Response:
+        """M5: server-side deadline for a queued request."""
+        if not await sched.cancel(task):
+            # lost the race to the release loop -> the slot is ours, forward it
+            return await forward(task, body_json)
+        waited = time.monotonic() - task.enqueue_ts
+        try:
+            await store.mark_failed(task.request_id, "queue_timeout")
+        except Exception as e:  # noqa: BLE001
+            log.log("fail", request_id=task.request_id, stage="persist",
+                    error=f"{type(e).__name__}: {e}"[:200])
+        metrics.inc("pacer_cancelled_total", {"reason": "queue_timeout"})
+        metrics.set_gauge("pacer_oldest_queue_wait_seconds",
+                          sched.oldest_wait_seconds())
+        log.log("queue_timeout", request_id=task.request_id, tier=task.tier,
+                waited_s=round(waited, 2),
+                max_queue_wait_seconds=cfg.max_queue_wait_seconds)
+        log.log("cancel", request_id=task.request_id, reason="queue_timeout",
+                tier=task.tier, waited_s=round(waited, 2))
+        retry_after = max(1, int(round(cfg.queue_retry_after_seconds)))
+        return _err(503, "queue_timeout",
+                    f"queued longer than PACER_MAX_QUEUE_WAIT_SECONDS "
+                    f"({cfg.max_queue_wait_seconds}s)",
+                    headers={"Retry-After": str(retry_after),
+                             "X-Pacer-Request-Id": task.request_id},
+                    retry_after=retry_after,
+                    waited_seconds=round(waited, 2),
+                    max_queue_wait_seconds=cfg.max_queue_wait_seconds)
+
+    async def wait_and_forward(request: Request, task: Task, body_json: dict):
+        if task.released.is_set():            # immediate release / lost race
+            return await forward(task, body_json)
+        deadline = task.enqueue_ts + cfg.max_queue_wait_seconds
+        while True:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                return await queue_timeout(task, body_json)
+            waiter = asyncio.ensure_future(task.released.wait())
+            disconnect = asyncio.ensure_future(watch_disconnect(request))
+            try:
+                done, pending = await asyncio.wait(
+                    {waiter, disconnect}, timeout=remaining,
+                    return_when=asyncio.FIRST_COMPLETED)
+            finally:
+                for f in (waiter, disconnect):
+                    if not f.done():
+                        f.cancel()
+                await asyncio.gather(waiter, disconnect,
+                                     return_exceptions=True)
+            if task.released.is_set():
+                # B1: release always wins, even if the client vanished in
+                # the same instant - the slot is already ours, forward it.
+                return await forward(task, body_json)
+            if disconnect in done:            # client left while still queued
+                if await sched.cancel(task):
+                    try:
+                        await store.mark_failed(
+                            task.request_id, "client_disconnected_while_queued")
+                    except Exception as e:  # noqa: BLE001
+                        log.log("fail", request_id=task.request_id,
+                                stage="persist",
+                                error=f"{type(e).__name__}: {e}"[:200])
+                    metrics.inc("pacer_cancelled_total",
+                                {"reason": "client_disconnected"})
+                    log.log("cancel", request_id=task.request_id,
+                            reason="client_disconnected_while_queued",
+                            tier=task.tier)
+                    return Response(status_code=499)
+                return await forward(task, body_json)
+            return await queue_timeout(task, body_json)
+
+    async def queued_call(request: Request) -> Response:
+        path = request.url.path
+        # M3: reject oversized bodies BEFORE reading them into memory.
+        cl = request.headers.get("content-length")
+        if cl is not None:
+            try:
+                declared = int(cl)
+            except (TypeError, ValueError):
+                return _err(400, "bad_request", "invalid Content-Length header")
+            if declared > cfg.max_body_bytes:
+                log.log("reject", request_id=request.headers.get("x-request-id"),
+                        path=path, reason="body_too_large",
+                        content_length=declared,
+                        max_body_bytes=cfg.max_body_bytes)
+                return _err(413, "payload_too_large",
+                            f"request body exceeds PACER_MAX_BODY_BYTES "
+                            f"({cfg.max_body_bytes})",
+                            max_body_bytes=cfg.max_body_bytes)
+        body = await request.body()
+        if len(body) > cfg.max_body_bytes:
+            log.log("reject", request_id=request.headers.get("x-request-id"),
+                    path=path, reason="body_too_large", body_bytes=len(body),
+                    max_body_bytes=cfg.max_body_bytes)
+            return _err(413, "payload_too_large",
+                        f"request body exceeds PACER_MAX_BODY_BYTES "
+                        f"({cfg.max_body_bytes})",
+                        max_body_bytes=cfg.max_body_bytes)
+        try:
+            body_json = json.loads(body)
+            if not isinstance(body_json, dict):
+                raise ValueError("not an object")
+        except Exception:
+            return _err(400, "bad_request", "request body must be a JSON object")
+        rid = request.headers.get("x-request-id") or uuid.uuid4().hex
+        try:
+            tier = determine_tier(cfg, request.headers, body_json)
+        except ValueError as e:
+            return _err(400, "bad_priority", str(e))
+        fwd_headers = {k: v for k, v in request.headers.items()
+                       if k.lower() not in STRIP_REQUEST}
+        # M3: credentials keep flowing to the engine (in memory) but are never
+        # written to SQLite.
+        persisted_headers = {k: v for k, v in fwd_headers.items()
+                             if k.lower() not in PERSIST_STRIP}
+        headers_json = json.dumps(persisted_headers, ensure_ascii=False)
+        task: Task | None = None
+        try:
+            max_tokens = int(body_json.get("max_tokens")
+                             or body_json.get("max_completion_tokens") or 2048)
+            existing = await store.get(rid)
+            if existing is not None:
+                t = sched.get_task(rid)
+                if existing["status"] == "queued" and t is not None and t.recovered:
+                    await sched.reattach(t, path, body, fwd_headers, max_tokens)
+                    await store.update_payload(rid, path, body, headers_json,
+                                               time.time())
+                    log.log("reattach", request_id=rid, tier=t.tier)
+                    return await wait_and_forward(request, t, body_json)
+                return _err(409, "duplicate_request_id",
+                            f"request_id {rid} already submitted",
+                            existing_status=existing["status"])
+
+            task = Task(request_id=rid, tier=tier, path=path, body=body,
+                        headers=fwd_headers, max_tokens=max_tokens)
+            try:
+                await store.insert(task, headers_json)
+            except aiosqlite.IntegrityError:
+                return _err(409, "duplicate_request_id",
+                            f"request_id {rid} already submitted",
+                            existing_status="queued")
+            est = estimate_tokens(body_json)
+            log.log("enqueue", request_id=rid, tier=tier, est_tokens=est,
+                    stream=bool(body_json.get("stream")))
+            await sched.submit(task)
+            return await wait_and_forward(request, task, body_json)
+        except Exception as e:  # noqa: BLE001 - M12: JSON 500 + slot released
+            log.log("fail", request_id=rid, stage="internal",
+                    error=f"{type(e).__name__}: {e}"[:200])
+            try:
+                await store.mark_failed(rid, f"internal: {type(e).__name__}: {e}")
+            except Exception:  # noqa: BLE001
+                pass
+            if task is not None:
+                if sched.is_inflight(rid):
+                    await sched.complete(task, ok=False, stats=None)
+                elif task.state == "queued":
+                    await sched.cancel(task)
+            metrics.inc("pacer_internal_errors_total")
+            return _err(500, "internal_error", f"{type(e).__name__}: {e}")
+
+    app.post("/v1/chat/completions")(queued_call)
+    app.post("/v1/completions")(queued_call)
+
+    @app.exception_handler(Exception)
+    async def _unhandled(request: Request, exc: Exception) -> JSONResponse:
+        # M12: last-resort JSON error body instead of Starlette plain-text 500.
+        log.log("fail", stage="internal", path=request.url.path,
+                error=f"{type(exc).__name__}: {exc}"[:200])
+        metrics.inc("pacer_internal_errors_total")
+        return _err(500, "internal_error", f"{type(exc).__name__}: {exc}")
+
+    return app

@@ -1,0 +1,70 @@
+{"ts": 1795399143.229, "event": "metrics_initialized", "families": 30}
+{"ts": 1795399143.229, "event": "startup", "host": "127.0.0.1", "port": 6297, "engine": "http://127.0.0.1:6299", "max_in_flight": 16, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\e127_coldfix\\live_cold_mode.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 1.5, "cold_windows": 2}
+{"ts": 1795399148.202, "event": "cold_mode_on", "prefix_hit_rate": 0.4, "threshold": 0.6, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 12, "prefill_tokens_per_sec": 25120.8}
+{"ts": 1795399148.203, "event": "effective_max_in_flight", "value": 12, "configured": 16, "cold_mode": true, "prefix_hit_rate": 0.4, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399150.791, "event": "enqueue", "request_id": "216fa58aa900455fbb0e2615a29b0e21", "tier": 0, "est_tokens": 5, "stream": true, "attempt": 1}
+{"ts": 1795399150.791, "event": "release", "request_id": "216fa58aa900455fbb0e2615a29b0e21", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399150.854, "event": "first_byte", "request_id": "216fa58aa900455fbb0e2615a29b0e21", "ttft_ms": 63.0}
+{"ts": 1795399151.042, "event": "complete", "request_id": "216fa58aa900455fbb0e2615a29b0e21", "stream": true, "e2e_ms": 250.0, "out_tokens": 4}
+{"ts": 1795399155.951, "event": "cold_mode_off", "prefix_hit_rate": 0.85, "recover": 0.8, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 16, "prefill_tokens_per_sec": 25833.6}
+{"ts": 1795399155.952, "event": "effective_max_in_flight", "value": 16, "configured": 16, "cold_mode": false, "prefix_hit_rate": 0.85, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399158.853, "event": "enqueue", "request_id": "b77d2905e4314b9a926c13cfa42eacd7", "tier": 0, "est_tokens": 3, "stream": true, "attempt": 1}
+{"ts": 1795399158.853, "event": "release", "request_id": "b77d2905e4314b9a926c13cfa42eacd7", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399158.893, "event": "first_byte", "request_id": "b77d2905e4314b9a926c13cfa42eacd7", "ttft_ms": 47.0}
+{"ts": 1795399159.065, "event": "complete", "request_id": "b77d2905e4314b9a926c13cfa42eacd7", "stream": true, "e2e_ms": 219.0, "out_tokens": 4}
+{"ts": 1795399173.384, "event": "metrics_initialized", "families": 30}
+{"ts": 1795399173.385, "event": "startup", "host": "127.0.0.1", "port": 6297, "engine": "http://127.0.0.1:6299", "max_in_flight": 16, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\e127_coldfix\\live_cold_mode.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 1.5, "cold_windows": 2}
+{"ts": 1795399178.384, "event": "cold_mode_on", "prefix_hit_rate": 0.4, "threshold": 0.6, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 12, "prefill_tokens_per_sec": 25535.6}
+{"ts": 1795399178.384, "event": "effective_max_in_flight", "value": 12, "configured": 16, "cold_mode": true, "prefix_hit_rate": 0.4, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399181.356, "event": "enqueue", "request_id": "58baa7b813b6449a869079600d801618", "tier": 0, "est_tokens": 5, "stream": true, "attempt": 1}
+{"ts": 1795399181.356, "event": "release", "request_id": "58baa7b813b6449a869079600d801618", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399181.423, "event": "first_byte", "request_id": "58baa7b813b6449a869079600d801618", "ttft_ms": 78.0}
+{"ts": 1795399181.612, "event": "complete", "request_id": "58baa7b813b6449a869079600d801618", "stream": true, "e2e_ms": 265.0, "out_tokens": 4}
+{"ts": 1795399186.148, "event": "cold_mode_off", "prefix_hit_rate": 0.85, "recover": 0.8, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 16, "prefill_tokens_per_sec": 25845.1}
+{"ts": 1795399186.148, "event": "effective_max_in_flight", "value": 16, "configured": 16, "cold_mode": false, "prefix_hit_rate": 0.85, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399188.939, "event": "enqueue", "request_id": "61c4b7c116454e2795aecca8453922de", "tier": 0, "est_tokens": 3, "stream": true, "attempt": 1}
+{"ts": 1795399188.939, "event": "release", "request_id": "61c4b7c116454e2795aecca8453922de", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399188.996, "event": "first_byte", "request_id": "61c4b7c116454e2795aecca8453922de", "ttft_ms": 46.0}
+{"ts": 1795399189.153, "event": "complete", "request_id": "61c4b7c116454e2795aecca8453922de", "stream": true, "e2e_ms": 203.0, "out_tokens": 4}
+{"ts": 1795399201.587, "event": "metrics_initialized", "families": 30}
+{"ts": 1795399201.587, "event": "startup", "host": "127.0.0.1", "port": 6297, "engine": "http://127.0.0.1:6299", "max_in_flight": 16, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\e127_coldfix\\live_cold_mode.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 1.5, "cold_windows": 2}
+{"ts": 1795399206.586, "event": "cold_mode_on", "prefix_hit_rate": 0.4, "threshold": 0.6, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 12, "prefill_tokens_per_sec": 25725.2}
+{"ts": 1795399206.587, "event": "effective_max_in_flight", "value": 12, "configured": 16, "cold_mode": true, "prefix_hit_rate": 0.4, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399209.407, "event": "enqueue", "request_id": "bc4f69b8616547598744d0d26082136e", "tier": 0, "est_tokens": 5, "stream": true, "attempt": 1}
+{"ts": 1795399209.407, "event": "release", "request_id": "bc4f69b8616547598744d0d26082136e", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399209.472, "event": "first_byte", "request_id": "bc4f69b8616547598744d0d26082136e", "ttft_ms": 63.0}
+{"ts": 1795399209.645, "event": "complete", "request_id": "bc4f69b8616547598744d0d26082136e", "stream": true, "e2e_ms": 235.0, "out_tokens": 4}
+{"ts": 1795399214.402, "event": "cold_mode_off", "prefix_hit_rate": 0.85, "recover": 0.8, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 16, "prefill_tokens_per_sec": 25782.6}
+{"ts": 1795399214.402, "event": "effective_max_in_flight", "value": 16, "configured": 16, "cold_mode": false, "prefix_hit_rate": 0.85, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399217.26, "event": "enqueue", "request_id": "1d33f387dba64548af14787bc2c240ec", "tier": 0, "est_tokens": 3, "stream": true, "attempt": 1}
+{"ts": 1795399217.261, "event": "release", "request_id": "1d33f387dba64548af14787bc2c240ec", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399217.324, "event": "first_byte", "request_id": "1d33f387dba64548af14787bc2c240ec", "ttft_ms": 63.0}
+{"ts": 1795399217.484, "event": "complete", "request_id": "1d33f387dba64548af14787bc2c240ec", "stream": true, "e2e_ms": 219.0, "out_tokens": 4}
+{"ts": 1795399502.09, "event": "metrics_initialized", "families": 30}
+{"ts": 1795399502.091, "event": "startup", "host": "127.0.0.1", "port": 6297, "engine": "http://127.0.0.1:6299", "max_in_flight": 16, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\e127_coldfix\\live_cold_mode.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 1.5, "cold_windows": 2}
+{"ts": 1795399508.355, "event": "cold_mode_on", "prefix_hit_rate": 0.4, "threshold": 0.6, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 12, "prefill_tokens_per_sec": 25614.6}
+{"ts": 1795399508.355, "event": "effective_max_in_flight", "value": 12, "configured": 16, "cold_mode": true, "prefix_hit_rate": 0.4, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399511.192, "event": "enqueue", "request_id": "9d2fa6b8e2134ab1ad4449ac91f752f5", "tier": 0, "est_tokens": 5, "stream": true, "attempt": 1}
+{"ts": 1795399511.192, "event": "release", "request_id": "9d2fa6b8e2134ab1ad4449ac91f752f5", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399511.269, "event": "first_byte", "request_id": "9d2fa6b8e2134ab1ad4449ac91f752f5", "ttft_ms": 78.0}
+{"ts": 1795399511.457, "event": "complete", "request_id": "9d2fa6b8e2134ab1ad4449ac91f752f5", "stream": true, "e2e_ms": 265.0, "out_tokens": 4}
+{"ts": 1795399516.145, "event": "cold_mode_off", "prefix_hit_rate": 0.85, "recover": 0.8, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 16, "prefill_tokens_per_sec": 25589.9}
+{"ts": 1795399516.145, "event": "effective_max_in_flight", "value": 16, "configured": 16, "cold_mode": false, "prefix_hit_rate": 0.85, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795399518.901, "event": "enqueue", "request_id": "9f10940568d4435ea1487cc85aca94cc", "tier": 0, "est_tokens": 3, "stream": true, "attempt": 1}
+{"ts": 1795399518.901, "event": "release", "request_id": "9f10940568d4435ea1487cc85aca94cc", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399518.947, "event": "first_byte", "request_id": "9f10940568d4435ea1487cc85aca94cc", "ttft_ms": 47.0}
+{"ts": 1795399519.111, "event": "complete", "request_id": "9f10940568d4435ea1487cc85aca94cc", "stream": true, "e2e_ms": 218.0, "out_tokens": 4}
+{"ts": 1795400140.455, "event": "metrics_initialized", "families": 30}
+{"ts": 1795400140.455, "event": "startup", "host": "127.0.0.1", "port": 6297, "engine": "http://127.0.0.1:6299", "max_in_flight": 16, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\e127_coldfix\\live_cold_mode.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 1.5, "cold_windows": 2}
+{"ts": 1795400145.166, "event": "cold_mode_on", "prefix_hit_rate": 0.4, "threshold": 0.6, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 12, "prefill_tokens_per_sec": 25549.4}
+{"ts": 1795400145.166, "event": "effective_max_in_flight", "value": 12, "configured": 16, "cold_mode": true, "prefix_hit_rate": 0.4, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795400148.051, "event": "enqueue", "request_id": "d7829b4931ee4c0c8e449ca50c505728", "tier": 0, "est_tokens": 5, "stream": true, "attempt": 1}
+{"ts": 1795400148.051, "event": "release", "request_id": "d7829b4931ee4c0c8e449ca50c505728", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795400148.122, "event": "first_byte", "request_id": "d7829b4931ee4c0c8e449ca50c505728", "ttft_ms": 62.0}
+{"ts": 1795400148.292, "event": "complete", "request_id": "d7829b4931ee4c0c8e449ca50c505728", "stream": true, "e2e_ms": 234.0, "out_tokens": 4}
+{"ts": 1795400152.909, "event": "cold_mode_off", "prefix_hit_rate": 0.85, "recover": 0.8, "windows": 2, "window_seconds": 1.5, "configured_max_in_flight": 16, "effective_max_in_flight": 16, "prefill_tokens_per_sec": 25613.8}
+{"ts": 1795400152.909, "event": "effective_max_in_flight", "value": 16, "configured": 16, "cold_mode": false, "prefix_hit_rate": 0.85, "in_flight": 0, "queue_depth": 0}
+{"ts": 1795400155.683, "event": "enqueue", "request_id": "f475c8d121b346c987f0d2ab68343827", "tier": 0, "est_tokens": 3, "stream": true, "attempt": 1}
+{"ts": 1795400155.683, "event": "release", "request_id": "f475c8d121b346c987f0d2ab68343827", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795400155.737, "event": "first_byte", "request_id": "f475c8d121b346c987f0d2ab68343827", "ttft_ms": 62.0}
+{"ts": 1795400155.907, "event": "complete", "request_id": "f475c8d121b346c987f0d2ab68343827", "stream": true, "e2e_ms": 234.0, "out_tokens": 4}

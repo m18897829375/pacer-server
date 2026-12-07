@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "promoted_20_to_10": true,
+    "promoted_10_to_0": true,
+    "low_completed": true,
+    "all_60_p0_completed": true,
+    "low_waited_ge_20s": true
+  },
+  "promotions": [
+    [
+      20,
+      10,
+      10.9
+    ],
+    [
+      10,
+      0,
+      21.0
+    ]
+  ],
+  "low_queue_wait_s": 22.3,
+  "low_result": {
+    "ok": true,
+    "e2e": 42.85717409999779,
+    "ttft": 24.24680559999979
+  },
+  "verdict": "PASS"
+}

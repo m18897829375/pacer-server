@@ -1,0 +1,12 @@
+{"ts": 1795399688.212, "event": "metrics_initialized", "families": 30}
+{"ts": 1795399688.212, "event": "startup", "host": "127.0.0.1", "port": 6248, "engine": "http://127.0.0.1:6249", "max_in_flight": 1, "pace_ms": 0, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-58\\test_m9_readyz_fails_on_schedu0\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 1.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 60.0, "cold_windows": 2}
+{"ts": 1795399690.109, "event": "enqueue", "request_id": "191090df5b5d467a81525ef6d182eb36", "tier": 0, "est_tokens": 4, "stream": true, "attempt": 1}
+{"ts": 1795399690.109, "event": "release", "request_id": "191090df5b5d467a81525ef6d182eb36", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399690.701, "event": "enqueue", "request_id": "f46e1a5f2d7e4f1e8d19e2820657d194", "tier": 0, "est_tokens": 3, "stream": true, "attempt": 1}
+{"ts": 1795399691.708, "event": "scheduler_stall", "in_flight": 1, "max_in_flight": 1, "configured_max_in_flight": 1, "cold_mode": false, "queue_depth": 1, "release_rate_per_min": 1, "stall_seconds": 1.0}
+{"ts": 1795399692.128, "event": "first_byte", "request_id": "191090df5b5d467a81525ef6d182eb36", "ttft_ms": 2016.0}
+{"ts": 1795399694.277, "event": "complete", "request_id": "191090df5b5d467a81525ef6d182eb36", "stream": true, "e2e_ms": 4157.0, "out_tokens": 4}
+{"ts": 1795399694.277, "event": "scheduler_stall_recovered", "in_flight": 0, "queue_depth": 1}
+{"ts": 1795399694.277, "event": "release", "request_id": "f46e1a5f2d7e4f1e8d19e2820657d194", "tier": 0, "mode": "paced", "wait_ms": 3578.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399694.336, "event": "first_byte", "request_id": "f46e1a5f2d7e4f1e8d19e2820657d194", "ttft_ms": 62.0}
+{"ts": 1795399694.492, "event": "complete", "request_id": "f46e1a5f2d7e4f1e8d19e2820657d194", "stream": true, "e2e_ms": 218.0, "out_tokens": 4}

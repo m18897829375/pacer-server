@@ -1,0 +1,11 @@
+{"ts": 1795400244.74, "event": "metrics_initialized", "families": 30}
+{"ts": 1795400244.74, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 2, "pace_ms": 50, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-62\\test_m2_terminal_rows_expire_a0\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 1.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 60.0, "cold_windows": 2}
+{"ts": 1795400245.97, "event": "enqueue", "request_id": "m2-ttl-1", "tier": 0, "est_tokens": 1, "stream": true, "attempt": 1}
+{"ts": 1795400245.971, "event": "release", "request_id": "m2-ttl-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795400246.178, "event": "first_byte", "request_id": "m2-ttl-1", "ttft_ms": 203.0}
+{"ts": 1795400246.777, "event": "complete", "request_id": "m2-ttl-1", "stream": true, "e2e_ms": 797.0, "out_tokens": 4}
+{"ts": 1795400248.773, "event": "retention_purge", "rows": 1, "ttl_seconds": 1.0}
+{"ts": 1795400249.814, "event": "enqueue", "request_id": "m2-ttl-1", "tier": 0, "est_tokens": 1, "stream": true, "attempt": 1}
+{"ts": 1795400249.814, "event": "release", "request_id": "m2-ttl-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795400250.033, "event": "first_byte", "request_id": "m2-ttl-1", "ttft_ms": 218.0}
+{"ts": 1795400250.646, "event": "complete", "request_id": "m2-ttl-1", "stream": true, "e2e_ms": 828.0, "out_tokens": 4}

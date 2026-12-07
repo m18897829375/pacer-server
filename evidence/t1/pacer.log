@@ -1,0 +1,14 @@
+{"ts": 1795389770.194, "event": "metrics_initialized", "families": 25}
+{"ts": 1795389770.194, "event": "startup", "host": "127.0.0.1", "port": 6299, "engine": "http://127.0.0.1:6017", "max_in_flight": 12, "pace_ms": 750, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\t1\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0}
+{"ts": 1795389772.519, "event": "enqueue", "request_id": "ebdbfd9a889047dcb4bb268d5ee0216b", "tier": 0, "est_tokens": 46, "stream": true, "attempt": 1}
+{"ts": 1795389772.519, "event": "release", "request_id": "ebdbfd9a889047dcb4bb268d5ee0216b", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795389772.644, "event": "first_byte", "request_id": "ebdbfd9a889047dcb4bb268d5ee0216b", "ttft_ms": 125.0}
+{"ts": 1795389772.863, "event": "complete", "request_id": "ebdbfd9a889047dcb4bb268d5ee0216b", "stream": true, "e2e_ms": 328.0, "out_tokens": 41}
+{"ts": 1795389775.308, "event": "enqueue", "request_id": "34b09ebdb52246f68032dc9a32acb8a4", "tier": 0, "est_tokens": 46, "stream": true, "attempt": 1}
+{"ts": 1795389775.308, "event": "release", "request_id": "34b09ebdb52246f68032dc9a32acb8a4", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795389775.37, "event": "first_byte", "request_id": "34b09ebdb52246f68032dc9a32acb8a4", "ttft_ms": 62.0}
+{"ts": 1795389775.589, "event": "complete", "request_id": "34b09ebdb52246f68032dc9a32acb8a4", "stream": true, "e2e_ms": 281.0, "out_tokens": 41}
+{"ts": 1795389778.017, "event": "enqueue", "request_id": "f3df4a9b382b4c86808ed23dd0daccac", "tier": 0, "est_tokens": 46, "stream": true, "attempt": 1}
+{"ts": 1795389778.017, "event": "release", "request_id": "f3df4a9b382b4c86808ed23dd0daccac", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795389778.095, "event": "first_byte", "request_id": "f3df4a9b382b4c86808ed23dd0daccac", "ttft_ms": 78.0}
+{"ts": 1795389778.298, "event": "complete", "request_id": "f3df4a9b382b4c86808ed23dd0daccac", "stream": true, "e2e_ms": 281.0, "out_tokens": 41}

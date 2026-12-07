@@ -1,0 +1,9 @@
+# ---- Python 缓存与测试缓存 ----
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+
+# ---- SQLite 瞬态写缓冲（远程仓库不收；本地完整归档见 local-archive 分支） ----
+*.db-wal
+*.db-shm

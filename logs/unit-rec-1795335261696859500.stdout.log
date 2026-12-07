@@ -1,0 +1,4 @@
+{"ts": 1795335263.697, "event": "recover", "requeued": 2, "orphaned": 1}
+{"ts": 1795335263.697, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 1, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-10\\test_r8_recovery_requeue_and_o0\\pacer.db"}
+{"ts": 1795335267.669, "event": "cancel", "request_id": "rec-q20", "reason": "admin_delete", "tier": 20}
+{"ts": 1795335268.411, "event": "cancel", "request_id": "rec-q10", "reason": "admin_delete", "tier": 10}

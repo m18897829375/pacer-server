@@ -1,0 +1,20 @@
+{"ts": 1795389587.022, "event": "metrics_initialized", "families": 25}
+{"ts": 1795389587.022, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 2, "pace_ms": 50, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-42\\test_m2_terminal_idempotency_k0\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 2.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0}
+{"ts": 1795389588.245, "event": "enqueue", "request_id": "m2-retry-1", "tier": 0, "est_tokens": 2, "stream": true, "attempt": 1}
+{"ts": 1795389588.245, "event": "release", "request_id": "m2-retry-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795389588.245, "event": "fail", "request_id": "m2-retry-1", "stage": "engine_status", "status": 502}
+{"ts": 1795389589.932, "event": "retry", "request_id": "m2-retry-1", "previous_status": "failed", "attempt": 2}
+{"ts": 1795389589.932, "event": "enqueue", "request_id": "m2-retry-1", "tier": 0, "est_tokens": 2, "stream": true, "attempt": 2}
+{"ts": 1795389589.932, "event": "release", "request_id": "m2-retry-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795389590.136, "event": "first_byte", "request_id": "m2-retry-1", "ttft_ms": 203.0}
+{"ts": 1795389590.745, "event": "complete", "request_id": "m2-retry-1", "stream": true, "e2e_ms": 812.0, "out_tokens": 4}
+{"ts": 1795389592.684, "event": "gate_close", "kv": 0.9, "kv_high": 0.8, "kv_low": 0.7, "reason": "kv 0.9000 > kv_high 0.8"}
+{"ts": 1795389593.34, "event": "enqueue", "request_id": "m2-retry-2", "tier": 0, "est_tokens": 2, "stream": true, "attempt": 1}
+{"ts": 1795389595.34, "event": "queue_timeout", "request_id": "m2-retry-2", "tier": 0, "waited_s": 2.0, "max_queue_wait_seconds": 2.0}
+{"ts": 1795389595.34, "event": "cancel", "request_id": "m2-retry-2", "reason": "queue_timeout", "tier": 0, "waited_s": 2.0}
+{"ts": 1795389596.73, "event": "gate_open", "kv": 0.0, "kv_high": 0.8, "kv_low": 0.7, "reason": "kv 0.0000 < kv_low 0.7"}
+{"ts": 1795389597.982, "event": "retry", "request_id": "m2-retry-2", "previous_status": "cancelled", "attempt": 2}
+{"ts": 1795389597.982, "event": "enqueue", "request_id": "m2-retry-2", "tier": 0, "est_tokens": 2, "stream": true, "attempt": 2}
+{"ts": 1795389597.982, "event": "release", "request_id": "m2-retry-2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795389598.185, "event": "first_byte", "request_id": "m2-retry-2", "ttft_ms": 203.0}
+{"ts": 1795389598.795, "event": "complete", "request_id": "m2-retry-2", "stream": true, "e2e_ms": 812.0, "out_tokens": 4}

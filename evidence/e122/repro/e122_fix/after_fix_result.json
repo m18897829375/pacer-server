@@ -1,0 +1,35 @@
+{
+  "scenario": "queued request + un-cancellable disconnect watcher (E122 race)",
+  "victim_request_id": "3bc3e7f27b8d415dac6118efec865e8a",
+  "victim_ok": true,
+  "client_elapsed_s": 3.29,
+  "timeline": [
+    {
+      "event": "release",
+      "ts": 1795342594.069,
+      "mode": "paced",
+      "wait_ms": 1000.0
+    },
+    {
+      "event": "first_byte",
+      "ts": 1795342594.554,
+      "dt_ms": 485.0,
+      "ttft_ms": 484.0
+    },
+    {
+      "event": "complete",
+      "ts": 1795342595.704,
+      "dt_ms": 1635.0,
+      "e2e_ms": 1640.0
+    }
+  ],
+  "forward_start_delay_ms": {
+    "pacer_forward_start_delay_ms_sum": 109.0,
+    "pacer_forward_start_delay_ms_count": 2.0
+  },
+  "warn_codes": [
+    "supervisor_detached"
+  ],
+  "forward_stall_events": 0,
+  "verdict": "PASS"
+}

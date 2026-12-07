@@ -1,0 +1,6 @@
+{"ts": 1795399319.476, "event": "metrics_initialized", "families": 30}
+{"ts": 1795399319.477, "event": "startup", "host": "127.0.0.1", "port": 6258, "engine": "http://127.0.0.1:6259", "max_in_flight": 2, "pace_ms": 0, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-55\\test_m1_client_cannot_spoof_en5\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0, "cold_adapt_enabled": true, "cold_hit_threshold": 0.6, "cold_hit_recover": 0.8, "cold_max_in_flight": 12, "cold_window_seconds": 60.0, "cold_windows": 2}
+{"ts": 1795399321.33, "event": "enqueue", "request_id": "ae8ab7a8a6e24fe1a741fec4205085eb", "tier": 10, "est_tokens": 1, "stream": true, "attempt": 1}
+{"ts": 1795399321.331, "event": "release", "request_id": "ae8ab7a8a6e24fe1a741fec4205085eb", "tier": 10, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795399321.373, "event": "first_byte", "request_id": "ae8ab7a8a6e24fe1a741fec4205085eb", "ttft_ms": 31.0}
+{"ts": 1795399321.469, "event": "complete", "request_id": "ae8ab7a8a6e24fe1a741fec4205085eb", "stream": true, "e2e_ms": 141.0, "out_tokens": 4}

@@ -1,0 +1,2031 @@
+{
+  "base": "http://127.0.0.1:6021",
+  "rounds": 12,
+  "conc": 24,
+  "requests": 288,
+  "input_tokens_target": 1500,
+  "max_tokens": 32,
+  "client_timeout_s": 25.0,
+  "slow_threshold_s": 10.0,
+  "slow_count": 0,
+  "errors": 0,
+  "slow": [],
+  "all": [
+    {
+      "rid": "repro-r1-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.303,
+      "e2e_s": 0.304
+    },
+    {
+      "rid": "repro-r1-1",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.802,
+      "e2e_s": 0.803
+    },
+    {
+      "rid": "repro-r1-2",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.802,
+      "e2e_s": 0.803
+    },
+    {
+      "rid": "repro-r1-3",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.836,
+      "e2e_s": 0.836
+    },
+    {
+      "rid": "repro-r1-4",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.837,
+      "e2e_s": 0.837
+    },
+    {
+      "rid": "repro-r1-5",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.799,
+      "e2e_s": 0.8
+    },
+    {
+      "rid": "repro-r1-6",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.8,
+      "e2e_s": 0.8
+    },
+    {
+      "rid": "repro-r1-7",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.8,
+      "e2e_s": 0.801
+    },
+    {
+      "rid": "repro-r1-8",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.801,
+      "e2e_s": 0.801
+    },
+    {
+      "rid": "repro-r1-9",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.801,
+      "e2e_s": 0.802
+    },
+    {
+      "rid": "repro-r1-10",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.8,
+      "e2e_s": 0.801
+    },
+    {
+      "rid": "repro-r1-11",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.834,
+      "e2e_s": 0.835
+    },
+    {
+      "rid": "repro-r1-12",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.877,
+      "e2e_s": 0.877
+    },
+    {
+      "rid": "repro-r1-13",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.023,
+      "e2e_s": 1.024
+    },
+    {
+      "rid": "repro-r1-14",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.125,
+      "e2e_s": 1.126
+    },
+    {
+      "rid": "repro-r1-15",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.321,
+      "e2e_s": 1.322
+    },
+    {
+      "rid": "repro-r1-16",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.371,
+      "e2e_s": 1.371
+    },
+    {
+      "rid": "repro-r1-17",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.41,
+      "e2e_s": 1.411
+    },
+    {
+      "rid": "repro-r1-18",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.576,
+      "e2e_s": 1.576
+    },
+    {
+      "rid": "repro-r1-19",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.582,
+      "e2e_s": 1.583
+    },
+    {
+      "rid": "repro-r1-20",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.692,
+      "e2e_s": 1.692
+    },
+    {
+      "rid": "repro-r1-21",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.866,
+      "e2e_s": 1.866
+    },
+    {
+      "rid": "repro-r1-22",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.983,
+      "e2e_s": 1.983
+    },
+    {
+      "rid": "repro-r1-23",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 2.062,
+      "e2e_s": 2.062
+    },
+    {
+      "rid": "repro-r2-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.261,
+      "e2e_s": 0.261
+    },
+    {
+      "rid": "repro-r2-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.462,
+      "e2e_s": 0.462
+    },
+    {
+      "rid": "repro-r2-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.461,
+      "e2e_s": 0.462
+    },
+    {
+      "rid": "repro-r2-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.46,
+      "e2e_s": 0.46
+    },
+    {
+      "rid": "repro-r2-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.461,
+      "e2e_s": 0.462
+    },
+    {
+      "rid": "repro-r2-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.461,
+      "e2e_s": 0.462
+    },
+    {
+      "rid": "repro-r2-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.78,
+      "e2e_s": 0.78
+    },
+    {
+      "rid": "repro-r2-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.78,
+      "e2e_s": 0.781
+    },
+    {
+      "rid": "repro-r2-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.78,
+      "e2e_s": 0.78
+    },
+    {
+      "rid": "repro-r2-9",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 0.763,
+      "e2e_s": 0.763
+    },
+    {
+      "rid": "repro-r2-10",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 0.763,
+      "e2e_s": 0.764
+    },
+    {
+      "rid": "repro-r2-11",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 0.762,
+      "e2e_s": 0.763
+    },
+    {
+      "rid": "repro-r2-12",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 0.84,
+      "e2e_s": 0.84
+    },
+    {
+      "rid": "repro-r2-13",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 0.983,
+      "e2e_s": 0.984
+    },
+    {
+      "rid": "repro-r2-14",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 0.983,
+      "e2e_s": 0.983
+    },
+    {
+      "rid": "repro-r2-15",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.077,
+      "e2e_s": 1.077
+    },
+    {
+      "rid": "repro-r2-16",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.148,
+      "e2e_s": 1.149
+    },
+    {
+      "rid": "repro-r2-17",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.193,
+      "e2e_s": 1.194
+    },
+    {
+      "rid": "repro-r2-18",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.313,
+      "e2e_s": 1.313
+    },
+    {
+      "rid": "repro-r2-19",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.353,
+      "e2e_s": 1.353
+    },
+    {
+      "rid": "repro-r2-20",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.434,
+      "e2e_s": 1.435
+    },
+    {
+      "rid": "repro-r2-21",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.523,
+      "e2e_s": 1.523
+    },
+    {
+      "rid": "repro-r2-22",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.631,
+      "e2e_s": 1.631
+    },
+    {
+      "rid": "repro-r2-23",
+      "t0": 0.02,
+      "status_code": 200,
+      "ttft_s": 1.765,
+      "e2e_s": 1.765
+    },
+    {
+      "rid": "repro-r3-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.643,
+      "e2e_s": 0.643
+    },
+    {
+      "rid": "repro-r3-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.644,
+      "e2e_s": 0.644
+    },
+    {
+      "rid": "repro-r3-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.643,
+      "e2e_s": 0.643
+    },
+    {
+      "rid": "repro-r3-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.643,
+      "e2e_s": 0.644
+    },
+    {
+      "rid": "repro-r3-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.76,
+      "e2e_s": 0.76
+    },
+    {
+      "rid": "repro-r3-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.799,
+      "e2e_s": 0.799
+    },
+    {
+      "rid": "repro-r3-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.84,
+      "e2e_s": 0.841
+    },
+    {
+      "rid": "repro-r3-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.915,
+      "e2e_s": 0.916
+    },
+    {
+      "rid": "repro-r3-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.058,
+      "e2e_s": 1.058
+    },
+    {
+      "rid": "repro-r3-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.098,
+      "e2e_s": 1.098
+    },
+    {
+      "rid": "repro-r3-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.153,
+      "e2e_s": 1.154
+    },
+    {
+      "rid": "repro-r3-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.265,
+      "e2e_s": 1.265
+    },
+    {
+      "rid": "repro-r3-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.38,
+      "e2e_s": 1.38
+    },
+    {
+      "rid": "repro-r3-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.505,
+      "e2e_s": 1.506
+    },
+    {
+      "rid": "repro-r3-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.606,
+      "e2e_s": 1.606
+    },
+    {
+      "rid": "repro-r3-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.796,
+      "e2e_s": 1.796
+    },
+    {
+      "rid": "repro-r3-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.835,
+      "e2e_s": 1.836
+    },
+    {
+      "rid": "repro-r3-17",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.942,
+      "e2e_s": 1.943
+    },
+    {
+      "rid": "repro-r3-18",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.221,
+      "e2e_s": 0.222
+    },
+    {
+      "rid": "repro-r3-19",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.633,
+      "e2e_s": 0.634
+    },
+    {
+      "rid": "repro-r3-20",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.634,
+      "e2e_s": 0.634
+    },
+    {
+      "rid": "repro-r3-21",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.64,
+      "e2e_s": 0.64
+    },
+    {
+      "rid": "repro-r3-22",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.633,
+      "e2e_s": 0.633
+    },
+    {
+      "rid": "repro-r3-23",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.633,
+      "e2e_s": 0.634
+    },
+    {
+      "rid": "repro-r4-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.213,
+      "e2e_s": 0.214
+    },
+    {
+      "rid": "repro-r4-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.4,
+      "e2e_s": 0.4
+    },
+    {
+      "rid": "repro-r4-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.815,
+      "e2e_s": 0.815
+    },
+    {
+      "rid": "repro-r4-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.815,
+      "e2e_s": 0.816
+    },
+    {
+      "rid": "repro-r4-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.816,
+      "e2e_s": 0.817
+    },
+    {
+      "rid": "repro-r4-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.399,
+      "e2e_s": 0.399
+    },
+    {
+      "rid": "repro-r4-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.399,
+      "e2e_s": 0.4
+    },
+    {
+      "rid": "repro-r4-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.397,
+      "e2e_s": 0.398
+    },
+    {
+      "rid": "repro-r4-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.814,
+      "e2e_s": 0.815
+    },
+    {
+      "rid": "repro-r4-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.815,
+      "e2e_s": 0.816
+    },
+    {
+      "rid": "repro-r4-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.814,
+      "e2e_s": 0.815
+    },
+    {
+      "rid": "repro-r4-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.814,
+      "e2e_s": 0.815
+    },
+    {
+      "rid": "repro-r4-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.847,
+      "e2e_s": 0.847
+    },
+    {
+      "rid": "repro-r4-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.019,
+      "e2e_s": 1.019
+    },
+    {
+      "rid": "repro-r4-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.023,
+      "e2e_s": 1.024
+    },
+    {
+      "rid": "repro-r4-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.024,
+      "e2e_s": 1.024
+    },
+    {
+      "rid": "repro-r4-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.148,
+      "e2e_s": 1.148
+    },
+    {
+      "rid": "repro-r4-17",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.187,
+      "e2e_s": 1.187
+    },
+    {
+      "rid": "repro-r4-18",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.227,
+      "e2e_s": 1.227
+    },
+    {
+      "rid": "repro-r4-19",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.305,
+      "e2e_s": 1.305
+    },
+    {
+      "rid": "repro-r4-20",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.384,
+      "e2e_s": 1.384
+    },
+    {
+      "rid": "repro-r4-21",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.467,
+      "e2e_s": 1.468
+    },
+    {
+      "rid": "repro-r4-22",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.557,
+      "e2e_s": 1.558
+    },
+    {
+      "rid": "repro-r4-23",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.667,
+      "e2e_s": 1.667
+    },
+    {
+      "rid": "repro-r5-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.279,
+      "e2e_s": 0.28
+    },
+    {
+      "rid": "repro-r5-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.77,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r5-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.771,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r5-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.77,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r5-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.771,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r5-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.771,
+      "e2e_s": 0.772
+    },
+    {
+      "rid": "repro-r5-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.771,
+      "e2e_s": 0.772
+    },
+    {
+      "rid": "repro-r5-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.772,
+      "e2e_s": 0.773
+    },
+    {
+      "rid": "repro-r5-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.772,
+      "e2e_s": 0.774
+    },
+    {
+      "rid": "repro-r5-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.773,
+      "e2e_s": 0.774
+    },
+    {
+      "rid": "repro-r5-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.772,
+      "e2e_s": 0.773
+    },
+    {
+      "rid": "repro-r5-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.773,
+      "e2e_s": 0.774
+    },
+    {
+      "rid": "repro-r5-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.862,
+      "e2e_s": 0.863
+    },
+    {
+      "rid": "repro-r5-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.934,
+      "e2e_s": 0.934
+    },
+    {
+      "rid": "repro-r5-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.113,
+      "e2e_s": 1.113
+    },
+    {
+      "rid": "repro-r5-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.188,
+      "e2e_s": 1.189
+    },
+    {
+      "rid": "repro-r5-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.313,
+      "e2e_s": 1.314
+    },
+    {
+      "rid": "repro-r5-17",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.367,
+      "e2e_s": 1.367
+    },
+    {
+      "rid": "repro-r5-18",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.531,
+      "e2e_s": 1.531
+    },
+    {
+      "rid": "repro-r5-19",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.636,
+      "e2e_s": 1.636
+    },
+    {
+      "rid": "repro-r5-20",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.708,
+      "e2e_s": 1.708
+    },
+    {
+      "rid": "repro-r5-21",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.879,
+      "e2e_s": 1.879
+    },
+    {
+      "rid": "repro-r5-22",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.919,
+      "e2e_s": 1.919
+    },
+    {
+      "rid": "repro-r5-23",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 2.039,
+      "e2e_s": 2.04
+    },
+    {
+      "rid": "repro-r6-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.231,
+      "e2e_s": 1.231
+    },
+    {
+      "rid": "repro-r6-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.421,
+      "e2e_s": 1.422
+    },
+    {
+      "rid": "repro-r6-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.618,
+      "e2e_s": 1.618
+    },
+    {
+      "rid": "repro-r6-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.622,
+      "e2e_s": 1.622
+    },
+    {
+      "rid": "repro-r6-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.701,
+      "e2e_s": 1.701
+    },
+    {
+      "rid": "repro-r6-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.195,
+      "e2e_s": 0.195
+    },
+    {
+      "rid": "repro-r6-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r6-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r6-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.738,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r6-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r6-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.819,
+      "e2e_s": 1.82
+    },
+    {
+      "rid": "repro-r6-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.898,
+      "e2e_s": 1.899
+    },
+    {
+      "rid": "repro-r6-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 2.034,
+      "e2e_s": 2.034
+    },
+    {
+      "rid": "repro-r6-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.738,
+      "e2e_s": 0.739
+    },
+    {
+      "rid": "repro-r6-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.738,
+      "e2e_s": 0.739
+    },
+    {
+      "rid": "repro-r6-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r6-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.736,
+      "e2e_s": 0.736
+    },
+    {
+      "rid": "repro-r6-17",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.736,
+      "e2e_s": 0.737
+    },
+    {
+      "rid": "repro-r6-18",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.736,
+      "e2e_s": 0.737
+    },
+    {
+      "rid": "repro-r6-19",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.736,
+      "e2e_s": 0.736
+    },
+    {
+      "rid": "repro-r6-20",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.817,
+      "e2e_s": 0.817
+    },
+    {
+      "rid": "repro-r6-21",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.972,
+      "e2e_s": 0.972
+    },
+    {
+      "rid": "repro-r6-22",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.044,
+      "e2e_s": 1.044
+    },
+    {
+      "rid": "repro-r6-23",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.136,
+      "e2e_s": 1.136
+    },
+    {
+      "rid": "repro-r7-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.775,
+      "e2e_s": 0.776
+    },
+    {
+      "rid": "repro-r7-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.775,
+      "e2e_s": 0.776
+    },
+    {
+      "rid": "repro-r7-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.775,
+      "e2e_s": 0.776
+    },
+    {
+      "rid": "repro-r7-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.775,
+      "e2e_s": 0.776
+    },
+    {
+      "rid": "repro-r7-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.775,
+      "e2e_s": 0.776
+    },
+    {
+      "rid": "repro-r7-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.23,
+      "e2e_s": 0.23
+    },
+    {
+      "rid": "repro-r7-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.775,
+      "e2e_s": 0.776
+    },
+    {
+      "rid": "repro-r7-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.731,
+      "e2e_s": 0.731
+    },
+    {
+      "rid": "repro-r7-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.772,
+      "e2e_s": 0.772
+    },
+    {
+      "rid": "repro-r7-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.773,
+      "e2e_s": 0.773
+    },
+    {
+      "rid": "repro-r7-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.773,
+      "e2e_s": 0.773
+    },
+    {
+      "rid": "repro-r7-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.773,
+      "e2e_s": 0.774
+    },
+    {
+      "rid": "repro-r7-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.833,
+      "e2e_s": 0.833
+    },
+    {
+      "rid": "repro-r7-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.975,
+      "e2e_s": 0.975
+    },
+    {
+      "rid": "repro-r7-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.056,
+      "e2e_s": 1.056
+    },
+    {
+      "rid": "repro-r7-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.144,
+      "e2e_s": 1.144
+    },
+    {
+      "rid": "repro-r7-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.183,
+      "e2e_s": 1.183
+    },
+    {
+      "rid": "repro-r7-17",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.293,
+      "e2e_s": 1.294
+    },
+    {
+      "rid": "repro-r7-18",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.503,
+      "e2e_s": 1.504
+    },
+    {
+      "rid": "repro-r7-19",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.578,
+      "e2e_s": 1.578
+    },
+    {
+      "rid": "repro-r7-20",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.715,
+      "e2e_s": 1.716
+    },
+    {
+      "rid": "repro-r7-21",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.746,
+      "e2e_s": 1.746
+    },
+    {
+      "rid": "repro-r7-22",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.889,
+      "e2e_s": 1.889
+    },
+    {
+      "rid": "repro-r7-23",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 2.01,
+      "e2e_s": 2.01
+    },
+    {
+      "rid": "repro-r8-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.777,
+      "e2e_s": 0.778
+    },
+    {
+      "rid": "repro-r8-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.777,
+      "e2e_s": 0.778
+    },
+    {
+      "rid": "repro-r8-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.404,
+      "e2e_s": 0.405
+    },
+    {
+      "rid": "repro-r8-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.405,
+      "e2e_s": 0.405
+    },
+    {
+      "rid": "repro-r8-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.405,
+      "e2e_s": 0.406
+    },
+    {
+      "rid": "repro-r8-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.854,
+      "e2e_s": 0.855
+    },
+    {
+      "rid": "repro-r8-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.232,
+      "e2e_s": 0.232
+    },
+    {
+      "rid": "repro-r8-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.405,
+      "e2e_s": 0.406
+    },
+    {
+      "rid": "repro-r8-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.774,
+      "e2e_s": 0.775
+    },
+    {
+      "rid": "repro-r8-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.774,
+      "e2e_s": 0.774
+    },
+    {
+      "rid": "repro-r8-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.774,
+      "e2e_s": 0.775
+    },
+    {
+      "rid": "repro-r8-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.774,
+      "e2e_s": 0.775
+    },
+    {
+      "rid": "repro-r8-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.774,
+      "e2e_s": 0.774
+    },
+    {
+      "rid": "repro-r8-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.036,
+      "e2e_s": 1.037
+    },
+    {
+      "rid": "repro-r8-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.036,
+      "e2e_s": 1.036
+    },
+    {
+      "rid": "repro-r8-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.036,
+      "e2e_s": 1.037
+    },
+    {
+      "rid": "repro-r8-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.114,
+      "e2e_s": 1.114
+    },
+    {
+      "rid": "repro-r8-17",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.193,
+      "e2e_s": 1.194
+    },
+    {
+      "rid": "repro-r8-18",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.253,
+      "e2e_s": 1.253
+    },
+    {
+      "rid": "repro-r8-19",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.331,
+      "e2e_s": 1.332
+    },
+    {
+      "rid": "repro-r8-20",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.465,
+      "e2e_s": 1.465
+    },
+    {
+      "rid": "repro-r8-21",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.505,
+      "e2e_s": 1.505
+    },
+    {
+      "rid": "repro-r8-22",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.574,
+      "e2e_s": 1.575
+    },
+    {
+      "rid": "repro-r8-23",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.68,
+      "e2e_s": 1.681
+    },
+    {
+      "rid": "repro-r9-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.74,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r9-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.74,
+      "e2e_s": 0.741
+    },
+    {
+      "rid": "repro-r9-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.741,
+      "e2e_s": 0.741
+    },
+    {
+      "rid": "repro-r9-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.738,
+      "e2e_s": 0.738
+    },
+    {
+      "rid": "repro-r9-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.738,
+      "e2e_s": 0.739
+    },
+    {
+      "rid": "repro-r9-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r9-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r9-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r9-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r9-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.739,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r9-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.74,
+      "e2e_s": 0.74
+    },
+    {
+      "rid": "repro-r9-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.82,
+      "e2e_s": 0.82
+    },
+    {
+      "rid": "repro-r9-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.031,
+      "e2e_s": 1.031
+    },
+    {
+      "rid": "repro-r9-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.072,
+      "e2e_s": 1.072
+    },
+    {
+      "rid": "repro-r9-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.23,
+      "e2e_s": 1.23
+    },
+    {
+      "rid": "repro-r9-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.308,
+      "e2e_s": 1.308
+    },
+    {
+      "rid": "repro-r9-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.37,
+      "e2e_s": 1.37
+    },
+    {
+      "rid": "repro-r9-17",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.468,
+      "e2e_s": 1.468
+    },
+    {
+      "rid": "repro-r9-18",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.544,
+      "e2e_s": 1.545
+    },
+    {
+      "rid": "repro-r9-19",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.803,
+      "e2e_s": 1.803
+    },
+    {
+      "rid": "repro-r9-20",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.843,
+      "e2e_s": 1.843
+    },
+    {
+      "rid": "repro-r9-21",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.912,
+      "e2e_s": 1.912
+    },
+    {
+      "rid": "repro-r9-22",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 2.009,
+      "e2e_s": 2.009
+    },
+    {
+      "rid": "repro-r9-23",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.248,
+      "e2e_s": 0.248
+    },
+    {
+      "rid": "repro-r10-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.784,
+      "e2e_s": 0.786
+    },
+    {
+      "rid": "repro-r10-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.785,
+      "e2e_s": 0.786
+    },
+    {
+      "rid": "repro-r10-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.341,
+      "e2e_s": 0.342
+    },
+    {
+      "rid": "repro-r10-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.781,
+      "e2e_s": 0.781
+    },
+    {
+      "rid": "repro-r10-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.781,
+      "e2e_s": 0.782
+    },
+    {
+      "rid": "repro-r10-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.782,
+      "e2e_s": 0.782
+    },
+    {
+      "rid": "repro-r10-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.176,
+      "e2e_s": 0.177
+    },
+    {
+      "rid": "repro-r10-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.863,
+      "e2e_s": 0.863
+    },
+    {
+      "rid": "repro-r10-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.938,
+      "e2e_s": 0.939
+    },
+    {
+      "rid": "repro-r10-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.018,
+      "e2e_s": 1.018
+    },
+    {
+      "rid": "repro-r10-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.781,
+      "e2e_s": 0.782
+    },
+    {
+      "rid": "repro-r10-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.781,
+      "e2e_s": 0.782
+    },
+    {
+      "rid": "repro-r10-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.781,
+      "e2e_s": 0.782
+    },
+    {
+      "rid": "repro-r10-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.781,
+      "e2e_s": 0.782
+    },
+    {
+      "rid": "repro-r10-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.781,
+      "e2e_s": 0.782
+    },
+    {
+      "rid": "repro-r10-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.088,
+      "e2e_s": 1.088
+    },
+    {
+      "rid": "repro-r10-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.176,
+      "e2e_s": 1.177
+    },
+    {
+      "rid": "repro-r10-17",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.292,
+      "e2e_s": 1.293
+    },
+    {
+      "rid": "repro-r10-18",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.466,
+      "e2e_s": 1.467
+    },
+    {
+      "rid": "repro-r10-19",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.506,
+      "e2e_s": 1.506
+    },
+    {
+      "rid": "repro-r10-20",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.609,
+      "e2e_s": 1.609
+    },
+    {
+      "rid": "repro-r10-21",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.728,
+      "e2e_s": 1.728
+    },
+    {
+      "rid": "repro-r10-22",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.885,
+      "e2e_s": 1.886
+    },
+    {
+      "rid": "repro-r10-23",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.933,
+      "e2e_s": 1.933
+    },
+    {
+      "rid": "repro-r11-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.75,
+      "e2e_s": 0.75
+    },
+    {
+      "rid": "repro-r11-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.747,
+      "e2e_s": 0.748
+    },
+    {
+      "rid": "repro-r11-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.748,
+      "e2e_s": 0.748
+    },
+    {
+      "rid": "repro-r11-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.748,
+      "e2e_s": 0.749
+    },
+    {
+      "rid": "repro-r11-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.749,
+      "e2e_s": 0.749
+    },
+    {
+      "rid": "repro-r11-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.749,
+      "e2e_s": 0.75
+    },
+    {
+      "rid": "repro-r11-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.748,
+      "e2e_s": 0.749
+    },
+    {
+      "rid": "repro-r11-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.748,
+      "e2e_s": 0.749
+    },
+    {
+      "rid": "repro-r11-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.749,
+      "e2e_s": 0.749
+    },
+    {
+      "rid": "repro-r11-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.749,
+      "e2e_s": 0.75
+    },
+    {
+      "rid": "repro-r11-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.826,
+      "e2e_s": 0.826
+    },
+    {
+      "rid": "repro-r11-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.993,
+      "e2e_s": 0.994
+    },
+    {
+      "rid": "repro-r11-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.039,
+      "e2e_s": 1.039
+    },
+    {
+      "rid": "repro-r11-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.123,
+      "e2e_s": 1.124
+    },
+    {
+      "rid": "repro-r11-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.213,
+      "e2e_s": 1.214
+    },
+    {
+      "rid": "repro-r11-15",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.391,
+      "e2e_s": 1.392
+    },
+    {
+      "rid": "repro-r11-16",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.47,
+      "e2e_s": 1.47
+    },
+    {
+      "rid": "repro-r11-17",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.592,
+      "e2e_s": 1.592
+    },
+    {
+      "rid": "repro-r11-18",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.713,
+      "e2e_s": 1.714
+    },
+    {
+      "rid": "repro-r11-19",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.764,
+      "e2e_s": 1.765
+    },
+    {
+      "rid": "repro-r11-20",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.989,
+      "e2e_s": 1.99
+    },
+    {
+      "rid": "repro-r11-21",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 2.033,
+      "e2e_s": 2.033
+    },
+    {
+      "rid": "repro-r11-22",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.233,
+      "e2e_s": 0.233
+    },
+    {
+      "rid": "repro-r11-23",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 0.742,
+      "e2e_s": 0.743
+    },
+    {
+      "rid": "repro-r12-0",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.221,
+      "e2e_s": 0.222
+    },
+    {
+      "rid": "repro-r12-1",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.772,
+      "e2e_s": 0.772
+    },
+    {
+      "rid": "repro-r12-2",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.773,
+      "e2e_s": 0.773
+    },
+    {
+      "rid": "repro-r12-3",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.766,
+      "e2e_s": 0.767
+    },
+    {
+      "rid": "repro-r12-4",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.771,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r12-5",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.298,
+      "e2e_s": 0.298
+    },
+    {
+      "rid": "repro-r12-6",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.769,
+      "e2e_s": 0.769
+    },
+    {
+      "rid": "repro-r12-7",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.77,
+      "e2e_s": 0.77
+    },
+    {
+      "rid": "repro-r12-8",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.771,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r12-9",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.771,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r12-10",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.77,
+      "e2e_s": 0.771
+    },
+    {
+      "rid": "repro-r12-11",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.77,
+      "e2e_s": 0.77
+    },
+    {
+      "rid": "repro-r12-12",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.93,
+      "e2e_s": 0.93
+    },
+    {
+      "rid": "repro-r12-13",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 0.93,
+      "e2e_s": 0.93
+    },
+    {
+      "rid": "repro-r12-14",
+      "t0": 0.0,
+      "status_code": 200,
+      "ttft_s": 1.007,
+      "e2e_s": 1.008
+    },
+    {
+      "rid": "repro-r12-15",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.103,
+      "e2e_s": 1.104
+    },
+    {
+      "rid": "repro-r12-16",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.226,
+      "e2e_s": 1.227
+    },
+    {
+      "rid": "repro-r12-17",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.266,
+      "e2e_s": 1.266
+    },
+    {
+      "rid": "repro-r12-18",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.351,
+      "e2e_s": 1.351
+    },
+    {
+      "rid": "repro-r12-19",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.553,
+      "e2e_s": 1.553
+    },
+    {
+      "rid": "repro-r12-20",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.592,
+      "e2e_s": 1.593
+    },
+    {
+      "rid": "repro-r12-21",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.695,
+      "e2e_s": 1.696
+    },
+    {
+      "rid": "repro-r12-22",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.829,
+      "e2e_s": 1.83
+    },
+    {
+      "rid": "repro-r12-23",
+      "t0": 0.01,
+      "status_code": 200,
+      "ttft_s": 1.922,
+      "e2e_s": 1.922
+    }
+  ]
+}

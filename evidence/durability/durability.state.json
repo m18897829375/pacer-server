@@ -1,0 +1,39 @@
+{
+    "runner_pid":  8420,
+    "started_iso":  "2026-11-23T13:36:56.9427342+08:00",
+    "uptime_minutes":  2624.2,
+    "phase":  "stopped",
+    "pacer_pid":  54260,
+    "pacer_rss_mb":  105.01,
+    "pause_flag":  false,
+    "stop_flag":  true,
+    "engine_ok":  false,
+    "soak_suspended":  false,
+    "next_soak_at":  "2026-11-25T09:21:14.2776021+08:00",
+    "next_storm_at":  "2026-11-25T09:32:36.3002812+08:00",
+    "pending_burst_slot":  null,
+    "last_burst_slot":  "20261125-09",
+    "counters":  {
+                     "soak_ok":  4644,
+                     "soak_fail":  2,
+                     "soak_skipped":  516,
+                     "burst_ok":  41,
+                     "burst_fail":  0,
+                     "burst_skipped":  5,
+                     "storm_ok":  7,
+                     "storm_fail":  0,
+                     "collections":  45,
+                     "pacer_restarts":  0,
+                     "engine_down_events":  3,
+                     "pause_transitions":  0
+                 },
+    "config":  {
+                   "soak_interval_s":  30,
+                   "burst":  "16c/48 req @ 8000in/256out",
+                   "storm_every_h":  6,
+                   "storm_connections":  50,
+                   "catchup_window_min":  60,
+                   "engine_down_suspend_s":  300,
+                   "hours_to_run":  72
+               }
+}

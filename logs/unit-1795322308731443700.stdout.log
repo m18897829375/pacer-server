@@ -1,0 +1,5 @@
+{"ts": 1795322310.184, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 1, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-7\\test_r8_recovery_requeue_and_o0\\pacer.db"}
+{"ts": 1795322311.34, "event": "enqueue", "request_id": "rec-block", "tier": 0, "est_tokens": 1, "stream": true}
+{"ts": 1795322311.34, "event": "release", "request_id": "rec-block", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795322312.098, "event": "enqueue", "request_id": "rec-q20", "tier": 20, "est_tokens": 1, "stream": true}
+{"ts": 1795322312.098, "event": "enqueue", "request_id": "rec-q10", "tier": 10, "est_tokens": 1, "stream": true}

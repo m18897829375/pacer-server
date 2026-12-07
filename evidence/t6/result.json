@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "engine_restarted_priority": true,
+    "health_200_priority": true,
+    "probe0_ttft_lt_8s": true,
+    "probe20_ttft_gt_10s": true,
+    "probe_ratio_ge_2": true,
+    "all_20_long_ok": true,
+    "rollback_ok": true
+  },
+  "evidence": {
+    "md5_before": "1ed43ab53ba1038aeb500dff6fd2d828  /root/autodl-tmp/scripts/start_moe.sh",
+    "enable_diff": "diff_added=1 diff_deleted=0\n42a43\n>   --scheduling-policy priority \\\nENABLE_OK",
+    "cmdline_priority": "18221 /root/autodl-tmp/venv/bin/python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/models/Qwen3-30B-A3B-2507-AWQ --served-model-name moe-a3b --host 0.0.0.0 --port 6017 --max-model-len 65536 --max-num-seqs 16 --max-num-batched-tokens 8192 --gpu-memory-utilization 0.92 --enable-prefix-caching --enable-chunked-prefill --enable-auto-tool-choice --tool-call-parser hermes --trust-remote-code --scheduling-policy priority",
+    "probe0": {
+      "ok": true,
+      "ttft": 4.279603200000565,
+      "e2e": 18.330821400002606
+    },
+    "probe20": {
+      "ok": true,
+      "ttft": 30.239734199996747,
+      "e2e": 30.868403899999976
+    },
+    "engine_peaks": {
+      "samples": 41,
+      "peak_running": 16.0,
+      "peak_waiting": 16.0,
+      "peak_kv": 0.47251482184999716,
+      "first_preemptions": 0.0,
+      "last_preemptions": 0.0
+    },
+    "preemptions_delta": 0.0
+  },
+  "rollback": {
+    "restore_cmp": true,
+    "health_200": true,
+    "no_priority_flag": true,
+    "md5_after": "1ed43ab53ba1038aeb500dff6fd2d828  /root/autodl-tmp/scripts/start_moe.sh",
+    "md5_match": true
+  },
+  "verdict": "PASS"
+}

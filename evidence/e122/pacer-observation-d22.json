@@ -1,0 +1,1311 @@
+{
+  "round": "d22",
+  "pacer_log": "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\evidence\\e122\\pacer.log",
+  "event_counts": {
+    "complete": 367,
+    "enqueue": 377,
+    "fail": 10,
+    "first_byte": 375,
+    "release": 377,
+    "startup": 1
+  },
+  "releases": {
+    "total": 377,
+    "mode_counts": {
+      "immediate": 45,
+      "paced": 332
+    },
+    "immediate_share": 0.1194,
+    "paced_share": 0.8806,
+    "tier_counts": {
+      "10": 370,
+      "0": 3,
+      "20": 4
+    },
+    "wait_ms_mean": 1204.75,
+    "wait_ms_p50": 703.0,
+    "wait_ms_p95": 1328.0,
+    "wait_ms_max": 48532.0,
+    "wait_ms_sum_s": 454.19,
+    "paced_interval_n": 331,
+    "paced_interval_min": 0.095,
+    "paced_interval_p50": 0.111,
+    "paced_interval_mean": 0.1793,
+    "paced_interval_max": 0.76,
+    "paced_interval_below_90ms": 0,
+    "release_rate_10s_buckets": {
+      "0-10s": 49,
+      "10-20s": 59,
+      "20-30s": 50,
+      "30-40s": 59,
+      "40-50s": 52,
+      "50-60s": 51,
+      "60-70s": 26,
+      "190-200s": 10,
+      "200-210s": 9,
+      "210-220s": 12
+    }
+  },
+  "queue": {
+    "samples": 459,
+    "interval_s_mean": 0.512,
+    "peak_in_flight": 12,
+    "peak_queue_depth": 13,
+    "peak_tier0": 0,
+    "peak_tier10": 9,
+    "peak_tier20": 4,
+    "share_in_flight_eq_12": 0.1939,
+    "share_queue_gt0": 0.268,
+    "max_oldest_wait_s": 48.52,
+    "release_rate_min_per_min": 0.0,
+    "release_rate_peak_per_min": 332.0,
+    "release_rate_mean_per_min": 90.6,
+    "max_kv_usage_perc": 0.2833,
+    "samples_gate_closed": 0,
+    "samples_stalled": 0
+  },
+  "pacer_first_byte": {
+    "n": 375,
+    "ttft_ms_mean": 271.869,
+    "ttft_ms_p50": 219.0,
+    "ttft_ms_p95": 313.0,
+    "ttft_ms_p99": 1945.32,
+    "ttft_ms_max": 2688.0
+  },
+  "aging_promotions": [],
+  "gate_events": [],
+  "fails_by_stage": {
+    "stream": 10
+  },
+  "bad_events": {
+    "count": 0,
+    "events": []
+  },
+  "complete_count": 367,
+  "enqueue_count": 377,
+  "metrics_delta": {
+    "pacer_enqueued_total": 332.0,
+    "pacer_released_total": 377.0,
+    "pacer_completed_total": 367.0,
+    "pacer_failed_total": 10.0,
+    "pacer_aging_promotions_total": 0.0,
+    "pacer_gate_transitions_total": 0.0,
+    "pacer_cancelled_total": 0.0,
+    "pacer_stream_errors_total": 0.0,
+    "pacer_accounting_violations_total": 0.0,
+    "pacer_loop_errors_total": 0.0,
+    "pacer_scheduler_stall_total": 0.0,
+    "pacer_internal_errors_total": 0.0,
+    "final_in_flight": 0.0,
+    "final_queue_depth": 0.0
+  },
+  "burst": {
+    "present": true,
+    "n": 4,
+    "planned_start_unix": 1795340233.67,
+    "actual_start_unix": 1795340233.6852,
+    "start_delay_vs_planned_s": 0.015,
+    "input_tokens_target": 8000,
+    "max_tokens": 256,
+    "requests": [
+      {
+        "rid": "e122-burst-1",
+        "status_code": 200,
+        "priority_header": 20,
+        "prompt_chars": 12800,
+        "submitted_offset_s": 1.08,
+        "offset_vs_planned_s": 1.095,
+        "enqueue_ts": 1795340234.7864854,
+        "release_ts": 1795340283.096656,
+        "queue_wait_s": 48.31,
+        "pacer_release_event": {
+          "mode": "paced",
+          "tier": 20,
+          "wait_ms": 48313.0,
+          "in_flight": 12,
+          "queue_depth": 2
+        },
+        "ttft_s": 48.8434,
+        "e2e_s": 52.526,
+        "content_chars": 1240,
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 2553,
+          "total_tokens": 2809,
+          "completion_tokens": 256
+        },
+        "eta_samples": 226,
+        "eta_last_predicted_release": 1795340283.093,
+        "eta_last_error_s": -0.004,
+        "eta_median_abs_error_s": 21.18,
+        "eta_median_rel_error": 0.4384,
+        "eta_max_abs_error_s": 44.672,
+        "eta_series": [
+          {
+            "t": 1795340235.005,
+            "eta_s": 3.42,
+            "predicted_release": 1795340238.425,
+            "error_s": -44.672
+          },
+          {
+            "t": 1795340235.219,
+            "eta_s": 3.41,
+            "predicted_release": 1795340238.629,
+            "error_s": -44.468
+          },
+          {
+            "t": 1795340235.432,
+            "eta_s": 3.41,
+            "predicted_release": 1795340238.842,
+            "error_s": -44.255
+          },
+          {
+            "t": 1795340235.645,
+            "eta_s": 3.41,
+            "predicted_release": 1795340239.055,
+            "error_s": -44.042
+          },
+          {
+            "t": 1795340235.861,
+            "eta_s": 3.5,
+            "predicted_release": 1795340239.361,
+            "error_s": -43.736
+          },
+          {
+            "t": 1795340236.078,
+            "eta_s": 2.99,
+            "predicted_release": 1795340239.068,
+            "error_s": -44.029
+          },
+          {
+            "t": 1795340236.302,
+            "eta_s": 2.78,
+            "predicted_release": 1795340239.082,
+            "error_s": -44.015
+          },
+          {
+            "t": 1795340236.511,
+            "eta_s": 2.48,
+            "predicted_release": 1795340238.991,
+            "error_s": -44.106
+          },
+          {
+            "t": 1795340236.727,
+            "eta_s": 2.48,
+            "predicted_release": 1795340239.207,
+            "error_s": -43.89
+          },
+          {
+            "t": 1795340236.942,
+            "eta_s": 2.91,
+            "predicted_release": 1795340239.852,
+            "error_s": -43.245
+          },
+          {
+            "t": 1795340237.165,
+            "eta_s": 3.35,
+            "predicted_release": 1795340240.515,
+            "error_s": -42.582
+          },
+          {
+            "t": 1795340237.375,
+            "eta_s": 3.52,
+            "predicted_release": 1795340240.895,
+            "error_s": -42.202
+          },
+          {
+            "t": 1795340237.596,
+            "eta_s": 3.28,
+            "predicted_release": 1795340240.876,
+            "error_s": -42.221
+          },
+          {
+            "t": 1795340237.814,
+            "eta_s": 2.59,
+            "predicted_release": 1795340240.404,
+            "error_s": -42.693
+          },
+          {
+            "t": 1795340238.028,
+            "eta_s": 2.56,
+            "predicted_release": 1795340240.588,
+            "error_s": -42.509
+          },
+          {
+            "t": 1795340238.228,
+            "eta_s": 2.56,
+            "predicted_release": 1795340240.788,
+            "error_s": -42.309
+          },
+          {
+            "t": 1795340238.444,
+            "eta_s": 2.55,
+            "predicted_release": 1795340240.994,
+            "error_s": -42.103
+          },
+          {
+            "t": 1795340238.66,
+            "eta_s": 2.53,
+            "predicted_release": 1795340241.19,
+            "error_s": -41.907
+          },
+          {
+            "t": 1795340238.875,
+            "eta_s": 2.23,
+            "predicted_release": 1795340241.105,
+            "error_s": -41.992
+          },
+          {
+            "t": 1795340239.09,
+            "eta_s": 2.36,
+            "predicted_release": 1795340241.45,
+            "error_s": -41.647
+          },
+          {
+            "t": 1795340239.287,
+            "eta_s": 2.45,
+            "predicted_release": 1795340241.737,
+            "error_s": -41.36
+          },
+          {
+            "t": 1795340239.507,
+            "eta_s": 2.44,
+            "predicted_release": 1795340241.947,
+            "error_s": -41.15
+          },
+          {
+            "t": 1795340239.724,
+            "eta_s": 2.56,
+            "predicted_release": 1795340242.284,
+            "error_s": -40.813
+          },
+          {
+            "t": 1795340239.942,
+            "eta_s": 2.51,
+            "predicted_release": 1795340242.452,
+            "error_s": -40.645
+          },
+          {
+            "t": 1795340240.155,
+            "eta_s": 2.51,
+            "predicted_release": 1795340242.665,
+            "error_s": -40.432
+          },
+          {
+            "t": 1795340240.373,
+            "eta_s": 2.58,
+            "predicted_release": 1795340242.953,
+            "error_s": -40.144
+          },
+          {
+            "t": 1795340240.587,
+            "eta_s": 2.53,
+            "predicted_release": 1795340243.117,
+            "error_s": -39.98
+          },
+          {
+            "t": 1795340240.798,
+            "eta_s": 2.53,
+            "predicted_release": 1795340243.328,
+            "error_s": -39.769
+          },
+          {
+            "t": 1795340241.013,
+            "eta_s": 2.36,
+            "predicted_release": 1795340243.373,
+            "error_s": -39.724
+          },
+          {
+            "t": 1795340241.237,
+            "eta_s": 2.36,
+            "predicted_release": 1795340243.597,
+            "error_s": -39.5
+          },
+          {
+            "t": 1795340241.454,
+            "eta_s": 2.36,
+            "predicted_release": 1795340243.814,
+            "error_s": -39.283
+          },
+          {
+            "t": 1795340241.667,
+            "eta_s": 2.75,
+            "predicted_release": 1795340244.417,
+            "error_s": -38.68
+          },
+          {
+            "t": 1795340241.879,
+            "eta_s": 2.85,
+            "predicted_release": 1795340244.729,
+            "error_s": -38.368
+          },
+          {
+            "t": 1795340242.097,
+            "eta_s": 3.57,
+            "predicted_release": 1795340245.667,
+            "error_s": -37.43
+          },
+          {
+            "t": 1795340242.31,
+            "eta_s": 3.67,
+            "predicted_release": 1795340245.98,
+            "error_s": -37.117
+          },
+          {
+            "t": 1795340242.51,
+            "eta_s": 3.86,
+            "predicted_release": 1795340246.37,
+            "error_s": -36.727
+          },
+          {
+            "t": 1795340242.721,
+            "eta_s": 3.86,
+            "predicted_release": 1795340246.581,
+            "error_s": -36.516
+          },
+          {
+            "t": 1795340242.944,
+            "eta_s": 3.86,
+            "predicted_release": 1795340246.804,
+            "error_s": -36.293
+          },
+          {
+            "t": 1795340243.153,
+            "eta_s": 3.9,
+            "predicted_release": 1795340247.053,
+            "error_s": -36.044
+          },
+          {
+            "t": 1795340243.358,
+            "eta_s": 3.84,
+            "predicted_release": 1795340247.198,
+            "error_s": -35.899
+          }
+        ],
+        "error": null
+      },
+      {
+        "rid": "e122-burst-2",
+        "status_code": 200,
+        "priority_header": 20,
+        "prompt_chars": 12800,
+        "submitted_offset_s": 1.086,
+        "offset_vs_planned_s": 1.102,
+        "enqueue_ts": 1795340234.7864854,
+        "release_ts": 1795340283.2112617,
+        "queue_wait_s": 48.425,
+        "pacer_release_event": {
+          "mode": "paced",
+          "tier": 20,
+          "wait_ms": 48422.0,
+          "in_flight": 12,
+          "queue_depth": 1
+        },
+        "ttft_s": 49.2193,
+        "e2e_s": 52.528,
+        "content_chars": 994,
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 2554,
+          "total_tokens": 2810,
+          "completion_tokens": 256
+        },
+        "eta_samples": 227,
+        "eta_last_predicted_release": 1795340283.305,
+        "eta_last_error_s": 0.094,
+        "eta_median_abs_error_s": 21.177,
+        "eta_median_rel_error": 0.4373,
+        "eta_max_abs_error_s": 44.679,
+        "eta_series": [
+          {
+            "t": 1795340235.012,
+            "eta_s": 3.52,
+            "predicted_release": 1795340238.532,
+            "error_s": -44.679
+          },
+          {
+            "t": 1795340235.22,
+            "eta_s": 3.51,
+            "predicted_release": 1795340238.73,
+            "error_s": -44.481
+          },
+          {
+            "t": 1795340235.433,
+            "eta_s": 3.51,
+            "predicted_release": 1795340238.943,
+            "error_s": -44.268
+          },
+          {
+            "t": 1795340235.646,
+            "eta_s": 3.51,
+            "predicted_release": 1795340239.156,
+            "error_s": -44.055
+          },
+          {
+            "t": 1795340235.862,
+            "eta_s": 3.6,
+            "predicted_release": 1795340239.462,
+            "error_s": -43.749
+          },
+          {
+            "t": 1795340236.079,
+            "eta_s": 3.09,
+            "predicted_release": 1795340239.169,
+            "error_s": -44.042
+          },
+          {
+            "t": 1795340236.302,
+            "eta_s": 2.88,
+            "predicted_release": 1795340239.182,
+            "error_s": -44.029
+          },
+          {
+            "t": 1795340236.512,
+            "eta_s": 2.58,
+            "predicted_release": 1795340239.092,
+            "error_s": -44.119
+          },
+          {
+            "t": 1795340236.728,
+            "eta_s": 2.58,
+            "predicted_release": 1795340239.308,
+            "error_s": -43.903
+          },
+          {
+            "t": 1795340236.942,
+            "eta_s": 3.01,
+            "predicted_release": 1795340239.952,
+            "error_s": -43.259
+          },
+          {
+            "t": 1795340237.167,
+            "eta_s": 3.45,
+            "predicted_release": 1795340240.617,
+            "error_s": -42.594
+          },
+          {
+            "t": 1795340237.376,
+            "eta_s": 3.62,
+            "predicted_release": 1795340240.996,
+            "error_s": -42.215
+          },
+          {
+            "t": 1795340237.598,
+            "eta_s": 3.38,
+            "predicted_release": 1795340240.978,
+            "error_s": -42.233
+          },
+          {
+            "t": 1795340237.816,
+            "eta_s": 2.69,
+            "predicted_release": 1795340240.506,
+            "error_s": -42.705
+          },
+          {
+            "t": 1795340238.03,
+            "eta_s": 2.66,
+            "predicted_release": 1795340240.69,
+            "error_s": -42.521
+          },
+          {
+            "t": 1795340238.229,
+            "eta_s": 2.66,
+            "predicted_release": 1795340240.889,
+            "error_s": -42.322
+          },
+          {
+            "t": 1795340238.445,
+            "eta_s": 2.65,
+            "predicted_release": 1795340241.095,
+            "error_s": -42.116
+          },
+          {
+            "t": 1795340238.661,
+            "eta_s": 2.63,
+            "predicted_release": 1795340241.291,
+            "error_s": -41.92
+          },
+          {
+            "t": 1795340238.877,
+            "eta_s": 2.33,
+            "predicted_release": 1795340241.207,
+            "error_s": -42.004
+          },
+          {
+            "t": 1795340239.093,
+            "eta_s": 2.46,
+            "predicted_release": 1795340241.553,
+            "error_s": -41.658
+          },
+          {
+            "t": 1795340239.288,
+            "eta_s": 2.55,
+            "predicted_release": 1795340241.838,
+            "error_s": -41.373
+          },
+          {
+            "t": 1795340239.507,
+            "eta_s": 2.54,
+            "predicted_release": 1795340242.047,
+            "error_s": -41.164
+          },
+          {
+            "t": 1795340239.725,
+            "eta_s": 2.66,
+            "predicted_release": 1795340242.385,
+            "error_s": -40.826
+          },
+          {
+            "t": 1795340239.942,
+            "eta_s": 2.61,
+            "predicted_release": 1795340242.552,
+            "error_s": -40.659
+          },
+          {
+            "t": 1795340240.158,
+            "eta_s": 2.71,
+            "predicted_release": 1795340242.868,
+            "error_s": -40.343
+          },
+          {
+            "t": 1795340240.375,
+            "eta_s": 2.68,
+            "predicted_release": 1795340243.055,
+            "error_s": -40.156
+          },
+          {
+            "t": 1795340240.589,
+            "eta_s": 2.63,
+            "predicted_release": 1795340243.219,
+            "error_s": -39.992
+          },
+          {
+            "t": 1795340240.8,
+            "eta_s": 2.63,
+            "predicted_release": 1795340243.43,
+            "error_s": -39.781
+          },
+          {
+            "t": 1795340241.015,
+            "eta_s": 2.46,
+            "predicted_release": 1795340243.475,
+            "error_s": -39.736
+          },
+          {
+            "t": 1795340241.239,
+            "eta_s": 2.46,
+            "predicted_release": 1795340243.699,
+            "error_s": -39.512
+          },
+          {
+            "t": 1795340241.456,
+            "eta_s": 2.46,
+            "predicted_release": 1795340243.916,
+            "error_s": -39.295
+          },
+          {
+            "t": 1795340241.669,
+            "eta_s": 2.85,
+            "predicted_release": 1795340244.519,
+            "error_s": -38.692
+          },
+          {
+            "t": 1795340241.881,
+            "eta_s": 2.95,
+            "predicted_release": 1795340244.831,
+            "error_s": -38.38
+          },
+          {
+            "t": 1795340242.1,
+            "eta_s": 3.67,
+            "predicted_release": 1795340245.77,
+            "error_s": -37.441
+          },
+          {
+            "t": 1795340242.312,
+            "eta_s": 3.77,
+            "predicted_release": 1795340246.082,
+            "error_s": -37.129
+          },
+          {
+            "t": 1795340242.511,
+            "eta_s": 3.96,
+            "predicted_release": 1795340246.471,
+            "error_s": -36.74
+          },
+          {
+            "t": 1795340242.723,
+            "eta_s": 3.96,
+            "predicted_release": 1795340246.683,
+            "error_s": -36.528
+          },
+          {
+            "t": 1795340242.945,
+            "eta_s": 3.96,
+            "predicted_release": 1795340246.905,
+            "error_s": -36.306
+          },
+          {
+            "t": 1795340243.154,
+            "eta_s": 4.0,
+            "predicted_release": 1795340247.154,
+            "error_s": -36.057
+          },
+          {
+            "t": 1795340243.358,
+            "eta_s": 3.94,
+            "predicted_release": 1795340247.298,
+            "error_s": -35.913
+          }
+        ],
+        "error": null
+      },
+      {
+        "rid": "e122-burst-3",
+        "status_code": 200,
+        "priority_header": 20,
+        "prompt_chars": 12800,
+        "submitted_offset_s": 1.087,
+        "offset_vs_planned_s": 1.102,
+        "enqueue_ts": 1795340234.7864854,
+        "release_ts": 1795340283.3112664,
+        "queue_wait_s": 48.525,
+        "pacer_release_event": {
+          "mode": "paced",
+          "tier": 20,
+          "wait_ms": 48532.0,
+          "in_flight": 12,
+          "queue_depth": 0
+        },
+        "ttft_s": 49.5928,
+        "e2e_s": 52.531,
+        "content_chars": 1048,
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 2552,
+          "total_tokens": 2808,
+          "completion_tokens": 256
+        },
+        "eta_samples": 228,
+        "eta_last_predicted_release": 1795340283.32,
+        "eta_last_error_s": 0.009,
+        "eta_median_abs_error_s": 21.095,
+        "eta_median_rel_error": 0.4347,
+        "eta_max_abs_error_s": 44.678,
+        "eta_series": [
+          {
+            "t": 1795340235.013,
+            "eta_s": 3.62,
+            "predicted_release": 1795340238.633,
+            "error_s": -44.678
+          },
+          {
+            "t": 1795340235.22,
+            "eta_s": 3.61,
+            "predicted_release": 1795340238.83,
+            "error_s": -44.481
+          },
+          {
+            "t": 1795340235.434,
+            "eta_s": 3.61,
+            "predicted_release": 1795340239.044,
+            "error_s": -44.267
+          },
+          {
+            "t": 1795340235.647,
+            "eta_s": 3.61,
+            "predicted_release": 1795340239.257,
+            "error_s": -44.054
+          },
+          {
+            "t": 1795340235.863,
+            "eta_s": 3.7,
+            "predicted_release": 1795340239.563,
+            "error_s": -43.748
+          },
+          {
+            "t": 1795340236.079,
+            "eta_s": 3.19,
+            "predicted_release": 1795340239.269,
+            "error_s": -44.042
+          },
+          {
+            "t": 1795340236.303,
+            "eta_s": 2.58,
+            "predicted_release": 1795340238.883,
+            "error_s": -44.428
+          },
+          {
+            "t": 1795340236.512,
+            "eta_s": 2.68,
+            "predicted_release": 1795340239.192,
+            "error_s": -44.119
+          },
+          {
+            "t": 1795340236.728,
+            "eta_s": 2.68,
+            "predicted_release": 1795340239.408,
+            "error_s": -43.903
+          },
+          {
+            "t": 1795340236.943,
+            "eta_s": 3.11,
+            "predicted_release": 1795340240.053,
+            "error_s": -43.258
+          },
+          {
+            "t": 1795340237.168,
+            "eta_s": 3.55,
+            "predicted_release": 1795340240.718,
+            "error_s": -42.593
+          },
+          {
+            "t": 1795340237.377,
+            "eta_s": 3.72,
+            "predicted_release": 1795340241.097,
+            "error_s": -42.214
+          },
+          {
+            "t": 1795340237.6,
+            "eta_s": 3.48,
+            "predicted_release": 1795340241.08,
+            "error_s": -42.231
+          },
+          {
+            "t": 1795340237.816,
+            "eta_s": 2.79,
+            "predicted_release": 1795340240.606,
+            "error_s": -42.705
+          },
+          {
+            "t": 1795340238.034,
+            "eta_s": 2.76,
+            "predicted_release": 1795340240.794,
+            "error_s": -42.517
+          },
+          {
+            "t": 1795340238.231,
+            "eta_s": 2.76,
+            "predicted_release": 1795340240.991,
+            "error_s": -42.32
+          },
+          {
+            "t": 1795340238.446,
+            "eta_s": 2.75,
+            "predicted_release": 1795340241.196,
+            "error_s": -42.115
+          },
+          {
+            "t": 1795340238.662,
+            "eta_s": 2.73,
+            "predicted_release": 1795340241.392,
+            "error_s": -41.919
+          },
+          {
+            "t": 1795340238.877,
+            "eta_s": 2.43,
+            "predicted_release": 1795340241.307,
+            "error_s": -42.004
+          },
+          {
+            "t": 1795340239.094,
+            "eta_s": 2.56,
+            "predicted_release": 1795340241.654,
+            "error_s": -41.657
+          },
+          {
+            "t": 1795340239.289,
+            "eta_s": 2.65,
+            "predicted_release": 1795340241.939,
+            "error_s": -41.372
+          },
+          {
+            "t": 1795340239.509,
+            "eta_s": 2.64,
+            "predicted_release": 1795340242.149,
+            "error_s": -41.162
+          },
+          {
+            "t": 1795340239.726,
+            "eta_s": 2.76,
+            "predicted_release": 1795340242.486,
+            "error_s": -40.825
+          },
+          {
+            "t": 1795340239.944,
+            "eta_s": 2.71,
+            "predicted_release": 1795340242.654,
+            "error_s": -40.657
+          },
+          {
+            "t": 1795340240.155,
+            "eta_s": 2.71,
+            "predicted_release": 1795340242.865,
+            "error_s": -40.446
+          },
+          {
+            "t": 1795340240.374,
+            "eta_s": 2.78,
+            "predicted_release": 1795340243.154,
+            "error_s": -40.157
+          },
+          {
+            "t": 1795340240.588,
+            "eta_s": 2.73,
+            "predicted_release": 1795340243.318,
+            "error_s": -39.993
+          },
+          {
+            "t": 1795340240.799,
+            "eta_s": 2.73,
+            "predicted_release": 1795340243.529,
+            "error_s": -39.782
+          },
+          {
+            "t": 1795340241.015,
+            "eta_s": 2.56,
+            "predicted_release": 1795340243.575,
+            "error_s": -39.736
+          },
+          {
+            "t": 1795340241.238,
+            "eta_s": 2.56,
+            "predicted_release": 1795340243.798,
+            "error_s": -39.513
+          },
+          {
+            "t": 1795340241.455,
+            "eta_s": 2.56,
+            "predicted_release": 1795340244.015,
+            "error_s": -39.296
+          },
+          {
+            "t": 1795340241.668,
+            "eta_s": 2.95,
+            "predicted_release": 1795340244.618,
+            "error_s": -38.693
+          },
+          {
+            "t": 1795340241.88,
+            "eta_s": 3.05,
+            "predicted_release": 1795340244.93,
+            "error_s": -38.381
+          },
+          {
+            "t": 1795340242.099,
+            "eta_s": 3.77,
+            "predicted_release": 1795340245.869,
+            "error_s": -37.442
+          },
+          {
+            "t": 1795340242.312,
+            "eta_s": 3.87,
+            "predicted_release": 1795340246.182,
+            "error_s": -37.129
+          },
+          {
+            "t": 1795340242.511,
+            "eta_s": 4.06,
+            "predicted_release": 1795340246.571,
+            "error_s": -36.74
+          },
+          {
+            "t": 1795340242.722,
+            "eta_s": 4.06,
+            "predicted_release": 1795340246.782,
+            "error_s": -36.529
+          },
+          {
+            "t": 1795340242.944,
+            "eta_s": 4.06,
+            "predicted_release": 1795340247.004,
+            "error_s": -36.307
+          },
+          {
+            "t": 1795340243.155,
+            "eta_s": 4.1,
+            "predicted_release": 1795340247.255,
+            "error_s": -36.056
+          },
+          {
+            "t": 1795340243.36,
+            "eta_s": 4.04,
+            "predicted_release": 1795340247.4,
+            "error_s": -35.911
+          }
+        ],
+        "error": null
+      },
+      {
+        "rid": "e122-burst-4",
+        "status_code": 200,
+        "priority_header": 20,
+        "prompt_chars": 12800,
+        "submitted_offset_s": 1.088,
+        "offset_vs_planned_s": 1.103,
+        "enqueue_ts": 1795340234.785485,
+        "release_ts": 1795340282.595992,
+        "queue_wait_s": 47.811,
+        "pacer_release_event": {
+          "mode": "paced",
+          "tier": 20,
+          "wait_ms": 47813.0,
+          "in_flight": 12,
+          "queue_depth": 3
+        },
+        "ttft_s": 48.3242,
+        "e2e_s": 52.48,
+        "content_chars": 1133,
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 2553,
+          "total_tokens": 2809,
+          "completion_tokens": 256
+        },
+        "eta_samples": 224,
+        "eta_last_predicted_release": 1795340282.712,
+        "eta_last_error_s": 0.116,
+        "eta_median_abs_error_s": 20.882,
+        "eta_median_rel_error": 0.4368,
+        "eta_max_abs_error_s": 44.265,
+        "eta_series": [
+          {
+            "t": 1795340235.011,
+            "eta_s": 3.32,
+            "predicted_release": 1795340238.331,
+            "error_s": -44.265
+          },
+          {
+            "t": 1795340235.221,
+            "eta_s": 3.31,
+            "predicted_release": 1795340238.531,
+            "error_s": -44.065
+          },
+          {
+            "t": 1795340235.434,
+            "eta_s": 3.31,
+            "predicted_release": 1795340238.744,
+            "error_s": -43.852
+          },
+          {
+            "t": 1795340235.647,
+            "eta_s": 3.31,
+            "predicted_release": 1795340238.957,
+            "error_s": -43.639
+          },
+          {
+            "t": 1795340235.864,
+            "eta_s": 3.4,
+            "predicted_release": 1795340239.264,
+            "error_s": -43.332
+          },
+          {
+            "t": 1795340236.08,
+            "eta_s": 2.89,
+            "predicted_release": 1795340238.97,
+            "error_s": -43.626
+          },
+          {
+            "t": 1795340236.303,
+            "eta_s": 2.28,
+            "predicted_release": 1795340238.583,
+            "error_s": -44.013
+          },
+          {
+            "t": 1795340236.513,
+            "eta_s": 2.38,
+            "predicted_release": 1795340238.893,
+            "error_s": -43.703
+          },
+          {
+            "t": 1795340236.729,
+            "eta_s": 2.38,
+            "predicted_release": 1795340239.109,
+            "error_s": -43.487
+          },
+          {
+            "t": 1795340236.943,
+            "eta_s": 2.81,
+            "predicted_release": 1795340239.753,
+            "error_s": -42.843
+          },
+          {
+            "t": 1795340237.167,
+            "eta_s": 3.25,
+            "predicted_release": 1795340240.417,
+            "error_s": -42.179
+          },
+          {
+            "t": 1795340237.378,
+            "eta_s": 3.42,
+            "predicted_release": 1795340240.798,
+            "error_s": -41.798
+          },
+          {
+            "t": 1795340237.599,
+            "eta_s": 3.18,
+            "predicted_release": 1795340240.779,
+            "error_s": -41.817
+          },
+          {
+            "t": 1795340237.817,
+            "eta_s": 2.49,
+            "predicted_release": 1795340240.307,
+            "error_s": -42.289
+          },
+          {
+            "t": 1795340238.033,
+            "eta_s": 2.46,
+            "predicted_release": 1795340240.493,
+            "error_s": -42.103
+          },
+          {
+            "t": 1795340238.23,
+            "eta_s": 2.46,
+            "predicted_release": 1795340240.69,
+            "error_s": -41.906
+          },
+          {
+            "t": 1795340238.445,
+            "eta_s": 2.45,
+            "predicted_release": 1795340240.895,
+            "error_s": -41.701
+          },
+          {
+            "t": 1795340238.662,
+            "eta_s": 2.43,
+            "predicted_release": 1795340241.092,
+            "error_s": -41.504
+          },
+          {
+            "t": 1795340238.877,
+            "eta_s": 2.13,
+            "predicted_release": 1795340241.007,
+            "error_s": -41.589
+          },
+          {
+            "t": 1795340239.094,
+            "eta_s": 2.26,
+            "predicted_release": 1795340241.354,
+            "error_s": -41.242
+          },
+          {
+            "t": 1795340239.289,
+            "eta_s": 2.35,
+            "predicted_release": 1795340241.639,
+            "error_s": -40.957
+          },
+          {
+            "t": 1795340239.509,
+            "eta_s": 2.34,
+            "predicted_release": 1795340241.849,
+            "error_s": -40.747
+          },
+          {
+            "t": 1795340239.725,
+            "eta_s": 2.46,
+            "predicted_release": 1795340242.185,
+            "error_s": -40.411
+          },
+          {
+            "t": 1795340239.943,
+            "eta_s": 2.41,
+            "predicted_release": 1795340242.353,
+            "error_s": -40.243
+          },
+          {
+            "t": 1795340240.158,
+            "eta_s": 2.51,
+            "predicted_release": 1795340242.668,
+            "error_s": -39.928
+          },
+          {
+            "t": 1795340240.376,
+            "eta_s": 2.48,
+            "predicted_release": 1795340242.856,
+            "error_s": -39.74
+          },
+          {
+            "t": 1795340240.589,
+            "eta_s": 2.43,
+            "predicted_release": 1795340243.019,
+            "error_s": -39.577
+          },
+          {
+            "t": 1795340240.801,
+            "eta_s": 2.43,
+            "predicted_release": 1795340243.231,
+            "error_s": -39.365
+          },
+          {
+            "t": 1795340241.016,
+            "eta_s": 2.26,
+            "predicted_release": 1795340243.276,
+            "error_s": -39.32
+          },
+          {
+            "t": 1795340241.239,
+            "eta_s": 2.26,
+            "predicted_release": 1795340243.499,
+            "error_s": -39.097
+          },
+          {
+            "t": 1795340241.456,
+            "eta_s": 2.26,
+            "predicted_release": 1795340243.716,
+            "error_s": -38.88
+          },
+          {
+            "t": 1795340241.669,
+            "eta_s": 2.65,
+            "predicted_release": 1795340244.319,
+            "error_s": -38.277
+          },
+          {
+            "t": 1795340241.881,
+            "eta_s": 2.75,
+            "predicted_release": 1795340244.631,
+            "error_s": -37.965
+          },
+          {
+            "t": 1795340242.1,
+            "eta_s": 3.47,
+            "predicted_release": 1795340245.57,
+            "error_s": -37.026
+          },
+          {
+            "t": 1795340242.313,
+            "eta_s": 3.57,
+            "predicted_release": 1795340245.883,
+            "error_s": -36.713
+          },
+          {
+            "t": 1795340242.512,
+            "eta_s": 3.76,
+            "predicted_release": 1795340246.272,
+            "error_s": -36.324
+          },
+          {
+            "t": 1795340242.723,
+            "eta_s": 3.76,
+            "predicted_release": 1795340246.483,
+            "error_s": -36.113
+          },
+          {
+            "t": 1795340242.945,
+            "eta_s": 3.76,
+            "predicted_release": 1795340246.705,
+            "error_s": -35.891
+          },
+          {
+            "t": 1795340243.154,
+            "eta_s": 3.8,
+            "predicted_release": 1795340246.954,
+            "error_s": -35.642
+          },
+          {
+            "t": 1795340243.359,
+            "eta_s": 3.74,
+            "predicted_release": 1795340247.099,
+            "error_s": -35.497
+          }
+        ],
+        "error": null
+      }
+    ],
+    "queue_wait_s": [
+      48.31,
+      48.425,
+      48.525,
+      47.811
+    ],
+    "all_released": true,
+    "any_aged": false,
+    "eta_median_abs_error_s": 21.136,
+    "eta_median_rel_error": 0.4371
+  },
+  "probe": {
+    "present": true,
+    "n": 3,
+    "start_delay_vs_planned_s": 0.01,
+    "input_tokens_target": 250,
+    "max_tokens": 64,
+    "engine_scheduling": "FCFS (no --scheduling-policy priority)",
+    "requests": [
+      {
+        "rid": "e122-probe-1",
+        "status_code": 200,
+        "ttft_s": 0.299,
+        "e2e_s": 0.35,
+        "chunks": 1,
+        "pacer_queue_wait_s": 0.139,
+        "pacer_status": {
+          "tier": 0,
+          "status": "completed",
+          "enqueue_ts": 1795340249.875635,
+          "release_ts": 1795340250.014636,
+          "done_ts": 1795340250.209637,
+          "promotions": 0,
+          "error": null
+        },
+        "submitted_offset_s": 1.18,
+        "offset_vs_planned_s": 1.191,
+        "error": null
+      },
+      {
+        "rid": "e122-probe-2",
+        "status_code": 200,
+        "ttft_s": 0.4017,
+        "e2e_s": 0.461,
+        "chunks": 1,
+        "pacer_queue_wait_s": 0.248,
+        "pacer_status": {
+          "tier": 0,
+          "status": "completed",
+          "enqueue_ts": 1795340249.875635,
+          "release_ts": 1795340250.123637,
+          "done_ts": 1795340250.3296385,
+          "promotions": 0,
+          "error": null
+        },
+        "submitted_offset_s": 1.189,
+        "offset_vs_planned_s": 1.199,
+        "error": null
+      },
+      {
+        "rid": "e122-probe-3",
+        "status_code": 200,
+        "ttft_s": 0.2347,
+        "e2e_s": 0.26,
+        "chunks": 1,
+        "pacer_queue_wait_s": 0.04,
+        "pacer_status": {
+          "tier": 0,
+          "status": "completed",
+          "enqueue_ts": 1795340249.875635,
+          "release_ts": 1795340249.9156346,
+          "done_ts": 1795340250.1286354,
+          "promotions": 0,
+          "error": null
+        },
+        "submitted_offset_s": 1.189,
+        "offset_vs_planned_s": 1.199,
+        "error": null
+      }
+    ],
+    "ttft_s": [
+      0.299,
+      0.4017,
+      0.2347
+    ],
+    "ttft_mean_s": 0.3118,
+    "ttft_p50_s": 0.299,
+    "ttft_max_s": 0.4017,
+    "pacer_queue_wait_s": [
+      0.139,
+      0.248,
+      0.04
+    ],
+    "pacer_queue_wait_max_s": 0.248
+  }
+}

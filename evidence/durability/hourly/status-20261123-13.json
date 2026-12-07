@@ -1,0 +1,294 @@
+{
+    "ts":  1795381224.825964,
+    "iso":  "2026-11-23T13:00:24.8259640+08:00",
+    "slot":  "20261123-13",
+    "kind":  "hourly",
+    "pacer_pid":  54260,
+    "pacer_process":  {
+                          "pid":  54260,
+                          "rss_mb":  82.23,
+                          "private_mb":  71.64,
+                          "handles":  244,
+                          "threads":  2,
+                          "cpu_s":  19.02,
+                          "start_time":  "2026-11-23T12:47:50.5133010+08:00"
+                      },
+    "pacer_db":  {
+                     "db_bytes":  11755520,
+                     "wal_bytes":  4202432,
+                     "shm_bytes":  32768,
+                     "db_path":  "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\pacer.db"
+                 },
+    "healthz":  {
+                    "ok":  true,
+                    "uptime_s":  730.0,
+                    "in_flight":  12,
+                    "queue_depth":  38,
+                    "loops":  {
+                                  "release":  438.0,
+                                  "aging":  422.0,
+                                  "watchdog":  422.0
+                              },
+                    "stalled":  false
+                },
+    "readyz":  {
+                   "ok":  true,
+                   "uptime_s":  730.0,
+                   "in_flight":  12,
+                   "queue_depth":  38,
+                   "oldest_wait_seconds":  48.64,
+                   "release_rate_per_min":  50,
+                   "effective_max_in_flight":  12,
+                   "cold_mode":  true,
+                   "drain_hold":  false,
+                   "engine_waiting":  0.0,
+                   "checks":  {
+                                  "release_loop":  {
+                                                       "ok":  true,
+                                                       "age_ms":  422.0
+                                                   },
+                                  "aging_loop":  {
+                                                     "ok":  true,
+                                                     "age_ms":  406.0
+                                                 },
+                                  "gate_poll":  {
+                                                    "ok":  true,
+                                                    "age_ms":  93.0,
+                                                    "limit_ms":  6000,
+                                                    "degraded":  false
+                                                },
+                                  "store":  {
+                                                "ok":  true
+                                            },
+                                  "queue_depth":  {
+                                                      "ok":  true,
+                                                      "value":  38,
+                                                      "limit":  500
+                                                  },
+                                  "scheduler_stall":  {
+                                                          "ok":  true,
+                                                          "stalled":  false,
+                                                          "in_flight":  12,
+                                                          "max_in_flight":  12,
+                                                          "configured_max_in_flight":  16,
+                                                          "cold_mode":  true
+                                                      }
+                              }
+               },
+    "queue_status":  {
+                         "uptime_s":  730.0,
+                         "in_flight":  12,
+                         "max_in_flight":  16,
+                         "effective_max_in_flight":  12,
+                         "cold_mode":  true,
+                         "eta_model":  "cold",
+                         "prefix_hit_rate":  0.2192,
+                         "prefill_tokens_per_sec":  5595.0,
+                         "drain_hold":  false,
+                         "engine_waiting":  0.0,
+                         "engine_running":  12.0,
+                         "drain":  {
+                                       "enabled":  true,
+                                       "holding":  false,
+                                       "hold_seconds":  0.0,
+                                       "holds_total":  16,
+                                       "escapes_total":  0,
+                                       "max_hold_seconds":  30.0,
+                                       "waiting_threshold":  0,
+                                       "engine_waiting":  0.0,
+                                       "engine_running":  12.0,
+                                       "sample_age_s":  0.09
+                                   },
+                         "queue_depth":  38,
+                         "recovered":  0,
+                         "tiers":  {
+                                       "0":  0,
+                                       "10":  38,
+                                       "20":  0
+                                   },
+                         "release_rate_per_min":  50,
+                         "oldest_wait_seconds":  48.64,
+                         "loops":  {
+                                       "release":  422.0,
+                                       "aging":  406.0,
+                                       "watchdog":  406.0
+                                   },
+                         "stalled":  false,
+                         "gate":  {
+                                      "open":  true,
+                                      "kv_usage_perc":  0.2795,
+                                      "kv_high":  0.8,
+                                      "kv_low":  0.7,
+                                      "degraded":  false
+                                  },
+                         "config":  {
+                                        "pace_ms":  100,
+                                        "aging_seconds":  60.0,
+                                        "max_wait_seconds":  600.0,
+                                        "max_queue_wait_seconds":  300.0,
+                                        "max_body_bytes":  8388608,
+                                        "length_routing":  true,
+                                        "engine_base":  "http://127.0.0.1:6017",
+                                        "cold_adapt_enabled":  true,
+                                        "cold_hit_threshold":  0.6,
+                                        "cold_hit_recover":  0.8,
+                                        "cold_max_in_flight":  12,
+                                        "cold_window_seconds":  60.0,
+                                        "cold_windows":  2,
+                                        "drain_gate_enabled":  true,
+                                        "drain_max_hold_seconds":  30.0,
+                                        "drain_waiting_threshold":  0
+                                    }
+                     },
+    "engine":  {
+                   "health":  200,
+                   "running":  12,
+                   "waiting":  0,
+                   "kv_usage_perc":  0.2795,
+                   "preemptions":  0
+               },
+    "counters":  {
+                     "pacer_released_total":  531,
+                     "pacer_completed_total":  430,
+                     "pacer_failed_total":  21,
+                     "pacer_enqueued_total":  509,
+                     "pacer_cancelled_total":  98,
+                     "pacer_stream_errors_total":  0,
+                     "pacer_internal_errors_total":  0,
+                     "pacer_accounting_violations_total":  0,
+                     "pacer_loop_errors_total":  0,
+                     "pacer_scheduler_stall_total":  0,
+                     "pacer_forward_stalls_total":  0,
+                     "pacer_aging_promotions_total":  0,
+                     "pacer_gate_transitions_total":  0,
+                     "pacer_scheduler_stalled":  0,
+                     "pacer_in_flight":  12,
+                     "pacer_queue_depth":  38,
+                     "pacer_oldest_queue_wait_seconds":  48.23,
+                     "pacer_gate_open":  1,
+                     "pacer_kv_usage_perc":  0.2795,
+                     "pacer_kv_degraded":  0
+                 },
+    "counters_delta_since_last":  {
+                                      "pacer_released_total":  531,
+                                      "pacer_completed_total":  430,
+                                      "pacer_failed_total":  21,
+                                      "pacer_enqueued_total":  509,
+                                      "pacer_cancelled_total":  98,
+                                      "pacer_stream_errors_total":  0,
+                                      "pacer_internal_errors_total":  0,
+                                      "pacer_accounting_violations_total":  0,
+                                      "pacer_loop_errors_total":  0,
+                                      "pacer_scheduler_stall_total":  0,
+                                      "pacer_forward_stalls_total":  0,
+                                      "pacer_aging_promotions_total":  0,
+                                      "pacer_gate_transitions_total":  0,
+                                      "pacer_scheduler_stalled":  0,
+                                      "pacer_in_flight":  12,
+                                      "pacer_queue_depth":  38,
+                                      "pacer_oldest_queue_wait_seconds":  48.23,
+                                      "pacer_gate_open":  0,
+                                      "pacer_kv_usage_perc":  0.2795,
+                                      "pacer_kv_degraded":  0
+                                  },
+    "latency":  {
+                    "window_seconds":  724.6,
+                    "release_count":  3938,
+                    "release_wait_ms":  {
+                                            "p50":  37219,
+                                            "p90":  49985,
+                                            "p95":  52422,
+                                            "p99":  56203,
+                                            "max":  60484,
+                                            "mean":  27231.43
+                                        },
+                    "release_wait_ms_hist":  [
+                                                 {
+                                                     "le":  0,
+                                                     "count":  879
+                                                 },
+                                                 {
+                                                     "le":  50,
+                                                     "count":  977
+                                                 },
+                                                 {
+                                                     "le":  100,
+                                                     "count":  982
+                                                 },
+                                                 {
+                                                     "le":  250,
+                                                     "count":  1003
+                                                 },
+                                                 {
+                                                     "le":  500,
+                                                     "count":  1026
+                                                 },
+                                                 {
+                                                     "le":  1000,
+                                                     "count":  1065
+                                                 },
+                                                 {
+                                                     "le":  2000,
+                                                     "count":  1142
+                                                 },
+                                                 {
+                                                     "le":  5000,
+                                                     "count":  1310
+                                                 },
+                                                 {
+                                                     "le":  10000,
+                                                     "count":  1420
+                                                 },
+                                                 {
+                                                     "le":  30000,
+                                                     "count":  1687
+                                                 },
+                                                 {
+                                                     "le":  "+Inf",
+                                                     "count":  3938
+                                                 }
+                                             ],
+                    "release_modes":  {
+                                          "paced":  2963,
+                                          "immediate":  975
+                                      },
+                    "ttft_ms":  {
+                                    "count":  3281,
+                                    "p50":  2313,
+                                    "p95":  7297,
+                                    "p99":  9172,
+                                    "max":  10969
+                                },
+                    "e2e_ms":  {
+                                   "count":  2917,
+                                   "p50":  14578,
+                                   "p95":  25078,
+                                   "p99":  30735,
+                                   "max":  38594
+                               },
+                    "out_tokens_total":  193033
+                },
+    "pacer_log":  {
+                      "file":  "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\logs\\pacer.log",
+                      "exists":  true,
+                      "total_lines":  16027,
+                      "window_events":  15404,
+                      "event_counts":  {
+                                           "effective_max_in_flight":  3,
+                                           "complete":  3497,
+                                           "cold_mode_off":  1,
+                                           "drain_hold_end":  16,
+                                           "cancel":  365,
+                                           "startup":  4,
+                                           "first_byte":  3281,
+                                           "fail":  183,
+                                           "cold_mode_on":  2,
+                                           "drain_hold_start":  16,
+                                           "metrics_initialized":  3,
+                                           "release":  3938,
+                                           "enqueue":  4095
+                                       },
+                      "startups_in_window":  4,
+                      "error":  null
+                  }
+}

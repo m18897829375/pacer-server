@@ -1,0 +1,159 @@
+{
+  "kind": "burst",
+  "base": "http://127.0.0.1:6020",
+  "script_launch_unix": 1795340152.4577,
+  "script_launch_offset_s_rel_self": -2.172,
+  "planned_start_unix": 1795340154.63,
+  "actual_start_unix": 1795340154.6437,
+  "start_delay_vs_planned_s": 0.014,
+  "n": 4,
+  "input_tokens_target": 8000,
+  "max_tokens": 256,
+  "priority_header": 20,
+  "requests": [
+    {
+      "rid": "e122-burst-1",
+      "priority_header": 20,
+      "submitted_at_unix": 1795340155.8392,
+      "submitted_offset_s": 1.195,
+      "prompt_chars": 12800,
+      "max_tokens": 256,
+      "status_code": 200,
+      "pacer_request_id_header": "e122-burst-1",
+      "first_byte_at_unix": 1795340157.182,
+      "ttft_s": 1.3428,
+      "done_at_unix": 1795340160.599,
+      "e2e_s": 4.76,
+      "content_chars": 1126,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 2553,
+        "total_tokens": 2809,
+        "completion_tokens": 256
+      },
+      "decode_s": 3.417,
+      "status_samples": [
+        {
+          "t": 1795340156.079,
+          "status": "released",
+          "tier": 20,
+          "position": null,
+          "waited_seconds": null,
+          "eta_seconds": null,
+          "promotions": 0,
+          "release_ts": 1795340155.862226,
+          "enqueue_ts": 1795340155.8582253
+        }
+      ],
+      "offset_vs_planned_s": 1.209
+    },
+    {
+      "rid": "e122-burst-2",
+      "priority_header": 20,
+      "submitted_at_unix": 1795340155.8452,
+      "submitted_offset_s": 1.201,
+      "prompt_chars": 12800,
+      "max_tokens": 256,
+      "status_code": 200,
+      "pacer_request_id_header": "e122-burst-2",
+      "first_byte_at_unix": 1795340157.182,
+      "ttft_s": 1.3368,
+      "done_at_unix": 1795340160.5981,
+      "e2e_s": 4.753,
+      "content_chars": 980,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 2554,
+        "total_tokens": 2810,
+        "completion_tokens": 256
+      },
+      "decode_s": 3.416,
+      "status_samples": [
+        {
+          "t": 1795340156.082,
+          "status": "released",
+          "tier": 20,
+          "position": null,
+          "waited_seconds": null,
+          "eta_seconds": null,
+          "promotions": 0,
+          "release_ts": 1795340155.8632238,
+          "enqueue_ts": 1795340155.8582253
+        }
+      ],
+      "offset_vs_planned_s": 1.215
+    },
+    {
+      "rid": "e122-burst-3",
+      "priority_header": 20,
+      "submitted_at_unix": 1795340155.8462,
+      "submitted_offset_s": 1.202,
+      "prompt_chars": 12800,
+      "max_tokens": 256,
+      "status_code": 200,
+      "pacer_request_id_header": "e122-burst-3",
+      "first_byte_at_unix": 1795340156.458,
+      "ttft_s": 0.6118,
+      "done_at_unix": 1795340160.573,
+      "e2e_s": 4.727,
+      "content_chars": 1130,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 2554,
+        "total_tokens": 2810,
+        "completion_tokens": 256
+      },
+      "decode_s": 4.115,
+      "status_samples": [
+        {
+          "t": 1795340156.082,
+          "status": "released",
+          "tier": 20,
+          "position": null,
+          "waited_seconds": null,
+          "eta_seconds": null,
+          "promotions": 0,
+          "release_ts": 1795340155.8602245,
+          "enqueue_ts": 1795340155.8582253
+        }
+      ],
+      "offset_vs_planned_s": 1.216
+    },
+    {
+      "rid": "e122-burst-4",
+      "priority_header": 20,
+      "submitted_at_unix": 1795340155.8462,
+      "submitted_offset_s": 1.202,
+      "prompt_chars": 12800,
+      "max_tokens": 256,
+      "status_code": 200,
+      "pacer_request_id_header": "e122-burst-4",
+      "first_byte_at_unix": 1795340157.182,
+      "ttft_s": 1.3358,
+      "done_at_unix": 1795340160.5981,
+      "e2e_s": 4.752,
+      "content_chars": 1029,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 2550,
+        "total_tokens": 2806,
+        "completion_tokens": 256
+      },
+      "decode_s": 3.416,
+      "status_samples": [
+        {
+          "t": 1795340156.08,
+          "status": "released",
+          "tier": 20,
+          "position": null,
+          "waited_seconds": null,
+          "eta_seconds": null,
+          "promotions": 0,
+          "release_ts": 1795340155.861223,
+          "enqueue_ts": 1795340155.8582253
+        }
+      ],
+      "offset_vs_planned_s": 1.216
+    }
+  ]
+}

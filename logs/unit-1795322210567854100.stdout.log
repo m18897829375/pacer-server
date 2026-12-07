@@ -1,0 +1,5 @@
+{"ts": 1795322211.962, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 2, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-5\\test_idempotency_duplicate_req0\\pacer.db"}
+{"ts": 1795322213.278, "event": "enqueue", "request_id": "dup-1", "tier": 0, "est_tokens": 1, "stream": true}
+{"ts": 1795322213.278, "event": "release", "request_id": "dup-1", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795322213.676, "event": "first_byte", "request_id": "dup-1", "ttft_ms": 391.0}
+{"ts": 1795322214.842, "event": "complete", "request_id": "dup-1", "stream": true, "e2e_ms": 1547.0, "out_tokens": 4}

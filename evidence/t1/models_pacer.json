@@ -1,0 +1,27 @@
+{
+ "object": "list",
+ "data": [
+  {
+   "id": "moe-a3b",
+   "object": "model",
+   "owned_by": "vllm",
+   "root": "/root/autodl-tmp/models/Qwen3-30B-A3B-2507-AWQ",
+   "parent": null,
+   "max_model_len": 65536,
+   "permission": [
+    {
+     "object": "model_permission",
+     "allow_create_engine": false,
+     "allow_sampling": true,
+     "allow_logprobs": true,
+     "allow_search_indices": false,
+     "allow_view": true,
+     "allow_fine_tuning": false,
+     "organization": "*",
+     "group": null,
+     "is_blocking": false
+    }
+   ]
+  }
+ ]
+}

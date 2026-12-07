@@ -1,0 +1,55 @@
+{
+  "state": {
+    "in_flight": 16,
+    "queue_depth": 35,
+    "position": 35,
+    "max_in_flight_configured": 16,
+    "cold_max_in_flight": 12
+  },
+  "measured": {
+    "actual_wait_s": 52.7,
+    "reported_eta_s": 330.8,
+    "prefix_hit_rate": 0.2491
+  },
+  "hot": {
+    "eta_s": 330.8,
+    "eta_model": "hot",
+    "effective_max_in_flight": 16,
+    "abs_error_s": 278.1,
+    "rel_error": 5.277,
+    "overestimate_x": 6.28
+  },
+  "cold": {
+    "eta_s": 47.15,
+    "eta_model": "cold",
+    "effective_max_in_flight": 12,
+    "prefill_est_s": 2.187,
+    "abs_error_s": 5.55,
+    "rel_error": 0.1053
+  },
+  "cold_steady_state": {
+    "eta_s": 50.52,
+    "rel_error": 0.0414,
+    "prefill_tokens_per_sec": 5300.0,
+    "note": "steady-state shape (learned output size/lifetime, computed prefill rate from local_compute); 52.7 s was measured through a 34 s launch ramp, so this variant is reported for reference; with the plain prompt_tokens_total arrival rate (8200 tok/s) the same state gives 48.49s"
+  },
+  "cold_slot_time_only__hot_tail": {
+    "eta_s": 157.61,
+    "rel_error": 1.9906,
+    "note": "the spec'd change alone (slot_time = prefill_est + decode_est) keeps the hot tail term: 19 x 8.0s = 152.0s"
+  },
+  "shallow_position_5": {
+    "position": 5,
+    "cold_eta_s": 12.3,
+    "hot_eta_s": 12.3
+  },
+  "transitions": [
+    "effective_max_in_flight",
+    "effective_max_in_flight"
+  ],
+  "verdict": {
+    "hot_within_30pct": false,
+    "cold_within_30pct": true,
+    "eta_reduced_x": 7.0
+  }
+}

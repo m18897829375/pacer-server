@@ -1,0 +1,8 @@
+{"ts": 1795388558.26, "event": "metrics_initialized", "families": 25}
+{"ts": 1795388558.263, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 2, "pace_ms": 100, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-32\\test_r4_kv_gate_hysteresis0\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0, "terminal_ttl_seconds": 86400.0}
+{"ts": 1795388559.792, "event": "gate_close", "kv": 0.9, "kv_high": 0.8, "kv_low": 0.7, "reason": "kv 0.9000 > kv_high 0.8"}
+{"ts": 1795388560.432, "event": "enqueue", "request_id": "83a789894f814d0b8c285eab854a89e9", "tier": 0, "est_tokens": 2, "stream": true, "attempt": 1}
+{"ts": 1795388562.284, "event": "gate_open", "kv": 0.5, "kv_high": 0.8, "kv_low": 0.7, "reason": "kv 0.5000 < kv_low 0.7"}
+{"ts": 1795388562.284, "event": "release", "request_id": "83a789894f814d0b8c285eab854a89e9", "tier": 0, "mode": "paced", "wait_ms": 1859.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795388562.477, "event": "first_byte", "request_id": "83a789894f814d0b8c285eab854a89e9", "ttft_ms": 188.0}
+{"ts": 1795388563.084, "event": "complete", "request_id": "83a789894f814d0b8c285eab854a89e9", "stream": true, "e2e_ms": 797.0, "out_tokens": 4}

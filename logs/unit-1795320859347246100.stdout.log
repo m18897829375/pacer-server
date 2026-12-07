@@ -1,0 +1,15 @@
+{"ts": 1795320860.753, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 1, "pace_ms": 100, "aging_seconds": 0.5, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-2\\test_r3_aging_promotion_and_fi0\\pacer.db"}
+{"ts": 1795320862.072, "event": "enqueue", "request_id": "blocker", "tier": 0, "est_tokens": 1, "stream": true}
+{"ts": 1795320862.073, "event": "release", "request_id": "blocker", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795320862.497, "event": "enqueue", "request_id": "low", "tier": 20, "est_tokens": 2, "stream": true}
+{"ts": 1795320863.064, "event": "first_byte", "request_id": "blocker", "ttft_ms": 1000.0}
+{"ts": 1795320863.158, "event": "enqueue", "request_id": "hi", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795320863.786, "event": "aging_promotion", "request_id": "low", "from_tier": 20, "to_tier": 10, "waited_s": 1.3}
+{"ts": 1795320864.801, "event": "aging_promotion", "request_id": "low", "from_tier": 10, "to_tier": 0, "waited_s": 2.3}
+{"ts": 1795320866.105, "event": "complete", "request_id": "blocker", "stream": true, "e2e_ms": 4031.0, "out_tokens": 4}
+{"ts": 1795320866.106, "event": "release", "request_id": "low", "tier": 0, "mode": "paced", "wait_ms": 3610.0, "in_flight": 1, "queue_depth": 1}
+{"ts": 1795320867.11, "event": "first_byte", "request_id": "low", "ttft_ms": 1000.0}
+{"ts": 1795320870.114, "event": "complete", "request_id": "low", "stream": true, "e2e_ms": 4000.0, "out_tokens": 4}
+{"ts": 1795320870.114, "event": "release", "request_id": "hi", "tier": 0, "mode": "paced", "wait_ms": 6953.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795320871.117, "event": "first_byte", "request_id": "hi", "ttft_ms": 1000.0}
+{"ts": 1795320874.146, "event": "complete", "request_id": "hi", "stream": true, "e2e_ms": 4032.0, "out_tokens": 4}

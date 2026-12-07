@@ -1,0 +1,33 @@
+{"ts": 1795342874.704, "event": "startup", "host": "127.0.0.1", "port": 6198, "engine": "http://127.0.0.1:6199", "max_in_flight": 3, "pace_ms": 300, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-29\\test_r1_concurrency_cap_and_r20\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 300.0, "stall_seconds": 60.0, "forward_stall_seconds": 5.0}
+{"ts": 1795342876.882, "event": "enqueue", "request_id": "ce68f6985b68458abe35e8f18591cba2", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342876.882, "event": "release", "request_id": "ce68f6985b68458abe35e8f18591cba2", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 1, "queue_depth": 0}
+{"ts": 1795342876.884, "event": "enqueue", "request_id": "ac37110c3bbe416cacea5dde14284cfa", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342876.884, "event": "release", "request_id": "ac37110c3bbe416cacea5dde14284cfa", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 2, "queue_depth": 0}
+{"ts": 1795342876.888, "event": "enqueue", "request_id": "02d902f38d9a46c78fae0293378c32da", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342876.888, "event": "release", "request_id": "02d902f38d9a46c78fae0293378c32da", "tier": 0, "mode": "immediate", "wait_ms": 0.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795342876.894, "event": "enqueue", "request_id": "e86625ed62cf413a9bb6d29d49a8dff3", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342876.894, "event": "enqueue", "request_id": "b8c559999bc04e68b3b75e2d10492d22", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342876.899, "event": "enqueue", "request_id": "990bbf7ebe1d4d1cb4f4c4e8f0701aaf", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342876.899, "event": "enqueue", "request_id": "9f6911e0bdc8465db3d569ce6796c7ca", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342876.908, "event": "enqueue", "request_id": "27fb7195dd964058811785cc0145ed8c", "tier": 0, "est_tokens": 2, "stream": true}
+{"ts": 1795342877.062, "event": "first_byte", "request_id": "ce68f6985b68458abe35e8f18591cba2", "ttft_ms": 188.0}
+{"ts": 1795342877.062, "event": "first_byte", "request_id": "ac37110c3bbe416cacea5dde14284cfa", "ttft_ms": 188.0}
+{"ts": 1795342877.092, "event": "first_byte", "request_id": "02d902f38d9a46c78fae0293378c32da", "ttft_ms": 219.0}
+{"ts": 1795342878.065, "event": "complete", "request_id": "ac37110c3bbe416cacea5dde14284cfa", "stream": true, "e2e_ms": 1188.0, "out_tokens": 6}
+{"ts": 1795342878.065, "event": "complete", "request_id": "ce68f6985b68458abe35e8f18591cba2", "stream": true, "e2e_ms": 1188.0, "out_tokens": 6}
+{"ts": 1795342878.065, "event": "release", "request_id": "e86625ed62cf413a9bb6d29d49a8dff3", "tier": 0, "mode": "paced", "wait_ms": 1172.0, "in_flight": 2, "queue_depth": 4}
+{"ts": 1795342878.142, "event": "complete", "request_id": "02d902f38d9a46c78fae0293378c32da", "stream": true, "e2e_ms": 1266.0, "out_tokens": 6}
+{"ts": 1795342878.265, "event": "first_byte", "request_id": "e86625ed62cf413a9bb6d29d49a8dff3", "ttft_ms": 203.0}
+{"ts": 1795342878.374, "event": "release", "request_id": "b8c559999bc04e68b3b75e2d10492d22", "tier": 0, "mode": "paced", "wait_ms": 1484.0, "in_flight": 2, "queue_depth": 3}
+{"ts": 1795342878.57, "event": "first_byte", "request_id": "b8c559999bc04e68b3b75e2d10492d22", "ttft_ms": 188.0}
+{"ts": 1795342878.691, "event": "release", "request_id": "990bbf7ebe1d4d1cb4f4c4e8f0701aaf", "tier": 0, "mode": "paced", "wait_ms": 1797.0, "in_flight": 3, "queue_depth": 2}
+{"ts": 1795342878.893, "event": "first_byte", "request_id": "990bbf7ebe1d4d1cb4f4c4e8f0701aaf", "ttft_ms": 203.0}
+{"ts": 1795342879.281, "event": "complete", "request_id": "e86625ed62cf413a9bb6d29d49a8dff3", "stream": true, "e2e_ms": 1218.0, "out_tokens": 6}
+{"ts": 1795342879.281, "event": "release", "request_id": "9f6911e0bdc8465db3d569ce6796c7ca", "tier": 0, "mode": "paced", "wait_ms": 2390.0, "in_flight": 3, "queue_depth": 1}
+{"ts": 1795342879.477, "event": "first_byte", "request_id": "9f6911e0bdc8465db3d569ce6796c7ca", "ttft_ms": 188.0}
+{"ts": 1795342879.571, "event": "complete", "request_id": "b8c559999bc04e68b3b75e2d10492d22", "stream": true, "e2e_ms": 1188.0, "out_tokens": 6}
+{"ts": 1795342879.601, "event": "release", "request_id": "27fb7195dd964058811785cc0145ed8c", "tier": 0, "mode": "paced", "wait_ms": 2688.0, "in_flight": 3, "queue_depth": 0}
+{"ts": 1795342879.788, "event": "first_byte", "request_id": "27fb7195dd964058811785cc0145ed8c", "ttft_ms": 187.0}
+{"ts": 1795342879.894, "event": "complete", "request_id": "990bbf7ebe1d4d1cb4f4c4e8f0701aaf", "stream": true, "e2e_ms": 1203.0, "out_tokens": 6}
+{"ts": 1795342880.497, "event": "complete", "request_id": "9f6911e0bdc8465db3d569ce6796c7ca", "stream": true, "e2e_ms": 1203.0, "out_tokens": 6}
+{"ts": 1795342880.806, "event": "complete", "request_id": "27fb7195dd964058811785cc0145ed8c", "stream": true, "e2e_ms": 1203.0, "out_tokens": 6}

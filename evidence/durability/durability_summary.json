@@ -1,0 +1,39 @@
+{
+    "runner_pid":  8420,
+    "started_iso":  "2026-11-23T13:36:56.9427342+08:00",
+    "ended_iso":  "2026-11-25T09:21:06.5222150+08:00",
+    "runtime_minutes":  2624.2,
+    "fatal":  false,
+    "counters":  {
+                     "soak_ok":  4644,
+                     "soak_fail":  2,
+                     "soak_skipped":  516,
+                     "burst_ok":  41,
+                     "burst_fail":  0,
+                     "burst_skipped":  5,
+                     "storm_ok":  7,
+                     "storm_fail":  0,
+                     "collections":  45,
+                     "pacer_restarts":  0,
+                     "engine_down_events":  3,
+                     "pause_transitions":  0
+                 },
+    "pacer_pid":  54260,
+    "pacer_process":  {
+                          "pid":  54260,
+                          "rss_mb":  105.01,
+                          "private_mb":  67.79,
+                          "handles":  181,
+                          "threads":  2,
+                          "cpu_s":  530.28,
+                          "start_time":  "2026-11-23T12:47:50.5133010+08:00"
+                      },
+    "pacer_db":  {
+                     "db_bytes":  14712832,
+                     "wal_bytes":  4272472,
+                     "shm_bytes":  32768,
+                     "db_path":  "C:\\Users\\ASUS\\Desktop\\workspace\\pacer\\pacer.db"
+                 },
+    "last_collect_slot":  "20261125-09",
+    "note":  "运行器正常退出；72 h 期满分析见 pacer/durability_runbook.md"
+}

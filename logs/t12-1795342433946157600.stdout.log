@@ -1,0 +1,5 @@
+{"ts": 1795342435.637, "event": "startup", "host": "127.0.0.1", "port": 6248, "engine": "http://127.0.0.1:6249", "max_in_flight": 1, "pace_ms": 0, "aging_seconds": 60.0, "kv_high": 0.8, "kv_low": 0.7, "length_routing": true, "db_path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\pytest-of-ASUS\\pytest-25\\test_m5_queue_deadline_returns0\\pacer.db", "max_body_bytes": 8388608, "max_queue_wait_seconds": 1.5, "stall_seconds": 60.0, "forward_stall_seconds": 5.0}
+{"ts": 1795342437.191, "event": "gate_close", "kv": 0.9, "kv_high": 0.8, "kv_low": 0.7, "reason": "kv 0.9000 > kv_high 0.8"}
+{"ts": 1795342438.006, "event": "enqueue", "request_id": "13b872a16c654aa4bb269aff8dee82b0", "tier": 0, "est_tokens": 3, "stream": true}
+{"ts": 1795342439.521, "event": "queue_timeout", "request_id": "13b872a16c654aa4bb269aff8dee82b0", "tier": 0, "waited_s": 1.52, "max_queue_wait_seconds": 1.5}
+{"ts": 1795342439.522, "event": "cancel", "request_id": "13b872a16c654aa4bb269aff8dee82b0", "reason": "queue_timeout", "tier": 0, "waited_s": 1.52}

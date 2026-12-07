@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "pre_kill_12_in_flight": true,
+    "pre_kill_4_queued": true,
+    "direct_while_pacer_down": true,
+    "recovered_4_at_tier_20": true,
+    "released_orphaned": true,
+    "admin_delete_cleanup": true
+  },
+  "killed_pid": 26516,
+  "pre_kill": {
+    "in_flight": 12,
+    "queue_depth": 4
+  },
+  "direct_ttft_s": 0.8101188000000548,
+  "recovered_status": {
+    "t7-q1": "queued",
+    "t7-q2": "queued",
+    "t7-q3": "queued",
+    "t7-q4": "queued"
+  },
+  "fill00_status": "orphaned",
+  "verdict": "PASS"
+}

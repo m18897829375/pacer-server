@@ -1,0 +1,28 @@
+=== T9 replay prefix=pacer-test lanes=16 profile=dsh-moe-lab-pacer pace_ms=0 tag_root=pacer-test-a3-20261122 out=C:\Users\ASUS\Desktop\workspace\runs\b-moe-20261117\pacer_t9 ===
+ids=a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p
+preflight_engine_health=200
+preflight_pacer_health=200
+preflight_gauge vllm:num_requests_running{engine="0",model_name="moe-a3b"} 0.0
+preflight_gauge vllm:num_requests_waiting{engine="0",model_name="moe-a3b"} 0.0
+preflight_gauge vllm:kv_cache_usage_perc{engine="0",model_name="moe-a3b"} 0.0
+PREFLIGHT_IDLE_OK running=0 waiting=0 kv=0
+flags_written tag=pacer-test-a3-20261122 docs=5 state=C:\Users\ASUS\Desktop\workspace\runs\b-moe-20261117\pacer_t9\pacer-test-a-tool_state.json
+metrics_before_bytes=57488 path=C:\Users\ASUS\Desktop\workspace\runs\b-moe-20261117\pacer_t9\metrics-before-pacer-test.prom
+launched pacer-test-a pid=38184 at=2026-11-22T13:25:38.6195754+08:00 offset_s=0
+launched pacer-test-b pid=32884 at=2026-11-22T13:25:38.6705768+08:00 offset_s=0.051
+launched pacer-test-c pid=18336 at=2026-11-22T13:25:38.7055761+08:00 offset_s=0.086
+launched pacer-test-d pid=28404 at=2026-11-22T13:25:38.7695775+08:00 offset_s=0.15
+launched pacer-test-e pid=33680 at=2026-11-22T13:25:38.8145793+08:00 offset_s=0.195
+launched pacer-test-f pid=24240 at=2026-11-22T13:25:38.8995801+08:00 offset_s=0.28
+launched pacer-test-g pid=21940 at=2026-11-22T13:25:38.9965800+08:00 offset_s=0.377
+launched pacer-test-h pid=33880 at=2026-11-22T13:25:39.1136223+08:00 offset_s=0.494
+launched pacer-test-i pid=38616 at=2026-11-22T13:25:39.2542567+08:00 offset_s=0.635
+launched pacer-test-j pid=38440 at=2026-11-22T13:25:39.3479930+08:00 offset_s=0.728
+launched pacer-test-k pid=38580 at=2026-11-22T13:25:39.4417554+08:00 offset_s=0.822
+launched pacer-test-l pid=13756 at=2026-11-22T13:25:39.5042424+08:00 offset_s=0.885
+launched pacer-test-m pid=29912 at=2026-11-22T13:25:39.6136297+08:00 offset_s=0.994
+launched pacer-test-n pid=36276 at=2026-11-22T13:25:39.7229966+08:00 offset_s=1.103
+launched pacer-test-o pid=34872 at=2026-11-22T13:25:39.9104921+08:00 offset_s=1.291
+launched pacer-test-p pid=13524 at=2026-11-22T13:25:39.9886175+08:00 offset_s=1.369
+parallel_elapsed_s=278.85
+WROTE C:\Users\ASUS\Desktop\workspace\runs\b-moe-20261117\pacer_t9\pacer-test_timing.json
